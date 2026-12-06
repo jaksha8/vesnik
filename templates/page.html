@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="900">
+  <title>Vesti ukratko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Vesti <span>ukratko</span></h1>
+    <p class="updated">Ažurirano: {{UPDATED}} · izvori: {{SOURCES}}</p>
+    <nav class="filters">{{FILTERS}}</nav>
+  </header>
+  <main>
+    {{CONTENT}}
+  </main>
+  <footer>Sažeci su automatski generisani. Ceo tekst pročitajte na sajtu izvora.</footer>
+
+  <script>
+    // Source filter buttons; the choice is remembered on this device.
+    const buttons = document.querySelectorAll('.filters button');
+    function applyFilter(f) {
+      buttons.forEach(b => b.classList.toggle('active', b.dataset.filter === f));
+      document.querySelectorAll('.card').forEach(c => {
+        c.hidden = f !== 'all' && c.dataset.source !== f;
+      });
+      document.querySelectorAll('.day').forEach(d => {
+        const n = d.querySelectorAll('.card:not([hidden])').length;
+        d.hidden = n === 0;
+        d.querySelector('.count').textContent = n;
+      });
+      localStorage.setItem('filter', f);
+    }
+    buttons.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter)));
+    const saved = localStorage.getItem('filter');
+    applyFilter([...buttons].some(b => b.dataset.filter === saved) ? saved : 'all');
+  </script>
+</body>
+</html>

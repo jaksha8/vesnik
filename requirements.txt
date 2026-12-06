@@ -1,0 +1,4 @@
+anthropic>=1.0
+feedparser
+beautifulsoup4
+requests
