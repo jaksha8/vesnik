@@ -1,4 +1,4 @@
-"""Vesti ukratko: fetch the latest articles from several Serbian news sites,
+"""Vesnik: fetch the latest articles from several Serbian news sites,
 summarize each one in 2-3 sentences in Serbian, and build a static page in
 docs/ for GitHub Pages.
 
