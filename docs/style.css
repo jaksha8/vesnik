@@ -26,6 +26,7 @@
 /* ========================================= */
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* lets the source filter hide cards */
 body {
   margin: 0;
   background: var(--bg);
