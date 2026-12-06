@@ -115,6 +115,12 @@ def fetch_masina(known: set, cutoff: datetime) -> list:
     return out
 
 
+def studenti_time(value: str) -> datetime:
+    """studenti.org.rs writes Belgrade local time but labels it UTC ("...Z").
+    E.g. a post made at 21:58 in Belgrade says 21:58Z, so we drop the Z and read it as Belgrade time."""
+    return datetime.fromisoformat(value.rstrip("Z").split("+")[0]).replace(tzinfo=TZ)
+
+
 def fetch_studenti(known: set, cutoff: datetime) -> list:
     """studenti.org.rs has no feed; we read the news list page (Latin-script version)."""
     base = "https://studenti.org.rs/sr-lat/vesti/"
@@ -135,7 +141,7 @@ def fetch_studenti(known: set, cutoff: datetime) -> list:
     for url, dt in candidates.items():
         if url in known:
             continue
-        if dt and datetime.fromisoformat(dt.replace("Z", "+00:00")) < cutoff:
+        if dt and studenti_time(dt) < cutoff:
             continue
         try:
             page = get_soup(url)
@@ -147,7 +153,7 @@ def fetch_studenti(known: set, cutoff: datetime) -> list:
         dt = dt or (time_tag["datetime"] if time_tag else None)
         if not dt:
             continue
-        published = datetime.fromisoformat(dt.replace("Z", "+00:00")).astimezone(TZ)
+        published = studenti_time(dt)
         if published < cutoff:
             continue
         h1 = page.select_one("main h1")
