@@ -2,7 +2,7 @@ name: Update news
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (UTC)
+    - cron: "7,37 * * * *"   # every 30 min, off-peak minutes (GitHub drops many :00/:30 runs)
   workflow_dispatch:           # lets you run it manually from the Actions tab
 
 permissions:
