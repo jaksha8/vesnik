@@ -393,16 +393,6 @@
     "image": "https://studenti.org.rs/_astro/IMG_5374.eZvyMXnL.webp",
     "summary": "Studentkinja Jelena Kontić govorila je u utorak, 1. decembra, u Evropskom parlamentu , na događaju „Špijunski softver: glas žrtava“ ( Spyware: the voice of victims ). Skup je bio posvećen svedočenjima ljudi koji su bili mete nezakonitog nadzora, kao i preporukama za sprečavanje zloupotrebe špijunskog softvera."
   },
-  "https://studenti.org.rs/sr-lat/vesti/rsrsrs/": {
-    "source": "studenti",
-    "title": "Koja su ovlašćenja predsednika Republike?",
-    "url": "https://studenti.org.rs/sr-lat/vesti/rsrsrs/",
-    "author": "",
-    "published": "2026-12-02T15:18:00+01:00",
-    "categories": [],
-    "image": "https://studenti.org.rs/_astro/IMG_5357.Du4hbkDY.webp",
-    "summary": "U demokratskoj državi svaka institucija ima svoja ovlašćenja i odgovornosti. Srbija je parlamentarna republika, a nadležnosti predsednika Republike jasno su propisane Ustavom i zakonom. Predsednik predstavlja Republiku Srbiju u zemlji i inostranstvu i izražava njeno državno jedinstvo."
-  },
   "https://studenti.org.rs/sr-lat/vesti/dijasporaponovo/": {
     "source": "studenti",
     "title": "Dijaspora: Prvi korak ka ponovnoj pobedi",
@@ -1166,5 +1156,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/06/IMG_7986-scaled-1-1024x768.webp",
     "summary": "Sindikat prirodnjačkog muzeja saopštio je da je nakon njihovog otvorenog pisma usledila reakcija Upravnog odbora i Slavka Spasića. Navode da je umesto traženih ostavki zaposlenima dostavljen „zaključak“ kojim ih upozoravaju na obavezu „poslušnosti“ i postupanja po Spasićevim nalozima, iako on više nije ni direktor ni vršilac dužnosti direktora ove ustanove."
+  },
+  "https://www.masina.rs/ko-placa-cenu-dugogodisnjih-problema-u-eps-u/": {
+    "source": "masina",
+    "title": "Ko plaća cenu dugogodišnjih problema u EPS-u?",
+    "url": "https://www.masina.rs/ko-placa-cenu-dugogodisnjih-problema-u-eps-u/",
+    "author": "Mašina",
+    "published": "2026-12-09T15:27:30+01:00",
+    "categories": [
+      "Ekonomija",
+      "Energetika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/eps-768x1024.webp",
+    "summary": "Narodni poslanik Goran Perišić za Mašinu ocenjuje da se zahtev Elektroprivrede Srbije (EPS), da Vlada u tehničkom mandatu isplati 26,27 milijardi dinara mora posmatrati u širem kontekstu problema u ovom preduzeću, i dodaje da zahtev za naknadu mora biti detaljno proveren, kao i da se ne sme prihvatiti bez jasnog pravnog i finansijskog osnova."
   }
 }
