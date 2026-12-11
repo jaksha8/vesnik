@@ -209,20 +209,6 @@
     "summary": "Iz Ministarstva finansija su naveli da je na gradilištu EXPO u Surčinu završeno oko 92 odsto svih građevinskih radova, a da će ključeve paviljona učesnicima izložbe predati u januaru naredne godine, prenosi N1. Izveštaj će biti dostupan na sajtu Vlade Srbije i Ministarstva finansija. Izložba EXPO 2027.",
     "source": "masina"
   },
-  "https://www.masina.rs/pocinje-ukrasavanje-beograda-luna-park-medvedici-i-dobro-poznata-firma/": {
-    "title": "Počinje ukrašavanje Beograda: Luna park, medvedići i dobro poznata firma",
-    "url": "https://www.masina.rs/pocinje-ukrasavanje-beograda-luna-park-medvedici-i-dobro-poznata-firma/",
-    "author": "Mašina",
-    "published": "2026-12-04T12:27:03+01:00",
-    "categories": [
-      "Društvo",
-      "Komunalne teme",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/novogodisnja-rasveta.webp",
-    "summary": "Na osnovu tehničkih specifikacija tendera, glavni grad Srbije biće ukrašen 2D svetlećom zavesom, 3D loptama na postolju, 3D zvezdanom kapijom za prolaz kao i 2D kapijom sa brojem 2027. Pored ovoga tu su i svetleći grb trobojka, lampioni sa lirom, medvedići sa šeširima, ali i 3D Luna-park koji se sastoji od 4 automobila za sudaranje, ukrašen LED mini-lampicama.",
-    "source": "masina"
-  },
   "https://studenti.org.rs/sr-lat/vesti/poslanicki_klub/": {
     "source": "studenti",
     "title": "Saopštenje poslaničkog kluba Studentska lista",
@@ -1546,5 +1532,15 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/IMG_5533.CebLFwt_.webp",
     "summary": "Akademik Radomir Saičić obratio se građanima, zahvalivši im što su se okupili u tolikom broju da ga dočekaju i pozvao ih da u što većem broju izađu na glasanje. Kasnije je odgovorio na pitanja građana koja su se ticala ekologije, privrede i problema lokalne vlasti. Studenti nastavljaju da obilaze Srbiju, razgovaraju sa građanima i predstavljaju ideje i ciljeve za koje se zajedno borimo."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/sportska_hala_kim/": {
+    "source": "studenti",
+    "title": "Naoružana lica upala su u sportsku halu u Kosovskoj Mitrovici",
+    "url": "https://studenti.org.rs/sr-lat/vesti/sportska_hala_kim/",
+    "author": "",
+    "published": "2026-12-11T12:16:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/kim_sajt.BE_mq13m.webp",
+    "summary": "U Kosovskoj Mitrovici prekinut je tradicionalni novogodišnji turnir u malom fudbalu kada su pripadnici tzv. kosovske policije upali u sportsku halu pod punom opremom, sa dugim cevima i fantomkama , i naložili da se objekat u potpunosti isprazni. U hali su se u tom trenutku nalazili učesnici turnira, među kojima je bilo mnogo dece."
   }
 }
