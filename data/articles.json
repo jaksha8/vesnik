@@ -69,20 +69,6 @@
     "summary": "Disciplinski postupak pokrenut je nakon što je Komisija Vrhovnog javnog tužilaštva (VrJT) pronašla niz nepravilnosti u radu Višeg javnog tužilaštva (VJT) u Beogradu, glavnog tužioca Nenada Stefanovića i njegovih zamenika, među kojima je i prvi zamenik Miodrag Marković, navodi Nova.",
     "source": "masina"
   },
-  "https://www.masina.rs/ko-se-kandiduje-za-predsednika-srbije/": {
-    "title": "Ko se kandiduje za predsednika Srbije?",
-    "url": "https://www.masina.rs/ko-se-kandiduje-za-predsednika-srbije/",
-    "author": "Mašina",
-    "published": "2026-12-04T18:18:00+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Izbori 2026"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-25-09.37.25-1024x768.webp",
-    "summary": "Još jedni izbori predstoje, ovoga puta predsednički, a rapisani su za nedelju, 27. decembra. Rok za predaju poptisa za kandidaturu je nedelja, 6.",
-    "source": "masina"
-  },
   "https://studenti.org.rs/sr-lat/vesti/poslanicki_klub/": {
     "source": "studenti",
     "title": "Saopštenje poslaničkog kluba Studentska lista",
@@ -1580,5 +1566,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/09/1788359840257885-1024x768.webp",
     "summary": "Borivoje Matić iz inicijative „Borba gluvih“ govori da javne usluge još uvek nisu dovoljno prilagođene gluvim ljudima. „Mi gluvi svakodnevno nailazimo na probleme koje ljudi koji čuju uglavnom ne primećuju. Na primer, kada gledamo televiziju, često nemamo prevod ili titl."
+  },
+  "https://www.masina.rs/bezbednost-i-zdravlje-na-radu-problem-nije-u-zakonu-vec-u-njegovoj-primeni/": {
+    "source": "masina",
+    "title": "Bezbednost i zdravlje na radu: Problem nije u Zakonu, već u njegovoj primeni",
+    "url": "https://www.masina.rs/bezbednost-i-zdravlje-na-radu-problem-nije-u-zakonu-vec-u-njegovoj-primeni/",
+    "author": "Mašina",
+    "published": "2026-12-11T18:22:49+01:00",
+    "categories": [
+      "Ekonomija",
+      "Radna prava",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2022/07/gradjevina-1-1024x683.webp",
+    "summary": "Broj smrtnih ishoda usled povreda na radu prema izveštaju Inspektorata za rad za 2025. godinu bio je 49, a skoro polovina ovih slučajeva bila je usled povreda u delatnosti građevinarstva. Veliki broj smrtnih slučajeva koji ostaje sličan iz godine u godinu pokazuje alarmantno stanje u sektoru bezbednosti na radu."
   }
 }
