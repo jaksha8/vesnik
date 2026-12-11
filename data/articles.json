@@ -237,34 +237,6 @@
     "summary": "Drugu sednicu Odbora za kulturu i informisanje sazvao je predsednik ovog Odbora Slobodan Bubnjević, a na dnevnom redu se nalazi osam tačaka. Prva tačka dnevnog reda tiče se razmatranja o ponovnom pokretanju predloga kandidata za izbor devetog člana Saveta Regulatornog tela za elektronske medije (REM).",
     "source": "masina"
   },
-  "https://www.masina.rs/cls-od-1-januara-voda-u-beogradu-poskupljuje-za-115-odsto/": {
-    "title": "CLS: Od 1. januara voda u Beogradu poskupljuje za 11,5 odsto",
-    "url": "https://www.masina.rs/cls-od-1-januara-voda-u-beogradu-poskupljuje-za-115-odsto/",
-    "author": "Mašina",
-    "published": "2026-12-04T11:30:55+01:00",
-    "categories": [
-      "Društvo",
-      "Komunalne teme",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/08/Novac-scaled-1024x768.webp",
-    "summary": "Nikola Jovanović direktor Centra za lokalnu samoupravu (CLS) ističe da je poskupljenje vode manje opravdano, jer su usluge vodosnabdevanja već poskupele početkom godine za 9,5 odsto. On navodi da aktuelno rukovodstvo grada Beograda i Beogradskog vodovoda nije učinilo ništa da smanji gubitke vode u mreži, koji trenutno iznose oko 65 miliona kubnih metara godišnje, odnosno 36 odsto ukupno proizvodene vode.",
-    "source": "masina"
-  },
-  "https://www.masina.rs/novosadska-novinarska-skola-obelezila-30-godina-postojanja-dodeljena-nagrada-marina-kovacev/": {
-    "title": "Novosadska novinarska škola obeležila 30 godina postojanja: Dodeljena nagrada „Marina Kovačev“",
-    "url": "https://www.masina.rs/novosadska-novinarska-skola-obelezila-30-godina-postojanja-dodeljena-nagrada-marina-kovacev/",
-    "author": "Mašina",
-    "published": "2026-12-04T11:28:14+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Dobitnici-nagrada-i-pohvala-Novosadske-novinarske-skole-1024x576.webp",
-    "summary": "Novosadska novinarska škola je nevladina organizacija posvećena profesionalizaciji medija i promociji medijske pismenosti. Nagradu „Marina Kovačev“ u kategoriji istraživačkog novinarstava osvojila je novinarka Nove ekonomije Katarina Pantelić, a u kategoriji dnevnog i analitičkog novinarstva novinarka Centra za istraživačko novinarstvo Srbije (CINS) Nina Čolić.",
-    "source": "masina"
-  },
   "https://studenti.org.rs/sr-lat/vesti/poslanicki_klub/": {
     "source": "studenti",
     "title": "Saopštenje poslaničkog kluba Studentska lista",
@@ -1550,5 +1522,43 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-26-17.14.30-1024x768.webp",
     "summary": "Kandidati danas mogu odustati od kandidature za predsednika, a Republička izborna komisija (RIK) je proglasila četiri kandidata – Radomira Saičića, Ivicu Dačića, Bogoljuba Karića i Zoranu Mihajlović. Potpise podrške za kandidaturu je predao i Branislav Nestorović, koji je odustao od kandidature, zbog nedovoljnog broja potpisa."
+  },
+  "https://www.masina.rs/zbor-gradana-stari-grad-u-nedelju-u-kafe-baru-16-prikupilja-sredstva-za-mlade-iz-svratista/": {
+    "source": "masina",
+    "title": "Zbor građana Stari grad u nedelju u Kafe baru 16 prikupilja sredstva za mlade iz Svratišta",
+    "url": "https://www.masina.rs/zbor-gradana-stari-grad-u-nedelju-u-kafe-baru-16-prikupilja-sredstva-za-mlade-iz-svratista/",
+    "author": "Mašina",
+    "published": "2026-12-11T11:28:56+01:00",
+    "categories": [
+      "Društvo",
+      "Ljudska prava",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/03/deca-uce-da-pisu-1.webp",
+    "summary": "Zbor građana Stari grad poziva građane da kroz druženje, praznični bazar. Ilustraciju i muziku prikupe sredstva za decu i mlade iz Svratišta. Kako navode, posetioce očekuje bazar i licitacija na kojoj će moći da osvoje karte za pozorište, stand-up nastup, kao i relikvije sa građanskih i studentskih protesta."
+  },
+  "https://www.masina.rs/netanjahu-vise-nije-premijer-izraela-nema-garancija-za-radikalnu-promenu-odnosa-prema-palestincima/": {
+    "source": "masina",
+    "title": "Netanjahu više nije premijer Izraela, nema garancija za radikalnu promenu odnosa prema Palestincima",
+    "url": "https://www.masina.rs/netanjahu-vise-nije-premijer-izraela-nema-garancija-za-radikalnu-promenu-odnosa-prema-palestincima/",
+    "author": "Mašina",
+    "published": "2026-12-11T11:19:17+01:00",
+    "categories": [
+      "Politika",
+      "Svet",
+      "Benjamin Netanjahu"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/04/photo_2026-04-30-14.27.08-1024x768.webp",
+    "summary": "Netanjahu i njegova desničarska koalicija izgubili su većinu u Knesutu na izborima 27. oktobra, ali budući da nijedna opcija samostalni nije imala većinu, usledile su višenedeljni pregovori oko formiranja Vlade. Ajzenkot, novi premijer Izraela, bivši je načelnik Generalštaba izraelske vojske i predsednik nove partije Jašar."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/saicic_11_12": {
+    "source": "studenti",
+    "title": "Radomir Saičić: Ponovo sa građanima",
+    "url": "https://studenti.org.rs/sr-lat/vesti/saicic_11_12",
+    "author": "",
+    "published": "2026-12-09T12:00:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/IMG_5533.CebLFwt_.webp",
+    "summary": "Akademik Radomir Saičić obratio se građanima, zahvalivši im što su se okupili u tolikom broju da ga dočekaju i pozvao ih da u što većem broju izađu na glasanje. Kasnije je odgovorio na pitanja građana koja su se ticala ekologije, privrede i problema lokalne vlasti. Studenti nastavljaju da obilaze Srbiju, razgovaraju sa građanima i predstavljaju ideje i ciljeve za koje se zajedno borimo."
   }
 }
