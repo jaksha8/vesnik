@@ -111,20 +111,6 @@
     "summary": "Mapirati broj pojedinaca koji se nalaze u situaciji beskućništva Srbiji otežano je prirodom zadatka i neadekvatnim uslovima za sporvođenjem evidencije. Prema pojedinim podacima, broj onih u ovoj situaciji u Beogradu iznosi oko pet hiljada, ali iz udruženja „Adra“ upozoravaju da bi ovaj broj mogao biti gotovo duplo veći.",
     "source": "masina"
   },
-  "https://www.masina.rs/projektno-sufinansiranje-medija-izmedu-javnog-interesa-i-politickih-uticaja/": {
-    "title": "Projektno sufinansiranje medija: Između javnog interesa i političkih uticaja",
-    "url": "https://www.masina.rs/projektno-sufinansiranje-medija-izmedu-javnog-interesa-i-politickih-uticaja/",
-    "author": "Mašina",
-    "published": "2026-12-04T17:40:01+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/01/2026-01-23-16.33.54-1024x768.webp",
-    "summary": "Projektno sufinansiranje medijskih sadržaja trebalo je da omogući finansiranje kvalitetnih projekata koji doprinose informisanju građana i ostvarivanju javnog interesa. Međutim, iskustvo lokalnih medija tokom prethodne dve godine pokazuje da je raspodela sredstava na konkursima često bila drugačija od onoga što je bila prvobitna namera ovog mehanizma.",
-    "source": "masina"
-  },
   "https://studenti.org.rs/sr-lat/vesti/poslanicki_klub/": {
     "source": "studenti",
     "title": "Saopštenje poslaničkog kluba Studentska lista",
@@ -1608,5 +1594,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2021/12/ivan-radenkovic_plaketa-horizontala-ivan-1024x645.webp",
     "summary": "Ovogodišnja Nagrada za društveno-kriticki angažman „Ivan Radenković“ pripala je Združenoj akciji „Krov nad glavom“ za kontinuiranu brobu za dostupno  stanovanje, zaštitu ugroženih slojeva stanovništva od prinudnih iseljenja i izvršitelja, te protiv stambene politike koja se temelji na privatnom vlasništvu i dužničkim smicalicama."
+  },
+  "https://www.masina.rs/komunikacijska-barijera-za-javne-usluge-nedostupna-zona-za-gluve/": {
+    "source": "masina",
+    "title": "Komunikacijska barijera za javne usluge: Nedostupna zona za gluve",
+    "url": "https://www.masina.rs/komunikacijska-barijera-za-javne-usluge-nedostupna-zona-za-gluve/",
+    "author": "Mašina",
+    "published": "2026-12-11T17:35:34+01:00",
+    "categories": [
+      "Društvo",
+      "Ljudska prava",
+      "Analiza"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/1788359840257885-1024x768.webp",
+    "summary": "Borivoje Matić iz inicijative „Borba gluvih“ govori da javne usluge još uvek nisu dovoljno prilagođene gluvim ljudima. „Mi gluvi svakodnevno nailazimo na probleme koje ljudi koji čuju uglavnom ne primećuju. Na primer, kada gledamo televiziju, često nemamo prevod ili titl."
   }
 }
