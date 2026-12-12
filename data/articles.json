@@ -1556,5 +1556,25 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2024/10/IMG_4087-scaled-1024x683.webp",
     "summary": "Na jučerašnjem protestu u Novom Sadu dostavljači su zahtevali povećanje osnovice zarade, zaustavljanje prekomernog zapošljavanja, prijava i plaćanje poreza i doprinosa uz odgovarajući ugovor, kao i uvođenje bonusa za dostavljače koji rade biciklom."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/baric": {
+    "source": "studenti",
+    "title": "Hitni apel građanima povodom situacije u Bariču",
+    "url": "https://studenti.org.rs/sr-lat/vesti/baric",
+    "author": "",
+    "published": "2026-12-12T05:13:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/apel.CXy8wk8Y.webp",
+    "summary": "Molimo građane da omoguće prolaz vozilima hitne pomoći i vatrogasne službe , kako bi nadležni organi mogli što pre i bez smetnji da stignu do mesta događaja u Bariču. Apelujemo na građane da prate zvanična obaveštenja i uputstva nadležnih službi i postupaju u skladu sa njima. Molimo vas da sačekate proverene informacije o događaju da ne bi došlo do širenja dezinformacija."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/baric/": {
+    "source": "studenti",
+    "title": "Hitni apel građanima povodom situacije u Bariču",
+    "url": "https://studenti.org.rs/sr-lat/vesti/baric/",
+    "author": "",
+    "published": "2026-12-12T05:13:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/apel.CXy8wk8Y.webp",
+    "summary": "Molimo građane da omoguće prolaz vozilima hitne pomoći i vatrogasne službe , kako bi nadležni organi mogli što pre i bez smetnji da stignu do mesta događaja u Bariču. Apelujemo na građane da prate zvanična obaveštenja i uputstva nadležnih službi i postupaju u skladu sa njima. Molimo vas da sačekate proverene informacije o događaju da ne bi došlo do širenja dezinformacija."
   }
 }
