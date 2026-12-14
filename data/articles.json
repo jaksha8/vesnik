@@ -251,34 +251,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/Filozofski-fakultet-Beograd-1024x771.webp",
     "summary": "Komentarišući saopštenje Višeg javnog tužilaštva u Beogradu, kojim se posle više od osam meseci konačno potvrđuje da smrt studentkinje Filozofskog fakulteta M. Ž. nije posledica bilo kog krivičnog dela, iz SRCE navode da ovo predstavlja potpuni krah višemesečne propagandne kampanje režima."
   },
-  "https://www.masina.rs/budzet-grada-beograda-da-li-ce-biti-potreban-i-cetvrti-rebalans/": {
-    "source": "masina",
-    "title": "Budžet Grada Beograda: Da li će biti potreban i četvrti rebalans?",
-    "url": "https://www.masina.rs/budzet-grada-beograda-da-li-ce-biti-potreban-i-cetvrti-rebalans/",
-    "author": "Mašina",
-    "published": "2026-12-07T11:13:03+01:00",
-    "categories": [
-      "Ekonomija",
-      "Finansije",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/05/2023_0103_21173800-1024x768.webp",
-    "summary": "Odbornici Skupštine Beograda usvojili su na sednici 23. novembra treći rebalans ovogodišnjeg gradskog budžeta čime su rashodi grada povećani na 215 milijardi dinara. Grad sa gradskim opštinama će imati ukupan budžet u iznosu od 231,9 milijardi dinara, od čega je 16 milijardi dinara budžet opština."
-  },
-  "https://www.masina.rs/glasanje-na-predsednickim-izborima-u-inostranstvu-po-lokalnom-vremenu/": {
-    "source": "masina",
-    "title": "Glasanje na predsedničkim izborima u inostranstvu – po lokalnom vremenu",
-    "url": "https://www.masina.rs/glasanje-na-predsednickim-izborima-u-inostranstvu-po-lokalnom-vremenu/",
-    "author": "Mašina",
-    "published": "2026-12-07T11:01:45+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/09/photo_2026-09-10-12.09.03-1024x768.webp",
-    "summary": "Prema odluci RIK-a, na prestojećim izborima biće otvoreno 79 biračkih mesta, a glasaće se po lokalnom vremenu, od 7 do 20 časova. Kako prenosi Danas , predsedavajući radne grupe RIK za glasanje u inostranstvu Marko Danilović izvinio se biračima u inostranstvu zbog teškoća koje je Komisija prouzrokovala odlukom o glasanju na parlamentarnim izborima."
-  },
   "https://studenti.org.rs/sr-lat/vesti/promena_noc/": {
     "source": "studenti",
     "title": "Promena ne dolazi preko noći",
@@ -1668,5 +1640,19 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/dopissajt_01.Bkezx95a.webp",
     "summary": "Poštovane koleginice i kolege, direktori zdravstvenih ustanova,\nObraćam Vam se povodom tragičnog događaja u Bariču, u svojstvu predsednice Odbora za zdravlje i porodicu Narodne skupštine Republike Srbije , sa apelom da, pored pružanja neophodne zdravstvene zaštite povređenima, posebnu pažnju posvetite identifikaciji hospitalizovanih N. N. lica za koja postoji mogućnost da su strani državljani."
+  },
+  "https://www.masina.rs/situacija-u-baricu-stabilna-ne-preporucuje-se-boravak-u-duzem-vremenskom-periodu-u-evakuisanoj-zoni/": {
+    "source": "masina",
+    "title": "Situacija u Bariču stabilna, ne preporučuje se boravak u dužem vremenskom periodu u evakuisanoj zoni",
+    "url": "https://www.masina.rs/situacija-u-baricu-stabilna-ne-preporucuje-se-boravak-u-duzem-vremenskom-periodu-u-evakuisanoj-zoni/",
+    "author": "Mašina",
+    "published": "2026-12-14T11:11:17+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-13.24.27-1024x768.webp",
+    "summary": "Sinoć je na Beogradski sajam smešteno više od 140 osoba evakuisanih iz Bariča, prenela je Radio-televizija Srbije (RTS). U Hali 3 su smeštene porodice, dok je Hala 2 predviđena za dodatni prihvat, kao i za strane radnike koji su živeli i radili u blizini fabrike."
   }
 }
