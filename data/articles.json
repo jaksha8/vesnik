@@ -125,20 +125,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-26-17.14.30-1024x768.webp",
     "summary": "Pravnica i članica Republičke izborne komisije Sofija Mandić smatra da je postupak za predsedničke izbore pokazao koliko je zahtevno prikupiti potreban broj potpisa bez pomoći velikih stranaka i bez falsifikovanja. Posebno ističe da je rok za prikupljanje bio izuzetno kratak, budući da od raspisivanja do održavanja izbora prolazi svega 30 dana."
   },
-  "https://www.masina.rs/vecina-nastavnika-i-dalje-ne-moze-da-pristupi-e-dnevniku-roditelji-trazili-obustavu-nastave-zbog-poledice-i-hladnih-ucionica/": {
-    "source": "masina",
-    "title": "Većina nastavnika i dalje ne može da pristupi E-dnevniku, roditelji tražili obustavu nastave zbog poledice i hladnih učionica",
-    "url": "https://www.masina.rs/vecina-nastavnika-i-dalje-ne-moze-da-pristupi-e-dnevniku-roditelji-trazili-obustavu-nastave-zbog-poledice-i-hladnih-ucionica/",
-    "author": "Mašina",
-    "published": "2026-12-07T14:35:14+01:00",
-    "categories": [
-      "Društvo",
-      "Obrazovanje",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-07-14.33.53-1024x768.webp",
-    "summary": "Poslednjih dana nastavnici u Srbiji suočili su se sa višednevnim prekidom rada sistema E-dnevnik, a njegovo ponovno puštanje u funkciju, uz obaveznu prijavu putem aplikacije ConsentID, ne znači da mu svi zaposleni mogu pristupiti. Istovremeno, vremenske neprilike i problemi sa grejanjem u pojedinim delovima Beograda, ali i cele Srbije, otvorili su pitanje bezbednosti učenika i uslova u kojima se odvija nastava."
-  },
   "https://www.masina.rs/da-li-nas-ceka-povratak-busplusa/": {
     "source": "masina",
     "title": "Da li nas čeka povratak „BusPlusa“?",
@@ -1662,5 +1648,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-12.19.22-1024x768.webp",
     "summary": "Imajući u vidu da se na terenu i dalje sprovode složene aktivnosti i da postoje dodatni bezbednosni rizici, iz Ministarstva unutrašnjih poslova (MUP) saopštavaju da nekontrolisano korišćenje dronova na području Bariča može da ugrozi bezbednost pripadnika spasilačkih ekipa, ometa njihov rad i da dovede do novih neželjenih incidenata."
+  },
+  "https://www.masina.rs/otvoren-namenski-racun-za-prikupljanje-novcanih-sredstava-gradanima-barica/": {
+    "source": "masina",
+    "title": "Otvoren namenski račun za prikupljanje novčanih sredstava građanima Bariča",
+    "url": "https://www.masina.rs/otvoren-namenski-racun-za-prikupljanje-novcanih-sredstava-gradanima-barica/",
+    "author": "Mašina",
+    "published": "2026-12-14T14:42:34+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-14.40.04-1024x768.webp",
+    "summary": "Na broj računa 840-593845-95 svi građani mogu da uplate sredstva. Uplate iz inostranstva je moguće izvršiti na devizni račun broj 840-19855-24 , a devizne instrukcije za plaćanje su dostupne na sajtu Ministarstva finansija. „Pozivamo sve građane i privredne subjekte koji žele da pruže pomoć da uplate vrše na navedeni namenski račun, kako bi se obezbedilo objedinjeno prikupljanje sredstava“, piše na sajtu ministarstva."
   }
 }
