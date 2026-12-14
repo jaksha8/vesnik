@@ -237,30 +237,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2025/09/Oanvw4zwYJSmiljana_Milinkov-1024x680.webp",
     "summary": "Savet Filozofskog fakulteta u Novom Sadu trebalo je danas da odlučuje o razrešenju dekana Milivoja Alanovića, ali nije obezbeđen kvorum da se sednica održi. Na sednici se nisu pojavili predstavnici studenata i osnivača, tj. AP Vojvodine, kao i jedan zaposleni."
   },
-  "https://www.masina.rs/srce-saopstenje-vjt-a-povodom-smrti-studentkinje-krah-propagandne-kampanje-rezima/": {
-    "source": "masina",
-    "title": "SRCE: Saopštenje VJT-a povodom smrti studentkinje „krah propagandne kampanje režima“",
-    "url": "https://www.masina.rs/srce-saopstenje-vjt-a-povodom-smrti-studentkinje-krah-propagandne-kampanje-rezima/",
-    "author": "Mašina",
-    "published": "2026-12-07T11:47:33+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/03/Filozofski-fakultet-Beograd-1024x771.webp",
-    "summary": "Komentarišući saopštenje Višeg javnog tužilaštva u Beogradu, kojim se posle više od osam meseci konačno potvrđuje da smrt studentkinje Filozofskog fakulteta M. Ž. nije posledica bilo kog krivičnog dela, iz SRCE navode da ovo predstavlja potpuni krah višemesečne propagandne kampanje režima."
-  },
-  "https://studenti.org.rs/sr-lat/vesti/promena_noc/": {
-    "source": "studenti",
-    "title": "Promena ne dolazi preko noći",
-    "url": "https://studenti.org.rs/sr-lat/vesti/promena_noc/",
-    "author": "",
-    "published": "2026-12-07T12:00:00+01:00",
-    "categories": [],
-    "image": "https://studenti.org.rs/_astro/sajt%20pescanik.C1u92nJ4.webp",
-    "summary": "Svesni smo kritika , pitanja i različitih nagađanja koja se u javnosti pojavljuju prethodnih dana i nedelja. Uz podršku više od dva miliona i trista hiljada građana na proteklim izborima i ogromno ukazano poverenje, preuzeli smo i veliku odgovornost . Upravo zbog te odgovornosti prema svakom građaninu želimo da objasnimo zbog čega se na neka rešenja i dalje čeka i da na ovaj način pokušamo da odgovorimo na mnoga pitanja koja se postavljaju."
-  },
   "https://studenti.org.rs/sr-lat/vesti/suss32/": {
     "source": "studenti",
     "title": "SUSS karavan: 7. do 11. decembar",
@@ -1668,5 +1644,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-11.26.40.webp",
     "summary": "Crveni krst je ukazao da je stanovništvu Bariča najpotrebnija finansijska pomoć, zbog čega su Fondacija „Subotička Sinagoga“ i Muzička škola Subotica odlučili da što većem broju ljudi koje je zadesila tragedija, pruže konkretnu podršku. Iz Fondacije navode da se zbog kratkog perioda za organizaciju kocerta spisak učesnika i program proširuju iz sata u sat, a da će konačan program biti utvrđen u toku dana."
+  },
+  "https://www.masina.rs/srednjoskolci-sirom-srbije-danas-odaju-pocast-nastradalima-u-baricu/": {
+    "source": "masina",
+    "title": "Srednjoškolci širom Srbije danas odaju počast nastradalima u Bariču",
+    "url": "https://www.masina.rs/srednjoskolci-sirom-srbije-danas-odaju-pocast-nastradalima-u-baricu/",
+    "author": "Mašina",
+    "published": "2026-12-14T11:33:54+01:00",
+    "categories": [
+      "Društvo",
+      "Obrazovanje",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/03/IMG_20250514_115938-scaled-1024x771.webp",
+    "summary": "U pojedinim školama počast će se odati na početku nastave, dok će se u drugim školama učenici okupiti tokom međusmene. Inicijativu učenika podržava i Unija srednjoškolaca Srbije (UNSS), ukazujući na značaj negovanja kulture sećanja, empatije i solidarnosti među mladima. Kako saopštava UNSS, u više od 100 srednjih škola pokrenute su akcije solidarnosti u kojima učestvuju učenici, roditelji i nastavnici."
   }
 }
