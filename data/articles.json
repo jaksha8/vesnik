@@ -195,20 +195,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/09/photo_2026-09-10-12.09.03-1024x768.webp",
     "summary": "Rok za predaju potpisa podrške za kandidaturu na predstojećim predsedničkim izborima zakazanim za 27. decembar istekao je juče, 6. decembra u ponoć."
   },
-  "https://www.masina.rs/anem-nedopustivo-je-da-policijski-funkcioneri-koriste-svoj-polozaj-za-zastrasivanje-novinara/": {
-    "source": "masina",
-    "title": "ANEM: Nedopustivo je da policijski funkcioneri koriste svoj položaj za zastrašivanje novinara",
-    "url": "https://www.masina.rs/anem-nedopustivo-je-da-policijski-funkcioneri-koriste-svoj-polozaj-za-zastrasivanje-novinara/",
-    "author": "Mašina",
-    "published": "2026-12-07T12:46:32+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/11/2025-11-28-13.53.01.webp",
-    "summary": "Iz ANEM-a ocenjuju kao nedopustivo da visoki policijski funkcioneri umesto da odgovore na pitanja o zloupotrebama policijskih struktura, koriste svoj položaj za zastrašivanje novinara i sprečavanje objavljivanja informacija od javnog značaja."
-  },
   "https://studenti.org.rs/sr-lat/vesti/suss32/": {
     "source": "studenti",
     "title": "SUSS karavan: 7. do 11. decembar",
@@ -1630,5 +1616,47 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/IMG_20250514_115938-scaled-1024x771.webp",
     "summary": "U pojedinim školama počast će se odati na početku nastave, dok će se u drugim školama učenici okupiti tokom međusmene. Inicijativu učenika podržava i Unija srednjoškolaca Srbije (UNSS), ukazujući na značaj negovanja kulture sećanja, empatije i solidarnosti među mladima. Kako saopštava UNSS, u više od 100 srednjih škola pokrenute su akcije solidarnosti u kojima učestvuju učenici, roditelji i nastavnici."
+  },
+  "https://www.masina.rs/cls-srbija-da-aktivira-evropski-mehanizam-civilne-zastite/": {
+    "source": "masina",
+    "title": "CLS: Srbija da aktivira Evropski mehanizam civilne zaštite",
+    "url": "https://www.masina.rs/cls-srbija-da-aktivira-evropski-mehanizam-civilne-zastite/",
+    "author": "Mašina",
+    "published": "2026-12-14T12:52:57+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/baric-1024x768.webp",
+    "summary": "Nikola Jovanović, direktor Centra za lokalnu samoupravu (CLS) naglašava da je Srbija punopravna učesnica Evropskog mehanizma civilne zaštite, koji je do sada aktiviran više od 900 puta širom Evrope. „Njegovo aktiviranje bilo bi važno ne samo zbog posledica katastrofe u Bariču, već i kao prilika za obnovu sistema civilne zaštite i spasavanja u Srbiji, koji je godinama zapostavljan."
+  },
+  "https://www.masina.rs/rektor-koledza-evrope-danas-u-beogradu-razgovor-o-izazovima-eu-i-ulozi-mladih/": {
+    "source": "masina",
+    "title": "Rektor Koledža Evrope danas u Beogradu: Razgovor o izazovima EU i ulozi mladih",
+    "url": "https://www.masina.rs/rektor-koledza-evrope-danas-u-beogradu-razgovor-o-izazovima-eu-i-ulozi-mladih/",
+    "author": "Mašina",
+    "published": "2026-12-14T12:51:21+01:00",
+    "categories": [
+      "Društvo",
+      "Region",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2024/05/DSCF2492-1024x683.webp",
+    "summary": "Evropska kuća i Delegacija Evropske unije u Srbiji pozvale su zainteresovane građane da se priključe tribini u kojoj će učestvovati rektor Koledža Evrope dr Žoa Gomeš Kravinjo i Džulijan Vasalo, otpravnik poslova Delegacije Evropske unije u Srbiji. Razgovor će se voditi na engleskom jeziku, a prevod na srpski jezik je obezbeđen."
+  },
+  "https://www.masina.rs/nakon-tragedije-u-baricu-psg-trazi-istragu-o-eksploziji-srce-zahteva-obnovu-kuca/": {
+    "source": "masina",
+    "title": "Nakon tragedije u Bariču: PSG traži istragu o eksploziji, SRCE zahteva obnovu kuća",
+    "url": "https://www.masina.rs/nakon-tragedije-u-baricu-psg-trazi-istragu-o-eksploziji-srce-zahteva-obnovu-kuca/",
+    "author": "Mašina",
+    "published": "2026-12-14T12:49:01+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
+    "summary": "Pokret slobodnih građana (PSG) je poručio da je tragedija u Bariču tragedija svih građana Srbije, a da posebno poštovanje zaslužuju vatrogasci, spasioci i svi ljudi koji su rizikovali sopstvene živote da bi pomogli drugima. PSG zahteva potpunu i transparentu istragu o uzrocima eksplozije u fabrici „Prva iskra“ i navode da javnost i građani Bariča imaju pravo na jasne odgovore."
   }
 }
