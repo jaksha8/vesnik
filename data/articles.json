@@ -139,20 +139,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-07-14.33.53-1024x768.webp",
     "summary": "Poslednjih dana nastavnici u Srbiji suočili su se sa višednevnim prekidom rada sistema E-dnevnik, a njegovo ponovno puštanje u funkciju, uz obaveznu prijavu putem aplikacije ConsentID, ne znači da mu svi zaposleni mogu pristupiti. Istovremeno, vremenske neprilike i problemi sa grejanjem u pojedinim delovima Beograda, ali i cele Srbije, otvorili su pitanje bezbednosti učenika i uslova u kojima se odvija nastava."
   },
-  "https://www.masina.rs/u-subotu-protest-protiv-izgradnje-fabrike-cementa-u-ratarima/": {
-    "source": "masina",
-    "title": "U subotu protest protiv izgradnje fabrike cementa u Ratarima",
-    "url": "https://www.masina.rs/u-subotu-protest-protiv-izgradnje-fabrike-cementa-u-ratarima/",
-    "author": "Mašina",
-    "published": "2026-12-07T13:52:59+01:00",
-    "categories": [
-      "Vesti",
-      "Zagađenje",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/IMG_0421-1024x683.webp",
-    "summary": "Iz neformalne grupe „Ratari se pitaju“ najavili su protest protiv izgradnje fabrike cementa u Ratarima i tom prilikom saopštili su kako već mesecima stanovnici Ratara i Obrenovca izražavaju nezadovoljstvo ovim projektom, polazeći od činjenice da se predmetna lokacija nalazi između dve termoelektrane, u naseljenom mestu, kao i da lokalna zajednica nije konsultovana kada je reč o planiranju projekta."
-  },
   "https://www.masina.rs/da-li-nas-ceka-povratak-busplusa/": {
     "source": "masina",
     "title": "Da li nas čeka povratak „BusPlusa“?",
@@ -1634,5 +1620,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-14.11.22-1024x768.webp",
     "summary": "Građani su zatražili da se sva raspoloživa sredstva preusmere za pomoć ugroženima u Bariču. Inicijativu je za manje od jednog dana podržalo više od 1.500 građana i građanki, a zahtev sa prikupljenim potpisima je upućen Gradskom veću i Turističkoj organizaciji Grada Požarevca. „Za manje od jednog dana 1.590 ljudi je podržalo zahtev da se novac namenjen proslavi smeri tamo gde je trenutno najpotrebniji."
+  },
+  "https://www.masina.rs/batut-izdao-preporuke-za-stanovnike-barica-kako-da-se-zastite-i-kada-da-potraze-medicinsku-pomoc/": {
+    "source": "masina",
+    "title": "„Batut“ izdao preporuke za stanovnike Bariča, kako da se zaštite i kada da potraže medicinsku pomoć",
+    "url": "https://www.masina.rs/batut-izdao-preporuke-za-stanovnike-barica-kako-da-se-zastite-i-kada-da-potraze-medicinsku-pomoc/",
+    "author": "Mašina",
+    "published": "2026-12-14T13:56:45+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Zdravstvo"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-12.42.48-1024x768.webp",
+    "summary": "Institut za zdravlje Srbije „Dr Milan Jovanović Batut“ upozorio je građane Bariča, koji danas uz pratnju policije mogu da odu do svojih domova, da ne dodiruju oštećene instalacije i da ne pokušavaju samostalno da ih poprave. Iz „Batuta“ su naglasili građanima da ne diraju sumnjive predmete, hemikalije ili neobične naslage praha i tečnosti, već da se udalje i оdmаh оbаvеste pоliciјu (192) ili vаtrоgаscе (193)."
   }
 }
