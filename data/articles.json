@@ -13,20 +13,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2025/07/2025-07-04-15.51.26-3-1024x771.webp",
     "summary": "Iz dekanata Fakulteta dramskih umetnosti (FDU) smatraju da značaj Muzeja Jugoslovenske kinoteke u Kosovskoj ulici u Beogradu i istorijski i kulturološki verovatno nije potrebno posebno isticati kao i da bioskopska sala Muzeja kinoteke predstavljala je mesto okupljanja, stasavanja i sazrevanja generacija filmskih stvaralaca i ljubitelja filma decenijama unazad."
   },
-  "https://www.masina.rs/mitrovic-osnivanjem-pinkove-akademije-bezbednosti-salje-poruku-da-ce-biti-tvrd-orah/": {
-    "source": "masina",
-    "title": "Mitrović osnivanjem Pinkove akademije bezbednosti šalje poruku da će biti „tvrd orah”",
-    "url": "https://www.masina.rs/mitrovic-osnivanjem-pinkove-akademije-bezbednosti-salje-poruku-da-ce-biti-tvrd-orah/",
-    "author": "Mašina",
-    "published": "2026-12-07T17:35:24+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Marina Kostić Šulejić"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2024/12/policaj-1024x768.webp",
-    "summary": "U vesti o osnivanju Pinkove akademije bezbednosti na sajtu te televizije navodi se da je cilj takvog projekta „dodatno unapređenje bezbednosnog sektora, podizanje nivoa obučenosti i osposobljavanje ljudi za pravovremeno prepoznavanje i sprečavanje različitih bezbednosnih rizika.”\nKakvih tačno bezbednosnih rizika i kome upućenih, nema preciznog objašnjenja."
-  },
   "https://www.masina.rs/da-li-nas-ceka-povratak-busplusa/": {
     "source": "masina",
     "title": "Da li nas čeka povratak „BusPlusa“?",
@@ -1647,5 +1633,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/06/photo_2026-06-04-11.14.40-1024x768.webp",
     "summary": "Kako su saopštili, Grad Novi Sad je prethodno stavio na raspolaganje vatrogasno-spasilačke kapacitete, resurse Zavoda za hitnu medicinsku pomoć, mehanizaciju, vozila i opremu javnih komunalnih preduzeća, kao i mogućnost obezbeđivanja privremenog smeštaja. U znak poštovanja prema žrtvama i solidarnosti sa porodicama i svima koji su pogođeni ovom nesrećom, Grad Novi Sad ove godine neće organizovati tradicionalni doček Nove godine."
+  },
+  "https://www.masina.rs/obrazovanje-sa-edukacijom-za-reagovanje-u-vanrednim-situacijama-neophodnost-u-krizi/": {
+    "source": "masina",
+    "title": "Obrazovanje sa edukacijom za reagovanje u vanrednim situacijama – neophodnost u krizi",
+    "url": "https://www.masina.rs/obrazovanje-sa-edukacijom-za-reagovanje-u-vanrednim-situacijama-neophodnost-u-krizi/",
+    "author": "Mašina",
+    "published": "2026-12-14T17:37:02+01:00",
+    "categories": [
+      "Društvo",
+      "Obrazovanje",
+      "Aleksandar Markov"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-17.25.45-1024x768.webp",
+    "summary": "Predsednik Edu Foruma Aleksandar Markov kaže da ne postoji predmet ni u osnovnom ni u srednjem obrazovanju u Srbiji koji učenicima pruža detaljniju edukaciju za reagovanje u vanrednim situacijama i davanje prve pomoći. Izuzetak su, kako navodi, srednje medicinske škole koje po prirodi stvari podučavaju učenike o pružanju prve pomoći. On smatra da bi bilo korisno da učenici, jednako kao i nastavnici, prolaze periodične obuke."
   }
 }
