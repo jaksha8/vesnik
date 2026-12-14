@@ -83,20 +83,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/07/2026-07-20-13.09.00-1024x683.webp",
     "summary": "Na 11. redovnoj sednici Saveta Regulatornog tela za elektronske medije (REM) koja se održavala 7. decembra, odlučeno je da se TV Informer oduzme licenca i zabrani prikazivanje celokupnog programa u trajanju od sedam dana."
   },
-  "https://www.masina.rs/predsednik-opstine-indija-marko-gasic-podneo-ostavku/": {
-    "source": "masina",
-    "title": "Predsednik opštine Inđija Marko Gašić podneo ostavku",
-    "url": "https://www.masina.rs/predsednik-opstine-indija-marko-gasic-podneo-ostavku/",
-    "author": "Mašina",
-    "published": "2026-12-07T16:46:50+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/5814672673068486854.webp",
-    "summary": "Marko Gašić, predsednik opštine Inđija podneo je ostavku na ovoj poziciji. On je 8. novembra uz direktora JP „Inđija Put“ uhapšen prema nalogu Višeg javnog tužilaštva u Novom Sadu zbog sumnje na zloupotrebu službenog položaja."
-  },
   "https://www.masina.rs/da-li-nas-ceka-povratak-busplusa/": {
     "source": "masina",
     "title": "Da li nas čeka povratak „BusPlusa“?",
@@ -1689,5 +1675,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
     "summary": "Tragedije koje su se u kratkom vremenskom razmaku dogodile u Srbiji ponovo su otvorile pitanje kako se kao društvo suočavamo sa traumom i koliko je uopšte moguće oporaviti se od jednog događaja pre nego što nas pogodi sledeći. Nakon Ribnikara, Dubone i Malog Orašja, tragedije na železničkoj stanici u Novom Sadu i najnovijeg događaja u Bariču, osećaj sigurnosti i poverenja u svakodnevni život dodatno je narušen."
+  },
+  "https://www.masina.rs/strucnjaci-a-ne-politicari-u-prvom-planu-tokom-izvestavanja-o-krizi-u-baricu/": {
+    "source": "masina",
+    "title": "Stručnjaci, a ne političari u prvom planu tokom izveštavanja o krizi u Bariču",
+    "url": "https://www.masina.rs/strucnjaci-a-ne-politicari-u-prvom-planu-tokom-izvestavanja-o-krizi-u-baricu/",
+    "author": "Mašina",
+    "published": "2026-12-14T16:58:16+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-16.56.03-1024x768.webp",
+    "summary": "Bolja komunikacija institucija tokom ove krize je delimično, kaže psihološkinja Ana Ivanov, posledica prethodnih tragedija, iz kojih su se mogle izvući pouke koliko je važno kako, kada i ko se obraća javnosti. „Kada institucije funkcionišu i kada struka preuzme odgovornost za svoj deo posla, dobijamo osećaj da možemo nešto da promenimo, umesto da samo čekamo da nam neko odozgo kaže šta se desilo i šta dalje”, navodi psihološkinja Ana Ivanov."
   }
 }
