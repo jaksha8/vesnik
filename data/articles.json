@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/film-o-ubijanju-civila-u-gazi-naza-dostupan-besplatno-sirom-sveta/": {
-    "source": "masina",
-    "title": "Film o ubijanju civila u Gazi „NAZA“ dostupan besplatno širom sveta",
-    "url": "https://www.masina.rs/film-o-ubijanju-civila-u-gazi-naza-dostupan-besplatno-sirom-sveta/",
-    "author": "Mašina",
-    "published": "2026-12-08T13:46:10+01:00",
-    "categories": [
-      "Film",
-      "Kultura",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Dokumentarni-film-Naza-na-sajtu-Gardijana-1024x422.webp",
-    "summary": "Film su režirali Yuval Abraham i Rachel Szor, a sniman je tokom noći na krovovima Tel Aviva. Prema najavi Gardijana, dokumentarac detaljno prikazuje sisteme koji stoje iza „izraelskog planskog masovnog ubijanja palestinskih civila u Gazi“. Naslov filma „NAZA“ predstavlja skraćenicu koju, prema navodima Gardijana, izraelska vojska koristi kao eufemizam za broj civila za koje se očekuje da će biti ubijeni u vazdušnom napadu."
-  },
   "https://www.masina.rs/asns-zastava-oruzje-upozorava-na-urusavanje-fabrike-i-krsenje-radnickih-prava/": {
     "source": "masina",
     "title": "ASNS „Zastava oružje“ upozorava na urušavanje fabrike i kršenje radničkih prava",
@@ -1793,5 +1779,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-13.24.27-1024x768.webp",
     "summary": "Iako merenja pokazuju poboljšanje, iz Gradskog zavoda za javno zdravlje upozoravaju da se duži boravak u ovoj zoni i dalje ne preporučuje. Kako navode nadležni, prisustvo ovih čestica može izazvati iritaciju očiju i gornjih disajnih puteva. Dodaje se da ekipe Gradskog zavoda za javno zdravlje redovno sprovode merenja kvaliteta vazduha."
+  },
+  "https://www.masina.rs/vanredna-sednica-vlade-danas-u-14-casova/": {
+    "source": "masina",
+    "title": "Vanredna sednica Vlade danas u 14 časova",
+    "url": "https://www.masina.rs/vanredna-sednica-vlade-danas-u-14-casova/",
+    "author": "Mašina",
+    "published": "2026-12-15T13:54:33+01:00",
+    "categories": [
+      "Vesti",
+      "vanredna sednica",
+      "Vlada"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-50-09-1024x576.webp",
+    "summary": "Nakon vanredne sednice Vlade Srbije u tehničkom mandatu medijima će se obratiti predsednik Vlade u tehničkom mandatu Đuro Macut. Juče, 14. decembra, nakon vanredne sednice Vlade zasedao je i Republički štab za vanredne situacije, a posle ovih zasedanja uz Macuta obratili su se ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić i predsednik GO Obrenovac dr Miloš Peković."
   }
 }
