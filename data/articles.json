@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/rudarski-radovi-na-malkoj-golaji-mogli-bi-da-ugroze-izvore-dve-banje-i-arheolosko-naslede/": {
-    "source": "masina",
-    "title": "Rudarski radovi na Malkoj Golaji mogli bi da ugroze izvore dve banje i arheološko nasleđe",
-    "url": "https://www.masina.rs/rudarski-radovi-na-malkoj-golaji-mogli-bi-da-ugroze-izvore-dve-banje-i-arheolosko-naslede/",
-    "author": "Mašina",
-    "published": "2026-12-08T15:51:36+01:00",
-    "categories": [
-      "Prirodna dobra",
-      "Vesti",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Konferencija-za-medije-Zajecar-na-putu-rudnika-–-sta-je-sve-ugrozeno-udruzenja-Eko-Istok-1024x768.webp",
-    "summary": "Profesor Rudarsko-geološkog fakulteta u penziji Veselin Dragišić upozorio je da bi istražna okna duboka više od 1.500 metara, kojima se ulazi u rudno ležište, mogla da preseku vodonosne geološke formacije i promene prirodno kretanje podzemnih voda. „Da li će doći do presušivanja ili delimičnog presušivanja termomineralnih izvora, u ovom trenutku nemamo dovoljno podataka da bismo sa sigurnošću govorili."
-  },
   "https://www.masina.rs/medunarodni-dan-ljudskih-prava-panel-o-odgovornosti-i-buducnosti-institucija-u-srbiji/": {
     "source": "masina",
     "title": "Međunarodni dan ljudskih prava: Panel o odgovornosti i budućnosti institucija u Srbiji",
@@ -1779,5 +1765,15 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/5839008009307230849-1024x768.webp",
     "summary": "Nakon vanredne sednice Vlade u tehničkom mandatu medijima se obratio predsednik Vlade u tehničkom mandatu Đuro Macut koji je tom prilikom najavio da će svi meštani pogošeni nesrećom dobiti krov nad glavom i da se radi na pronalaženju trajnijeg rešenja. Grad Beograd će obezbediti trajniji smeštaj za građane koji su pogođeni ovom situacijom u odmaralištu Grada Beograda od 18. decembra."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/kucu_gradi/": {
+    "source": "studenti",
+    "title": "Solidarnost kuću gradi",
+    "url": "https://studenti.org.rs/sr-lat/vesti/kucu_gradi/",
+    "author": "",
+    "published": "2026-12-15T15:47:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/IMG_5673.D0ethhX9.webp",
+    "summary": "S obzirom na razmere tragedije koja je zadesila Barič i okolinu, apelujemo na stručne institucije i udruženja, građevinske kompanije, proizvođače građevinskog materijala i telekomunikacione kompanije da, kada se za to steknu uslovi i u skladu sa svojim mogućnostima, stave sve svoje kapacitete na raspolaganje nadležnim organima."
   }
 }
