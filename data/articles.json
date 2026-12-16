@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/gotovo-3-000-spornih-potpisa-za-nestorovicevu-kandidaturu-crta-najavljuje-krivicne-prijave/": {
-    "source": "masina",
-    "title": "Gotovo 3.000 spornih potpisa za Nestorovićevu kandidaturu, CRTA najavljuje krivične prijave",
-    "url": "https://www.masina.rs/gotovo-3-000-spornih-potpisa-za-nestorovicevu-kandidaturu-crta-najavljuje-krivicne-prijave/",
-    "author": "Mašina",
-    "published": "2026-12-09T16:44:20+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2018/03/kkutija-1024x683.webp",
-    "summary": "On ukazuje i na problematične izjave pojedinih predsedničkih kandidata o postupcima RIK-a, kao i na razlike u njihovoj dosadašnjoj aktivnosti na terenu tokom kampanje. „Sve ovo što se dešavalo oko kandidature Branimira Nestorovića ponovo pokazuje gde je zapravo dovela nekažnjivost u izbornim procesima. I sada se, na kraju 2026."
-  },
   "https://www.masina.rs/razgovor-o-religiji-rodnom-identitetu-i-lgbt-osobama-u-ifdt-u/": {
     "source": "masina",
     "title": "Razgovor o religiji, rodnom identitetu i LGBT+ osobama u IFDT-u",
@@ -1713,5 +1699,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/rem-1024x768.webp",
     "summary": "Na današnjoj 12. redovnoj sednici Saveta Regulatornog tela za elektronske medije (REM) doneta je odluka da se Televiziji Pink zabrani emitovanje Nacionalnog dnevnika u trajanju od tri dana. Prijava protiv ove televizije odnosila se na direktan prenos nastupa nosioca liste „Aleksandar Vučić-Ujedinjena Srbija“ u Nacionalnom dnevniku 13."
+  },
+  "https://www.masina.rs/napadi-na-poslanicu-petrovic-jilih-pokazatelj-da-je-ravnopravnost-lgbt-osoba-i-dalje-nepozeljna-tema-u-javnom-prostoru/": {
+    "source": "masina",
+    "title": "Napadi na poslanicu Petrović Jilih, pokazatelj da je ravnopravnost LGBT+ osoba i dalje nepoželjna tema u javnom prostoru",
+    "url": "https://www.masina.rs/napadi-na-poslanicu-petrovic-jilih-pokazatelj-da-je-ravnopravnost-lgbt-osoba-i-dalje-nepozeljna-tema-u-javnom-prostoru/",
+    "author": "Mašina",
+    "published": "2026-12-16T16:33:38+01:00",
+    "categories": [
+      "Društvo",
+      "Ljudska prava",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-11-12.41.22-1024x768.webp",
+    "summary": "Tokom sednice Odbora, Marina Petrović Jilih otvorila je pitanja diskriminacije LGBT+ osoba u Srbiji, pravnog položaja istopolnih parova i načina na koji se u obrazovanju govori o seksualnim različitostima. Na njen predlog, dnevni red proširen je raspravom o primeni Zakona o zabrani diskriminacije u odnosu na kvir populaciju, uz predloge mera za suzbijanje verbalnog i fizičkog nasilja nad LGBT+ osobama."
   }
 }
