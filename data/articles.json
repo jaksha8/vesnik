@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/nuns-hitno-procesuirati-odgovorne-za-pretnje-zoranu-gavrilovicu-i-ivanu-radaku/": {
-    "source": "masina",
-    "title": "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku",
-    "url": "https://www.masina.rs/nuns-hitno-procesuirati-odgovorne-za-pretnje-zoranu-gavrilovicu-i-ivanu-radaku/",
-    "author": "Mašina",
-    "published": "2026-12-10T15:24:01+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/02/2026-02-27-11.17.08-1024x768.webp",
-    "summary": "Zoran Gavrilović prijavio je policiji pretnje koje mu je telefonskim putem uputila osoba koja se predstavila kao penzionisani pukovnik Državne bezbednosti (DB). Prema navodima iz prijave, Gavrilović je u periodu od 5. do 10."
-  },
   "https://www.masina.rs/slavko-curuvija-fondacija-visoki-savet-sudstva-hitno-da-postupi-u-slucaju-curuvija-kako-ne-bi-doslo-do-zastarelosti/": {
     "source": "masina",
     "title": "Slavko Ćuruvija fondacija: Visoki savet sudstva hitno da postupi u slučaju Ćuruvija kako ne bi došlo do zastarelosti",
@@ -1704,5 +1690,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Raspisane-poternice-za-Isidorom-Kovacevic-u-Sapcu.webp",
     "summary": "Pre pet godina, nakon ekoloških protesta i blokade mosta u Šapcu, fotografije novinarke Isidore Kovačević našle su se na plakatima koji su osvanuli širom grada. Na njima je bila označena kao osoba za kojom se traga, uz obećanu nagradu. Plakati su se pojavili nakon što je javno pisala o ljudima koji su tokom protesta napali građane i objavljivala njihove fotografije i podatke."
+  },
+  "https://www.masina.rs/radenkovacka-suma-medu-retkim-ocuvanim-starim-hrastovim-sumama-u-srbiji-pokrenuta-inicijativa-za-njenu-zastitu/": {
+    "source": "masina",
+    "title": "Radenkovačka šuma među retkim očuvanim starim hrastovim šumama u Srbiji, pokrenuta inicijativa za njenu zaštitu",
+    "url": "https://www.masina.rs/radenkovacka-suma-medu-retkim-ocuvanim-starim-hrastovim-sumama-u-srbiji-pokrenuta-inicijativa-za-njenu-zastitu/",
+    "author": "Mašina",
+    "published": "2026-12-17T15:30:04+01:00",
+    "categories": [
+      "Prirodna dobra",
+      "Vesti",
+      "Životna sredina"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Radenkovacka-suma-kod-Sokobanje-1024x683.webp",
+    "summary": "Radenkovačka šuma, u blizini sela Radenkovac kod Sokobanje, jedna je od retkih šumskih celina u Srbiji u kojoj su sačuvana stabla hrasta kitnjaka i cera stara više stotina godina. Društvo za zaštitu i proučavanje ptica Srbije (DZPPS), u saradnji sa Sokobanjskim ekološkim društvom (SED) upozoravaju da je postupak zaštite Radenkovačke šume Ministarstvo zaštite životne sredine pokrenulo još 2022."
   }
 }
