@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/novinarske-organizacije-i-sindikati-iz-hrvatske-slovenije-i-srbije-ujedinjeni-u-odbrani-nezavisnog-novinarstva/": {
-    "source": "masina",
-    "title": "Novinarske organizacije i sindikati iz Hrvatske, Slovenije i Srbije: Ujedinjeni u odbrani nezavisnog novinarstva",
-    "url": "https://www.masina.rs/novinarske-organizacije-i-sindikati-iz-hrvatske-slovenije-i-srbije-ujedinjeni-u-odbrani-nezavisnog-novinarstva/",
-    "author": "Mašina",
-    "published": "2026-12-10T13:00:44+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/Press-TV-kamere-1024x768.webp",
-    "summary": "Kako navode, novinari i novinarke iz redakcija u Hrvatskoj, Sloveniji i Srbiji, sedam meseci nakon prvih upozorenja, i dalje nemaju odgovore na ključna pitanja o vlasništvu, finansiranju, budućnosti redakcija i garancijama uređivačke nezavisnosti. „U Srbiji zaposleni upozoravaju na odlaganje isplate zarada, ukidanje godišnjih nagrada i poteškoće u finansiranju redovnog poslovanja."
-  },
   "https://www.masina.rs/masina-dobitnica-nagrade-za-doprinos-u-zastiti-ljudskih-prava/": {
     "source": "masina",
     "title": "Mašina dobitnica nagrade za doprinos u zaštiti ljudskih prava",
@@ -1705,5 +1691,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-16-17.12.41-1024x768.webp",
     "summary": "Na teritoriji opštine Obrenovac i dalje je na snazi privremeni režim javnog prevoza zbog posledica eksplozije u fabrici „Prva Iskra“ u Bariču. Kako je saopštila Gradska opština Obrenovac, u toku je pregled trasa kako bi se utvrdilo kada i pod kojim uslovima može da bude uspostavljen redovan saobraćaj na svim linijama."
+  },
+  "https://www.masina.rs/stanovnici-naselja-stepa-stepanovic-ponovo-protiv-izgradnje-benzinske-stanice-rok-za-primedbe-23-decembar/": {
+    "source": "masina",
+    "title": "Stanovnici naselja Stepa Stepanović ponovo protiv izgradnje benzinske stanice, rok za primedbe 23. decembar",
+    "url": "https://www.masina.rs/stanovnici-naselja-stepa-stepanovic-ponovo-protiv-izgradnje-benzinske-stanice-rok-za-primedbe-23-decembar/",
+    "author": "Mašina",
+    "published": "2026-12-17T12:58:42+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "benzinska stanica"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2018/07/4-1024x683.webp",
+    "summary": "Sekretarijat za urbanizam i građevinske poslove Grada Beograda objavio je 10. decembra oglas o javnoj prezentaciji urbanističkog projekta za izgradnju benzinske stanice na lokaciji GP02, na delu katastarske parcele 7764/64 KO Voždovac. Projektom je predviđena i korekcija položaja autobuske stanice „Izolacija” u Bulevaru Peka Dapčevića, a investitor je firma „NEW IMOBILIA DEVELOP”."
   }
 }
