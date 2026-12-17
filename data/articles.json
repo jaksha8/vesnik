@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/studentski-pokret-pred-izazovom-krizne-komunikacije-javnost-trazi-jasnije-informacije/": {
-    "source": "masina",
-    "title": "Studentski pokret pred izazovom krizne komunikacije, javnost traži jasnije informacije",
-    "url": "https://www.masina.rs/studentski-pokret-pred-izazovom-krizne-komunikacije-javnost-trazi-jasnije-informacije/",
-    "author": "Mašina",
-    "published": "2026-12-10T14:51:54+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/02/2026-02-12-22.19.53-1024x768.webp",
-    "summary": "Informacija o navodnom izboru Jugoslava Gašića za mandatara za sastav nove Vlade Srbije dospela je u medije, ali se tokom jučerašnjeg dana nije moglo jasno utvrditi da li je takva odluka zaista doneta. Smenjivale su se informacije da je Gašić izabran, da odluka još nije konačna, kao i da se o tome neće ponovo raspravljati."
-  },
   "https://www.masina.rs/nuns-hitno-procesuirati-odgovorne-za-pretnje-zoranu-gavrilovicu-i-ivanu-radaku/": {
     "source": "masina",
     "title": "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku",
@@ -1704,5 +1690,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-17-14.15.34-1024x768.webp",
     "summary": "U istraživanju koje je danas predočila organizacija Transparentnost Srbija analiziralo se u kojoj meri je Zakon o upravljanju  privrednim društvima u vlasništvu Republike Srbije iz 2023. godine kojim je većina republičkih javnih preduzeća transformisana u D.O.O. i AD rezultirala povećanjem transparentnosti, da li članovi organa upravljanja ispunjavaju zakonske uslove po pitanju stručnosti i iskustva i da li se nešto promenilo sa hroničnim „v.d."
+  },
+  "https://www.masina.rs/pet-godina-od-poternica-u-sapcu-niko-nije-odgovarao-zbog-straha-se-odselila-iz-grada/": {
+    "source": "masina",
+    "title": "Pet godina od poternica u Šapcu niko nije odgovarao, zbog straha se odselila iz grada",
+    "url": "https://www.masina.rs/pet-godina-od-poternica-u-sapcu-niko-nije-odgovarao-zbog-straha-se-odselila-iz-grada/",
+    "author": "Mašina",
+    "published": "2026-12-17T14:47:32+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Raspisane-poternice-za-Isidorom-Kovacevic-u-Sapcu.webp",
+    "summary": "Pre pet godina, nakon ekoloških protesta i blokade mosta u Šapcu, fotografije novinarke Isidore Kovačević našle su se na plakatima koji su osvanuli širom grada. Na njima je bila označena kao osoba za kojom se traga, uz obećanu nagradu. Plakati su se pojavili nakon što je javno pisala o ljudima koji su tokom protesta napali građane i objavljivala njihove fotografije i podatke."
   }
 }
