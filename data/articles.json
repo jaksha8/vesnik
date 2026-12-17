@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/asns-ljudska-prava-pocinju-na-radnom-mestu/": {
-    "source": "masina",
-    "title": "ASNS: Ljudska prava počinju na radnom mestu",
-    "url": "https://www.masina.rs/asns-ljudska-prava-pocinju-na-radnom-mestu/",
-    "author": "Mašina",
-    "published": "2026-12-10T12:20:20+01:00",
-    "categories": [
-      "Ekonomija",
-      "Radna prava",
-      "ASNS"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/photo_2026-04-29_14-32-07-1024x575.webp",
-    "summary": "Ističu da je današnji svet pored ogromnog napretka ispunjen pokušajima devalvacije ljudskih prava, a naročito prava siromašnih građana i prava radnika. „Sindikalni pokret u svetu, a u Srbiji Asocijacija slobodnih i nezavisnih sindikata, predstavljaju dosledne borce za ljudske slobode i prava. Za ASNS ljudska prava nisu apstraktna kategorija."
-  },
   "https://www.masina.rs/novinarske-organizacije-i-sindikati-iz-hrvatske-slovenije-i-srbije-ujedinjeni-u-odbrani-nezavisnog-novinarstva/": {
     "source": "masina",
     "title": "Novinarske organizacije i sindikati iz Hrvatske, Slovenije i Srbije: Ujedinjeni u odbrani nezavisnog novinarstva",
@@ -1705,5 +1691,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2025/10/Capture1.webp",
     "summary": "Podaci o postupanju institucija u slučajevima napada na novinare pokazuju ozbiljne probleme u procesuiranju ovih slučajeva, posebno kada je reč o radu policije. Tužilac Vrhovnog javnog tužilaštva Branko Stamenković ocenio je rezultate kao poražavajuće, posebno ukazujući na veliki broj predmeta u kojima policija još nije postupila."
+  },
+  "https://www.masina.rs/izmenjene-linije-prevoza-do-barica-gradanima-savetovano-da-ne-koriste-voce-i-povrce-iz-basta/": {
+    "source": "masina",
+    "title": "Izmenjene linije prevoza do Bariča, građanima savetovano da ne koriste voće i povrće iz bašta",
+    "url": "https://www.masina.rs/izmenjene-linije-prevoza-do-barica-gradanima-savetovano-da-ne-koriste-voce-i-povrce-iz-basta/",
+    "author": "Mašina",
+    "published": "2026-12-17T12:25:53+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-16-17.12.41-1024x768.webp",
+    "summary": "Na teritoriji opštine Obrenovac i dalje je na snazi privremeni režim javnog prevoza zbog posledica eksplozije u fabrici „Prva Iskra“ u Bariču. Kako je saopštila Gradska opština Obrenovac, u toku je pregled trasa kako bi se utvrdilo kada i pod kojim uslovima može da bude uspostavljen redovan saobraćaj na svim linijama."
   }
 }
