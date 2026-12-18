@@ -1,32 +1,4 @@
 {
-  "https://www.masina.rs/zbor-gradana-stari-grad-u-nedelju-u-kafe-baru-16-prikupilja-sredstva-za-mlade-iz-svratista/": {
-    "source": "masina",
-    "title": "Zbor građana Stari grad u nedelju u Kafe baru 16 prikupilja sredstva za mlade iz Svratišta",
-    "url": "https://www.masina.rs/zbor-gradana-stari-grad-u-nedelju-u-kafe-baru-16-prikupilja-sredstva-za-mlade-iz-svratista/",
-    "author": "Mašina",
-    "published": "2026-12-11T11:28:56+01:00",
-    "categories": [
-      "Društvo",
-      "Ljudska prava",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/03/deca-uce-da-pisu-1.webp",
-    "summary": "Zbor građana Stari grad poziva građane da kroz druženje, praznični bazar. Ilustraciju i muziku prikupe sredstva za decu i mlade iz Svratišta. Kako navode, posetioce očekuje bazar i licitacija na kojoj će moći da osvoje karte za pozorište, stand-up nastup, kao i relikvije sa građanskih i studentskih protesta."
-  },
-  "https://www.masina.rs/netanjahu-vise-nije-premijer-izraela-nema-garancija-za-radikalnu-promenu-odnosa-prema-palestincima/": {
-    "source": "masina",
-    "title": "Netanjahu više nije premijer Izraela, nema garancija za radikalnu promenu odnosa prema Palestincima",
-    "url": "https://www.masina.rs/netanjahu-vise-nije-premijer-izraela-nema-garancija-za-radikalnu-promenu-odnosa-prema-palestincima/",
-    "author": "Mašina",
-    "published": "2026-12-11T11:19:17+01:00",
-    "categories": [
-      "Politika",
-      "Svet",
-      "Benjamin Netanjahu"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/photo_2026-04-30-14.27.08-1024x768.webp",
-    "summary": "Netanjahu i njegova desničarska koalicija izgubili su većinu u Knesutu na izborima 27. oktobra, ali budući da nijedna opcija samostalni nije imala većinu, usledile su višenedeljni pregovori oko formiranja Vlade. Ajzenkot, novi premijer Izraela, bivši je načelnik Generalštaba izraelske vojske i predsednik nove partije Jašar."
-  },
   "https://studenti.org.rs/sr-lat/vesti/sportska_hala_kim/": {
     "source": "studenti",
     "title": "Naoružana lica upala su u sportsku halu u Kosovskoj Mitrovici",
@@ -1680,5 +1652,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/06/IMG_7977-scaled-1-1024x768.webp",
     "summary": "Navode da instrukcije iz Ministarstva zdravlja za produženje ugovora još uvek nisu stigle, a radnicima je savetovano da iskoriste preostale dane godišnjeg odmora do kraja godine, u slučaju prestanka radnog odnosa. „Na pojedinim odeljenjima Opšte bolnice dovedena je u pitanje sama organizacija rada. Od ionako nedovoljnog broja zaposlenih na internom odeljenju, petoro radnika nije dobilo produženje ugovora."
+  },
+  "https://www.masina.rs/ris-gradani-odbranili-gornjacke-planine-od-spornih-planskih-resenja/": {
+    "source": "masina",
+    "title": "RIS: Građani odbranili Gornjačke planine od spornih planskih rešenja",
+    "url": "https://www.masina.rs/ris-gradani-odbranili-gornjacke-planine-od-spornih-planskih-resenja/",
+    "author": "Mašina",
+    "published": "2026-12-18T11:30:27+01:00",
+    "categories": [
+      "Prirodna dobra",
+      "Vesti",
+      "Životna sredina"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/04/photo_2026-04-23-13.06.01-1024x768.webp",
+    "summary": "Kako navode iz ovog udruženja, tome je prethodilo višenedeljno angažovanje ekoloških organizacija, stručnjaka, predstavnika javnosti, koji su od lokalne samouprave više puta zahtevali da se sporne tačke uklone sa dnevnog reda."
+  },
+  "https://www.masina.rs/sapic-porodice-iz-barica-od-ponedeljka-na-avali-muskarci-od-utorka-u-arandelovcu/": {
+    "source": "masina",
+    "title": "Šapić: Porodice iz Bariča od ponedeljka na Avali, muškarci od utorka u Aranđelovcu",
+    "url": "https://www.masina.rs/sapic-porodice-iz-barica-od-ponedeljka-na-avali-muskarci-od-utorka-u-arandelovcu/",
+    "author": "Mašina",
+    "published": "2026-12-18T11:03:31+01:00",
+    "categories": [
+      "Društvo",
+      "Stanovanje",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/sapic-2-1024x576.webp",
+    "summary": "Šapić je naveo da će se prostor na Avali pripremiti u toku vikenda, nakon čega će u ponedeljak porodice moći da se premeste tamo. „Tamo će boraviti nekoliko meseci do konačnog rešavanja njihovog stambenog pitanja i u prilike da se vrate u svoje buduće nove domove. Obezbedićemo deci koja budu bila tamo odlazak u vrtiće i škole u okruženju."
   }
 }
