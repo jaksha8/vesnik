@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/cins-sns-za-parlamentarne-izbore-potrosio-milijardu-studentska-lista-dvostruko-manje/": {
-    "source": "masina",
-    "title": "CINS: SNS za parlamentarne izbore potrošio milijardu, Studentska lista dvostruko manje",
-    "url": "https://www.masina.rs/cins-sns-za-parlamentarne-izbore-potrosio-milijardu-studentska-lista-dvostruko-manje/",
-    "author": "Mašina",
-    "published": "2026-12-11T13:49:14+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/06/photo_2026-06-29-16.36.51-1024x768.webp",
-    "summary": "Iz Centra za istraživačko novinarstvo Srbije ( CINS ) navode da su za Srpsku naprednu stranku (SNS) ovi parlamentarni izbori bili najskuplji do sada. Trošak od milijardu dinara premašio je i njihovo do sada najskuplju kampanju iz 2014. godina od 940 miliona dinara, ističu u tekstu."
-  },
   "https://www.masina.rs/pasalic-je-bio-zastitnik-policije-a-ne-gradana-inicijative-za-njegovo-razresenje-traju-od-2017/": {
     "source": "masina",
     "title": "„Pašalić je bio zaštitnik policije, a ne građana“, inicijative za njegovo razrešenje traju od 2017.",
@@ -1670,5 +1656,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2022/06/linglong_marko-miletic-1024x683.webp",
     "summary": "Radio-televizija Srbije ( RTS ) je prenela da je u fabrici Linglong smrtno nastradao radnik kineskog državljanstva, a policija je po prijavi izašla na lice mesta i obavestila Osnovno javno tužilaštvo Zrenjanin. Rad u fabrici je obustavljen, dok okolnosti pod kojima se smrti slučaj desio i dalje nisu saopštene."
+  },
+  "https://www.masina.rs/izvoz-oruzja-iz-srbije-bez-adekvatne-strategije-i-uz-niske-standarde-bezbednosti-na-radu/": {
+    "source": "masina",
+    "title": "Izvoz oružja iz Srbije: Bez adekvatne strategije i uz niske standarde bezbednosti na radu",
+    "url": "https://www.masina.rs/izvoz-oruzja-iz-srbije-bez-adekvatne-strategije-i-uz-niske-standarde-bezbednosti-na-radu/",
+    "author": "Mašina",
+    "published": "2026-12-18T13:54:53+01:00",
+    "categories": [
+      "Ekonomija",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/02/2026-02-12-22.10.55-1024x768.webp",
+    "summary": "Melanija Lojpur iz Inicijative za demokratski socijalizam (IDS) kaže da se oni ne zalažu za potpunu zabranu izvoza, ali da on mora biti, kako kaže demokratski kontrolisan i ograničen etičkim i pravnim kriterijumima. „Srbija ne sme da izvozi oružje, vojnu opremu, niti da ostvaruje neke oblike vojno-tehničke saradnje sa državama čije su vlasti ili institucije odgovorne za ratne zločine ili za neke druge grube povrede međunarodnog prava."
   }
 }
