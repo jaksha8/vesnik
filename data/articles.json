@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/komunikacijska-barijera-za-javne-usluge-nedostupna-zona-za-gluve/": {
-    "source": "masina",
-    "title": "Komunikacijska barijera za javne usluge: Nedostupna zona za gluve",
-    "url": "https://www.masina.rs/komunikacijska-barijera-za-javne-usluge-nedostupna-zona-za-gluve/",
-    "author": "Mašina",
-    "published": "2026-12-11T17:35:34+01:00",
-    "categories": [
-      "Društvo",
-      "Ljudska prava",
-      "Analiza"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/09/1788359840257885-1024x768.webp",
-    "summary": "Borivoje Matić iz inicijative „Borba gluvih“ govori da javne usluge još uvek nisu dovoljno prilagođene gluvim ljudima. „Mi gluvi svakodnevno nailazimo na probleme koje ljudi koji čuju uglavnom ne primećuju. Na primer, kada gledamo televiziju, često nemamo prevod ili titl."
-  },
   "https://www.masina.rs/bezbednost-i-zdravlje-na-radu-problem-nije-u-zakonu-vec-u-njegovoj-primeni/": {
     "source": "masina",
     "title": "Bezbednost i zdravlje na radu: Problem nije u Zakonu, već u njegovoj primeni",
@@ -1744,5 +1730,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-50-09-1024x576.webp",
     "summary": "Spasojević Brkić smatra da je novi model izbora mandatara dobar upravo zato što uključuje različite aktere u proces odlučivanja, a predviđen je i rok za objavljivanje imena kandidata. „Model je dobar jer uključuje sve. Predlažu i odlučuju i studenti i poslanici, a jasan je i rok."
+  },
+  "https://www.masina.rs/sta-nam-je-pokazala-nedelja-nakon-eksplozije-u-baricu/": {
+    "source": "masina",
+    "title": "Šta nam je pokazala nedelja nakon eksplozije u Bariču",
+    "url": "https://www.masina.rs/sta-nam-je-pokazala-nedelja-nakon-eksplozije-u-baricu/",
+    "author": "Mašina",
+    "published": "2026-12-18T17:37:36+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "andrej ševo"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/5848339439938115584-1024x768.webp",
+    "summary": "Prema zvanično potvrđenim informacijama, u eksploziji koja se dogodila 12. decembra oko 3 sata izjutra stradalo je 16 osoba, među kojima je jedan vatrogasac-spasilac i pripadnica Žandarmerije, a više od 1.700 osoba zatražilo je medicinsku pomoć. Dani nakon tragedije pokazali su izrazitu mobilizaciju građana i želju da se pojedincima iz Bariča i okolnih mesta pogođenih eksplozijom pruži adekvatna pomoć."
   }
 }
