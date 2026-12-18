@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/strajk-so-ateljea-212-zaposleni-upozoravaju-na-urusavanje-institucije/": {
-    "source": "masina",
-    "title": "Štrajk SO Ateljea 212: Zaposleni upozoravaju na urušavanje institucije",
-    "url": "https://www.masina.rs/strajk-so-ateljea-212-zaposleni-upozoravaju-na-urusavanje-institucije/",
-    "author": "Mašina",
-    "published": "2026-12-11T16:50:12+01:00",
-    "categories": [
-      "Kultura",
-      "Pozorište",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/5828005282347422081-1024x768.webp",
-    "summary": "Mašina je proteklih meseci pisala o izraženoj represiji u kulturi, a na probleme ukazivali su zaposleni kulturnih ustanova širom Srbije. U Srpskom narodnom pozorištu, Narodnom pozorištu i Šabačkom pozorištu, nezadovoljstvo u upravljanju rezultiralo je javnim zahtevima za smenama i vraćanjem ugleda institucijama koje su oblikovale generacije publike i radnika u kulturi. Sindikalna organizacija Muzeja Jugoslavije održala je 1."
-  },
   "https://www.masina.rs/novinarska-udruzenja-traze-hitan-sastanak-sa-odborom-za-kulturu-zbog-izbora-komisija-za-medijske-konkurse/": {
     "source": "masina",
     "title": "Novinarska udruženja traže hitan sastanak sa Odborom za kulturu zbog izbora komisija za medijske konkurse",
@@ -1744,5 +1730,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/01/photo_2026-01-12-14.45.36-1024x768.webp",
     "summary": "Kako navodi ANEM, Brunčević je podneo prijavu Policijskoj upravi u Novom Pazaru zbog višemesečnog diskreditovanja i uznemiravanja. „ANEM zahteva hitno postupanje policije, identifikovanje administratora profila ’Sandžačka hava’ i dalje procesuiranje zbog ugrožavanja bezbednosti novinara i njegove porodice. Do kulminacije targetiranja Brunčevića došlo je kada je doveden u vezu sa pokušajem paljenja novogodišnje jelke u centru Novog Pazara."
+  },
+  "https://www.masina.rs/bcbp-pokrenuli-smo-dijalog-o-buducnosti-bezbednosno-obavestajnog-sistema-u-srbiji/": {
+    "source": "masina",
+    "title": "BCBP: Pokrenuli smo dijalog o budućnosti bezbednosno-obaveštajnog sistema u Srbiji",
+    "url": "https://www.masina.rs/bcbp-pokrenuli-smo-dijalog-o-buducnosti-bezbednosno-obavestajnog-sistema-u-srbiji/",
+    "author": "Mašina",
+    "published": "2026-12-18T16:49:25+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "BCBP"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-16.18.16-1024x629.webp",
+    "summary": "Iz BCBP govore da su službe bezbednosti tokom vladavine Srpske napredne stranke korišćene za zaštitu političke vlasti i njenih interesa, a da su time narušeni njihova profesionalna samostalnost i poverenje javnosti, ali i ugrožena nacionalna bezbednost. „Tokom okruglog stola razgovaralo se o dva moguća reformska pravca – temeljnoj reformi postojećih službi i njihovom rasformiranju uz uspostavljanje novih institucija."
   }
 }
