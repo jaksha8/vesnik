@@ -1,14 +1,4 @@
 {
-  "https://studenti.org.rs/sr-lat/vesti/dani_zalosti/": {
-    "source": "studenti",
-    "title": "Dani žalosti",
-    "url": "https://studenti.org.rs/sr-lat/vesti/dani_zalosti/",
-    "author": "",
-    "published": "2026-12-12T16:55:00+01:00",
-    "categories": [],
-    "image": "https://studenti.org.rs/_astro/DANI%20ZALOSTI.BtGJt8t3.webp",
-    "summary": "Izražavamo najiskrenije saučešće porodicama i prijateljima nastradalih u današnjoj tragediji. Vlada Republike Srbije proglasila je trodnevnu žalost, počev od 13. decembra 2026."
-  },
   "https://www.masina.rs/trodnevna-zalost-zbog-nesrece-u-baricu/": {
     "source": "masina",
     "title": "Trodnevna žalost zbog nesreće u Bariču",
