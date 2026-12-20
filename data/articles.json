@@ -1504,5 +1504,19 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/GRAdjEVINA.CwCiywBI.webp",
     "summary": ""
+  },
+  "https://www.masina.rs/sv-nikola-u-baricu/": {
+    "source": "masina",
+    "title": "Sv. Nikola u Bariču",
+    "url": "https://www.masina.rs/sv-nikola-u-baricu/",
+    "author": "Uroš Arsić",
+    "published": "2026-12-20T18:46:52+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-20-11.01.22-1024x768.webp",
+    "summary": "Radovan Joksić je bio radnik Prve Iskre trideset godina gde je i dočekao penziju. Slavu je ove godine  obeležio u garaži porodične kuće u centru Bariča koja je pretrpela značajna oštećenja."
   }
 }
