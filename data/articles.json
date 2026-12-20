@@ -1,14 +1,4 @@
 {
-  "https://studenti.org.rs/sr-lat/vesti/tragedija_baric/": {
-    "source": "studenti",
-    "title": "Saopštenje povodom tragedije u Bariču",
-    "url": "https://studenti.org.rs/sr-lat/vesti/tragedija_baric/",
-    "author": "",
-    "published": "2026-12-13T17:18:00+01:00",
-    "categories": [],
-    "image": "https://studenti.org.rs/_astro/saicicsaopstenjesajt.CSwbvqbL.webp",
-    "summary": "Saučestvujem u bolu porodica koje su u tragediji u Bariču izgubili svoje najmilije. Molim se Gospodu za pokoj duša žrtava i brz oporavak povređenih. Učinimo sve kako bismo im pružili utehu, omogućili kvalitetan život i što pre obezbedili krov nad glavom!"
-  },
   "https://studenti.org.rs/sr-lat/vesti/zdravstvo_dopis/": {
     "source": "studenti",
     "title": "Dopis upućen direktorima zdravstvnih ustanova",
@@ -1513,6 +1503,16 @@
     "published": "2026-12-18T23:59:00+01:00",
     "categories": [],
     "image": "https://studenti.org.rs/_astro/premijer1.DC-yoIxw.webp",
+    "summary": ""
+  },
+  "https://studenti.org.rs/sr-lat/vesti/baric-bezbedno/": {
+    "source": "studenti",
+    "title": "Bezbednost na prvom mestu: radne akcije u Bariču nakon stručnih pregleda",
+    "url": "https://studenti.org.rs/sr-lat/vesti/baric-bezbedno/",
+    "author": "",
+    "published": "2026-12-20T17:12:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/GRAdjEVINA.CwCiywBI.webp",
     "summary": ""
   }
 }
