@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/suboticka-sinagoga-organizuje-humanitarni-koncert-za-pomoc-stanovnicima-barica/": {
-    "source": "masina",
-    "title": "Subotička sinagoga organizuje humanitarni koncert za pomoć stanovnicima Bariča",
-    "url": "https://www.masina.rs/suboticka-sinagoga-organizuje-humanitarni-koncert-za-pomoc-stanovnicima-barica/",
-    "author": "Mašina",
-    "published": "2026-12-14T11:17:39+01:00",
-    "categories": [
-      "Kultura",
-      "Muzika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-11.26.40.webp",
-    "summary": "Crveni krst je ukazao da je stanovništvu Bariča najpotrebnija finansijska pomoć, zbog čega su Fondacija „Subotička Sinagoga“ i Muzička škola Subotica odlučili da što većem broju ljudi koje je zadesila tragedija, pruže konkretnu podršku. Iz Fondacije navode da se zbog kratkog perioda za organizaciju kocerta spisak učesnika i program proširuju iz sata u sat, a da će konačan program biti utvrđen u toku dana."
-  },
   "https://www.masina.rs/srednjoskolci-sirom-srbije-danas-odaju-pocast-nastradalima-u-baricu/": {
     "source": "masina",
     "title": "Srednjoškolci širom Srbije danas odaju počast nastradalima u Bariču",
@@ -1560,5 +1546,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/10/IMG_1257-1024x768.webp",
     "summary": "BIRN je u novom istraživanju izneo podatke o angažovanju Vojske Sbije na izborni dan, o naredbama o angažovanju i o pregledu angažovanja jedinica vojne policije tog dana, uključujući i broj vojnika, lokacije na kojima su bili smešteni, kao i naoružanje i opremu koju su posedovali."
+  },
+  "https://www.masina.rs/cls-gsp-opterecen-dugovima-zbog-kojih-ce-gradani-otplacivati-tramvaje-do-2041-godine/": {
+    "source": "masina",
+    "title": "CLS: GSP opterećen dugovima zbog kojih će građani otplaćivati tramvaje do 2041. godine",
+    "url": "https://www.masina.rs/cls-gsp-opterecen-dugovima-zbog-kojih-ce-gradani-otplacivati-tramvaje-do-2041-godine/",
+    "author": "Mašina",
+    "published": "2026-12-21T11:15:47+01:00",
+    "categories": [
+      "Ekonomija",
+      "Finansije",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2022/10/javni-prevoz-tramvaj-beograd-1-scaled-1-1024x768.webp",
+    "summary": "Direktor centra za lokalnu samoupravu (CLS) Nikola Jovanović saopštio je da jednu od najvećih pojedinačnih stavki čini kredit za nabavku turskih tramvaja „Bozankaya“, koje je grad Beograd platio 3,23 miliona evra po vozilu, oko milion evra više po jednom tramvaju, nego što je za isti tip tramvaja platio rumunski grad Temišvar. Jovanović dodaje da će GSP kredit za nabavku 25 tramvaja „Bozankaya“ otplaćivati sve do 2041. godine."
   }
 }
