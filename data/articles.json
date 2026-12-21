@@ -1,32 +1,4 @@
 {
-  "https://www.masina.rs/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/": {
-    "source": "masina",
-    "title": "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
-    "url": "https://www.masina.rs/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/",
-    "author": "Mašina",
-    "published": "2026-12-14T15:51:04+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-26-18.17.28-1024x768.webp",
-    "summary": "Kako piše Beta , sednica Odbora za administrativno-budžetska i mandatno-imunitetska pitanja počela je minutom tišine, čime je odata počast stradalima u Bariču nakon eksplozije u fabrici „Prva iskra“. Odbor je usvojio ostavku Radomira Saičića sa mesta narodnog poslanika, s obzirom da je on kandidat Studentskog pokreta na predsedničkim izborima."
-  },
-  "https://www.masina.rs/od-ribnikara-do-barica-ponavljanje-tragedija-iscrpljuje-drustvo-solidarnost-ostaje-vazan-oslonac-za-oporavak/": {
-    "source": "masina",
-    "title": "Od Ribnikara do Bariča: Ponavljanje tragedija iscrpljuje društvo, solidarnost ostaje važan oslonac za oporavak",
-    "url": "https://www.masina.rs/od-ribnikara-do-barica-ponavljanje-tragedija-iscrpljuje-drustvo-solidarnost-ostaje-vazan-oslonac-za-oporavak/",
-    "author": "Mašina",
-    "published": "2026-12-14T15:48:13+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "An Mari Ćurčić"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
-    "summary": "Tragedije koje su se u kratkom vremenskom razmaku dogodile u Srbiji ponovo su otvorile pitanje kako se kao društvo suočavamo sa traumom i koliko je uopšte moguće oporaviti se od jednog događaja pre nego što nas pogodi sledeći. Nakon Ribnikara, Dubone i Malog Orašja, tragedije na železničkoj stanici u Novom Sadu i najnovijeg događaja u Bariču, osećaj sigurnosti i poverenja u svakodnevni život dodatno je narušen."
-  },
   "https://www.masina.rs/strucnjaci-a-ne-politicari-u-prvom-planu-tokom-izvestavanja-o-krizi-u-baricu/": {
     "source": "masina",
     "title": "Stručnjaci, a ne političari u prvom planu tokom izveštavanja o krizi u Bariču",
@@ -1515,5 +1487,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Ostecena-kuca-u-Baricu-1024x768.webp",
     "summary": "Iz BCBP-a ističu da posebno zabrinjava činjenica da rusku delegaciju predvodi Maksim Rešetnjikov, koji nije samo ministar ekonomsakog razvoja, već i član posebnog državnog tela formiranog radi koordinacije obezbeđivanja potreba ruske vojske tokom rata u Ukrajini, uključujući snabdevanje naoružanjem, vojnom opremom i drugim resursima. Navode da se Rešetnjikov nalazi i pod sankcijama Evropske unije."
+  },
+  "https://www.masina.rs/nova-vlast-nasleduje-niz-neresenih-problema-ali-sporo-formiranje-vlade-produzava-neizvesnost/": {
+    "source": "masina",
+    "title": "Nova vlast nasleđuje niz nerešenih problema, ali sporo formiranje vlade produžava neizvesnost",
+    "url": "https://www.masina.rs/nova-vlast-nasleduje-niz-neresenih-problema-ali-sporo-formiranje-vlade-produzava-neizvesnost/",
+    "author": "Mašina",
+    "published": "2026-12-21T15:55:21+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Narodna-skupstina-1024x768.webp",
+    "summary": "Povod za razgovor bila je objava predsednika Pokreta slobodnih građana (PSG) Pavla Grbovića na društvenoj mreži X, u kojoj je kritikovao odluku vlasti da izbore zakaže za kraj oktobra, ostavljajući Srbiju bez usvojenog budžeta, sa nerešenim pitanjem NIS-a, gasnim sporazumom koji ističe i nedovršenim pripremama za Ekspo."
   }
 }
