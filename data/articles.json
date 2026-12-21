@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/situacija-u-baricu-stabilna-ne-preporucuje-se-boravak-u-duzem-vremenskom-periodu-u-evakuisanoj-zoni/": {
-    "source": "masina",
-    "title": "Situacija u Bariču stabilna, ne preporučuje se boravak u dužem vremenskom periodu u evakuisanoj zoni",
-    "url": "https://www.masina.rs/situacija-u-baricu-stabilna-ne-preporucuje-se-boravak-u-duzem-vremenskom-periodu-u-evakuisanoj-zoni/",
-    "author": "Mašina",
-    "published": "2026-12-14T11:11:17+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-13.24.27-1024x768.webp",
-    "summary": "Sinoć je na Beogradski sajam smešteno više od 140 osoba evakuisanih iz Bariča, prenela je Radio-televizija Srbije (RTS). U Hali 3 su smeštene porodice, dok je Hala 2 predviđena za dodatni prihvat, kao i za strane radnike koji su živeli i radili u blizini fabrike."
-  },
   "https://www.masina.rs/suboticka-sinagoga-organizuje-humanitarni-koncert-za-pomoc-stanovnicima-barica/": {
     "source": "masina",
     "title": "Subotička sinagoga organizuje humanitarni koncert za pomoć stanovnicima Bariča",
@@ -1560,5 +1546,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/04/2026-04-30-11.42.08-1024x576.webp",
     "summary": "Radnički zbor će se održati danas u 10.30 časova isred Upravne zgrade Zastava oružje u Kosovnskoj. Radnici će se u 10 časova okupiti ispred zgrade Sindikata odakle će kolona krenuti do Upravne zgrade. K.Đ."
+  },
+  "https://www.masina.rs/birn-u-narodnoj-skupstini-na-izborni-dan-bilo-108-pripadnika-vojne-policije/": {
+    "source": "masina",
+    "title": "BIRN: U Narodnoj skupštini na izborni dan bilo 108 pripadnika vojne policije",
+    "url": "https://www.masina.rs/birn-u-narodnoj-skupstini-na-izborni-dan-bilo-108-pripadnika-vojne-policije/",
+    "author": "Mašina",
+    "published": "2026-12-21T11:08:06+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/10/IMG_1257-1024x768.webp",
+    "summary": "BIRN je u novom istraživanju izneo podatke o angažovanju Vojske Sbije na izborni dan, o naredbama o angažovanju i o pregledu angažovanja jedinica vojne policije tog dana, uključujući i broj vojnika, lokacije na kojima su bili smešteni, kao i naoružanje i opremu koju su posedovali."
   }
 }
