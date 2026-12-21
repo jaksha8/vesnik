@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/strucnjaci-a-ne-politicari-u-prvom-planu-tokom-izvestavanja-o-krizi-u-baricu/": {
-    "source": "masina",
-    "title": "Stručnjaci, a ne političari u prvom planu tokom izveštavanja o krizi u Bariču",
-    "url": "https://www.masina.rs/strucnjaci-a-ne-politicari-u-prvom-planu-tokom-izvestavanja-o-krizi-u-baricu/",
-    "author": "Mašina",
-    "published": "2026-12-14T16:58:16+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-16.56.03-1024x768.webp",
-    "summary": "Bolja komunikacija institucija tokom ove krize je delimično, kaže psihološkinja Ana Ivanov, posledica prethodnih tragedija, iz kojih su se mogle izvući pouke koliko je važno kako, kada i ko se obraća javnosti. „Kada institucije funkcionišu i kada struka preuzme odgovornost za svoj deo posla, dobijamo osećaj da možemo nešto da promenimo, umesto da samo čekamo da nam neko odozgo kaže šta se desilo i šta dalje”, navodi psihološkinja Ana Ivanov."
-  },
   "https://www.masina.rs/novi-sad-donirace-100-miliona-dinara-ugrozenima-u-baricu/": {
     "source": "masina",
     "title": "Novi Sad doniraće 100 miliona dinara ugroženima u Bariču",
@@ -1543,5 +1529,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Zbor-radnika-Zastava-oruzje-1-1024x683.webp",
     "summary": "Radnicima u petak nije izvršena isplata dela zarade za novembar mesec, zbog čega je sindikat obavestio prisutne da su Izvršnom odboru predali tri zahteva. Prvi zahtev je da se najkasnije do utorka, 22. decembra u 12 časova izvrši isplata novembarske zarade za 2.200 zaposlenih u Zastava oružje."
+  },
+  "https://www.masina.rs/hapsenje-milosa-vucevica-u-novom-sadu-se-gradilo-u-korist-onih-koji-grade/": {
+    "source": "masina",
+    "title": "Hapšenje Miloša Vučevića: U Novom Sadu se gradilo u korist onih koji grade",
+    "url": "https://www.masina.rs/hapsenje-milosa-vucevica-u-novom-sadu-se-gradilo-u-korist-onih-koji-grade/",
+    "author": "Mašina",
+    "published": "2026-12-21T16:58:16+01:00",
+    "categories": [
+      "Društvo",
+      "Urbanizam",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/MVIMG_20261221_151744-1024x768.webp",
+    "summary": "Bivši gradonačelnik Novog Sada, bivši predsednik Vlade Srbije i doskorašnji predsednik Srpske napredne stranke (SNS) Miloš Vučević uhapšen je jutros i zadržan u pritvoru, i to zbog trgovine uticajem, zloupotrebe službenog položaja, pranja novca i poreske utaje, saopštilo je Više javno tužilaštvo u Novom Sadu."
   }
 }
