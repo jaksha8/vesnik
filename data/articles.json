@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/bcbp-uputio-devet-zahteva-nadleznim-institucijama-zbog-situacije-u-baricu/": {
-    "source": "masina",
-    "title": "BCBP uputio devet zahteva nadležnim institucijama zbog situacije u Bariču",
-    "url": "https://www.masina.rs/bcbp-uputio-devet-zahteva-nadleznim-institucijama-zbog-situacije-u-baricu/",
-    "author": "Mašina",
-    "published": "2026-12-14T15:37:24+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-12.19.22-1024x768.webp",
-    "summary": "Beogradski centar za bezbednosnu politiku (BCBP) od nadležnih institucija traži odgovore na devet zahteva, povodom tragedije koja se dogodila u Bariču. Navode da je neophodno spovesti istragu i utvrditi odgovornost, te da tužilaštvo i policija moraju, bez političkih pritisaka ispitati sve moguće uzroke eksplozija, uključujući tehničke, ljudske i organizacione propuste, kao i mogućnost sabotaže i diverzije."
-  },
   "https://www.masina.rs/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/": {
     "source": "masina",
     "title": "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
@@ -1515,5 +1501,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
     "summary": "Predsednik Odbora za zaštitu životne sredine prof. dr Imre Krizmanić kaže da deveti dan nakon eksplozije u Bariču ostaje nepoznato šta je i u kolikim količinama fabrika „Prva iskra“ proizvodila. „U krugu fabrike su bila i druga preduzeća za koja se osnovano sumnja da su skladištila izuzetno opasne hemikalije u nepoznatim količinama, što je sve izgorelo“."
+  },
+  "https://www.masina.rs/bcbp-vlada-u-tehnickom-mandatu-duguje-odgovore-o-sastanku-sa-ruskom-federacijom/": {
+    "source": "masina",
+    "title": "BCBP: Vlada u tehničkom mandatu duguje odgovore o sastanku sa Ruskom Federacijom",
+    "url": "https://www.masina.rs/bcbp-vlada-u-tehnickom-mandatu-duguje-odgovore-o-sastanku-sa-ruskom-federacijom/",
+    "author": "Mašina",
+    "published": "2026-12-21T15:41:19+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Ostecena-kuca-u-Baricu-1024x768.webp",
+    "summary": "Iz BCBP-a ističu da posebno zabrinjava činjenica da rusku delegaciju predvodi Maksim Rešetnjikov, koji nije samo ministar ekonomsakog razvoja, već i član posebnog državnog tela formiranog radi koordinacije obezbeđivanja potreba ruske vojske tokom rata u Ukrajini, uključujući snabdevanje naoružanjem, vojnom opremom i drugim resursima. Navode da se Rešetnjikov nalazi i pod sankcijama Evropske unije."
   }
 }
