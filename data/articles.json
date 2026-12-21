@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/otvoren-namenski-racun-za-prikupljanje-novcanih-sredstava-gradanima-barica/": {
-    "source": "masina",
-    "title": "Otvoren namenski račun za prikupljanje novčanih sredstava građanima Bariča",
-    "url": "https://www.masina.rs/otvoren-namenski-racun-za-prikupljanje-novcanih-sredstava-gradanima-barica/",
-    "author": "Mašina",
-    "published": "2026-12-14T14:42:34+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-14.40.04-1024x768.webp",
-    "summary": "Na broj računa 840-593845-95 svi građani mogu da uplate sredstva. Uplate iz inostranstva je moguće izvršiti na devizni račun broj 840-19855-24 , a devizne instrukcije za plaćanje su dostupne na sajtu Ministarstva finansija. „Pozivamo sve građane i privredne subjekte koji žele da pruže pomoć da uplate vrše na navedeni namenski račun, kako bi se obezbedilo objedinjeno prikupljanje sredstava“, piše na sajtu ministarstva."
-  },
   "https://www.masina.rs/doneta-odluka-o-proglasenju-elementarne-nepogode-srbija-ce-aktivirati-mehanizam-zastite-eu/": {
     "source": "masina",
     "title": "Doneta odluka o proglašenju elementarne nepogode, Srbija će aktivirati mehanizam zaštite EU",
@@ -1514,5 +1500,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/10/image-1024x622.webp",
     "summary": "Narodni poslanik Jugoslav Ristić predložio je da se ostavka Zorana Đajića ne usvoji, već da se vrati na ponovno odlučivanje, zbog čega je zamenica predsednika odbora Sanja Belić objasnila da takva opcija nije moguća, prenosi N1 . Narodni poslanik Slobodan Bubnjević poručio je da odluka poslanika da podnese ostavku automatski postaje važeća. „Naša nekonstatacija ostavke zaustavlja ostatak procedure."
+  },
+  "https://www.masina.rs/deset-dana-nakon-eksplozije-u-baricu-ko-se-sve-nalazi-na-terenu/": {
+    "source": "masina",
+    "title": "Deset dana nakon eksplozije u Bariču: Ko se sve nalazi na terenu",
+    "url": "https://www.masina.rs/deset-dana-nakon-eksplozije-u-baricu-ko-se-sve-nalazi-na-terenu/",
+    "author": "Mašina",
+    "published": "2026-12-21T14:31:51+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Baric-1-1024x768.webp",
+    "summary": "Radi procene bezbednosti objekata u Bariču na terenu se nalazi oko 100 inženjera Građevinskog fakulteta. Na terenu se nalazi približno 180 pripadnika policije koji obezbeđuju šire ugroženo područje, pružaju pomoć građanima i sprovode mere i aktivnosti u cilju zaštite njihove lične i imovinske sigurnosti, saopštilo je Ministarstvo unutrašnjih poslova ( MUP )."
   }
 }
