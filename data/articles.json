@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/obrazovanje-sa-edukacijom-za-reagovanje-u-vanrednim-situacijama-neophodnost-u-krizi/": {
-    "source": "masina",
-    "title": "Obrazovanje sa edukacijom za reagovanje u vanrednim situacijama – neophodnost u krizi",
-    "url": "https://www.masina.rs/obrazovanje-sa-edukacijom-za-reagovanje-u-vanrednim-situacijama-neophodnost-u-krizi/",
-    "author": "Mašina",
-    "published": "2026-12-14T17:37:02+01:00",
-    "categories": [
-      "Društvo",
-      "Obrazovanje",
-      "Aleksandar Markov"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-14-17.25.45-1024x768.webp",
-    "summary": "Predsednik Edu Foruma Aleksandar Markov kaže da ne postoji predmet ni u osnovnom ni u srednjem obrazovanju u Srbiji koji učenicima pruža detaljniju edukaciju za reagovanje u vanrednim situacijama i davanje prve pomoći. Izuzetak su, kako navodi, srednje medicinske škole koje po prirodi stvari podučavaju učenike o pružanju prve pomoći. On smatra da bi bilo korisno da učenici, jednako kao i nastavnici, prolaze periodične obuke."
-  },
   "https://www.masina.rs/prekomerno-skladistenje-procena-rizika-i-obezbedenje-otvorena-pitanja-nakon-eksplozije-u-baricu/": {
     "source": "masina",
     "title": "Prekomerno skladištenje, procena rizika i obezbeđenje: Otvorena pitanja nakon eksplozije u Bariču",
@@ -1529,5 +1515,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/MVIMG_20261221_151744-1024x768.webp",
     "summary": "Bivši gradonačelnik Novog Sada, bivši predsednik Vlade Srbije i doskorašnji predsednik Srpske napredne stranke (SNS) Miloš Vučević uhapšen je jutros i zadržan u pritvoru, i to zbog trgovine uticajem, zloupotrebe službenog položaja, pranja novca i poreske utaje, saopštilo je Više javno tužilaštvo u Novom Sadu."
+  },
+  "https://www.masina.rs/zastita-napustenih-zivotinja-pitanje-odgovornosti-empatije-i-sprovodenja-kazni-za-nasilje/": {
+    "source": "masina",
+    "title": "Zaštita napuštenih životinja: Pitanje odgovornosti, empatije i sprovođenja kazni za nasilje",
+    "url": "https://www.masina.rs/zastita-napustenih-zivotinja-pitanje-odgovornosti-empatije-i-sprovodenja-kazni-za-nasilje/",
+    "author": "Mašina",
+    "published": "2026-12-21T17:31:40+01:00",
+    "categories": [
+      "Društvo",
+      "Lola Joksimović",
+      "Milica Ranković"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2018/05/kuca-1024x683.webp",
+    "summary": "Na društvenim mrežama proširili su se navodi da je maloletnik u Kraljevu, uličnom psu gurnuo petardu u uši, nakon čega je pas bio povređen. To je nakon prethodnih apela da se ne bacaju petarde i ne koriste slična pirotehnička sredstva, ponovo otvorilo pitanje opasnosti i posledica koje nesavesno korišćenje pirotehnike uzrokuje."
   }
 }
