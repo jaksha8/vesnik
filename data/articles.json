@@ -1,46 +1,4 @@
 {
-  "https://www.masina.rs/doo-vodovod-i-kanalizacija-herceg-novi-se-pridruzuje-akciji-pomoci-stanovnicima-barica/": {
-    "source": "masina",
-    "title": "DOO „Vodovod i kanalizacija“ Herceg Novi se pridružuje akciji pomoći stanovnicima Bariča",
-    "url": "https://www.masina.rs/doo-vodovod-i-kanalizacija-herceg-novi-se-pridruzuje-akciji-pomoci-stanovnicima-barica/",
-    "author": "Mašina",
-    "published": "2026-12-15T10:14:03+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/baric-1024x768.webp",
-    "summary": "Kolektiv ističe da izražava saučešće porodicama nastradalih i iskrenu solidarnost sa svim građanima Bariča pogođenim teškom tragedijom. „Kao društveno odgovorno preduzeće, ostajemo posvećeni principima humanosti i zajedništva, vjerujući da će naš doprinos, zajedno sa pomoći drugih institucija i pojedinaca, olakšati sanaciju posledica i pomoći građanima Bariča da što prije obnove svoje domove i vrate se normalnom životu“, poručili su. L.M."
-  },
-  "https://www.masina.rs/poslanici-studentske-liste-protiv-usvajanja-dokumenata-za-vetroelektranu-gornjak-zbog-pravnih-pitanja/": {
-    "source": "masina",
-    "title": "Poslanici Studentske liste protiv usvajanja dokumenata za vetroelektranu „Gornjak“ zbog pravnih pitanja",
-    "url": "https://www.masina.rs/poslanici-studentske-liste-protiv-usvajanja-dokumenata-za-vetroelektranu-gornjak-zbog-pravnih-pitanja/",
-    "author": "Mašina",
-    "published": "2026-12-15T10:06:33+01:00",
-    "categories": [
-      "Vesti",
-      "Životna sredina",
-      "Petrovac na mlavi"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/06/IMG_7954-scaled-1-1024x768.webp",
-    "summary": "Kako navode iz ovog udruženja, pozivajući se na načela zakonitosti i hijerarhije pravnih akata iz članova 3. i 195. Ustava Republike Srbije, potpisnici zahtevaju povlačenje ovih tačaka kako bi se sprečilo donošenje opštih akata čija su ustavnost i zakonitost, kako ocenjuju, ozbiljno dovedene u pitanje."
-  },
-  "https://www.masina.rs/cls-smanjenje-budzeta-beograda-za-narednu-godinu-ukazuje-na-nedostatak-finansijskih-sredstava/": {
-    "source": "masina",
-    "title": "CLS: Smanjenje budžeta Beograda za narednu godinu ukazuje na nedostatak finansijskih sredstava",
-    "url": "https://www.masina.rs/cls-smanjenje-budzeta-beograda-za-narednu-godinu-ukazuje-na-nedostatak-finansijskih-sredstava/",
-    "author": "Mašina",
-    "published": "2026-12-15T10:02:49+01:00",
-    "categories": [
-      "Ekonomija",
-      "Finansije",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-23-11.22.21-1024x768.webp",
-    "summary": "Iz CLS-a navode da predlog budžeta Beograda za 2027. godinu iznosi 193 milijarde dinara, što je oko 22 milijarde dinara manje u odnosu na četvrti rebalans budžeta za 2026. godinu, kojim su ukupni prihodi i primanja planirani na približno 215 milijardi dinara."
-  },
   "https://www.masina.rs/direktor-prve-iskre-u-baricu-eksploziju-mogli-da-izazovu-samo-grom-ili-diverzija/": {
     "source": "masina",
     "title": "Direktor „Prve iskre“ u Bariču: Eksploziju mogli da izazovu samo grom ili diverzija",
@@ -1481,5 +1439,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-17-17.29.48-1024x768.webp",
     "summary": "Evrodžast je, objašnjava za Mašinu tužiteljka u penziji Jasmina Paunović, telo Evropske unije koju čine nacionalni predstavnici članica EU. Sastoji se pre svega od tužilaca EU, policijskih službenika i sudija."
+  },
+  "https://www.masina.rs/izvestavanje-o-eksploziji-u-baricu-krize-su-prilika-za-talas-medijskih-manipulacija/": {
+    "source": "masina",
+    "title": "Izveštavanje o eksploziji u Bariču: Krize su prilika za talas medijskih manipulacija",
+    "url": "https://www.masina.rs/izvestavanje-o-eksploziji-u-baricu-krize-su-prilika-za-talas-medijskih-manipulacija/",
+    "author": "Mašina",
+    "published": "2026-12-22T10:01:21+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-15-13.09.54-1024x768.webp",
+    "summary": "Govoreći o izveštavanju američkog lista „Njujork tajms“ o eksploziji u fabrici „Prva iskra“ u Bariču, Rogač navodi da se tekst poziva na anonimne izvore iz bezbednosnih krugova, ali i da autori nisu predstavili mogućnost ruske sabotaže kao utvrđenu činjenicu. „Oni (misleći na tekst Njujork tajmsa) se zaista pozivaju na neimenovane, odnosno anonimne izvore iz tih bezbednosnih krugova. Spominju da imaju više od jednog izvora."
   }
 }
