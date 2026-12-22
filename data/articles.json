@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/birn-inspekcija-je-krajem-2025-godine-u-fabrici-prva-iskra-utvrdila-neposrednu-opasnost-od-eksplozije/": {
-    "source": "masina",
-    "title": "BIRN: Inspekcija je krajem 2025. godine u fabrici „Prva iskra“ utvrdila neposrednu opasnost od eksplozije",
-    "url": "https://www.masina.rs/birn-inspekcija-je-krajem-2025-godine-u-fabrici-prva-iskra-utvrdila-neposrednu-opasnost-od-eksplozije/",
-    "author": "Mašina",
-    "published": "2026-12-15T13:17:22+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-15-13.09.54-1024x768.webp",
-    "summary": "Prema saznanjima BIRN-a , Ministarstvo unutrašnjih poslova (MUP) je u inspekcijskom pregledu krajem 2025. u fabrici „Prva iskra – Namenska industrija“ u Bariču zateklo ogromne količine eksploziva koje nisu bile propisno uskladištene."
-  },
   "https://www.masina.rs/u-evakuisanoj-zoni-u-baricu-smanjene-koncentracije-cestica-formaldehida/": {
     "source": "masina",
     "title": "U evakuisanoj zoni u Bariču smanjene koncentracije čestica formaldehida",
@@ -1425,5 +1411,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/04/signal-2026-04-29-141004_002-1024x768.webp",
     "summary": "Na sednici se nisu pojavili predstavnici studenskih parlamenata i osnivača Univerziteta u Novom Sadu, AP Vojvodine, a Kleut je za medije nakon sednice izjavila da smatra da je reč o opstrukciji. Ispred rektorata u Novom Sadu tokom sednice su se okupile kolege i građani kako bi podržali bivše profesore. A.Đ."
+  },
+  "https://www.masina.rs/zaposleni-u-kontroli-letenja-zahtevaju-vracanje-troje-kolega-otpustenih-nakon-strajka/": {
+    "source": "masina",
+    "title": "Zaposleni u kontroli letenja zahtevaju vraćanje troje kolega otpuštenih nakon štrajka",
+    "url": "https://www.masina.rs/zaposleni-u-kontroli-letenja-zahtevaju-vracanje-troje-kolega-otpustenih-nakon-strajka/",
+    "author": "Mašina",
+    "published": "2026-12-22T13:22:13+01:00",
+    "categories": [
+      "Društvo",
+      "Saobraćaj",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/05/2026-05-09-20.33.24-1024x768.webp",
+    "summary": "U zahtevu upućenom Nadzornom odboru i direktoru SMATSA, zaposleni traže da se na posao bez odlaganja vrate Ranko Radovanović, predsednik Sindikata kontrole letenja i oblasni kontrolor letenja, Igor Hajderpašić, sekretar sindikata i oblasni kontrolor letenja – supervizor, kao i Đorđe Rapajić, poverenik Skupštine Sindikata kontrole letenja i toranjski kontrolor letenja AKL Beograd."
   }
 }
