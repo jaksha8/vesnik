@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/vanredna-sednica-vlade-danas-u-14-casova/": {
-    "source": "masina",
-    "title": "Vanredna sednica Vlade danas u 14 časova",
-    "url": "https://www.masina.rs/vanredna-sednica-vlade-danas-u-14-casova/",
-    "author": "Mašina",
-    "published": "2026-12-15T13:54:33+01:00",
-    "categories": [
-      "Vesti",
-      "vanredna sednica",
-      "Vlada"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-50-09-1024x576.webp",
-    "summary": "Nakon vanredne sednice Vlade Srbije u tehničkom mandatu medijima će se obratiti predsednik Vlade u tehničkom mandatu Đuro Macut. Juče, 14. decembra, nakon vanredne sednice Vlade zasedao je i Republički štab za vanredne situacije, a posle ovih zasedanja uz Macuta obratili su se ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić i predsednik GO Obrenovac dr Miloš Peković."
-  },
   "https://www.masina.rs/pomoc-iz-eu-zatrazena-na-vreme-jer-krizom-upravljaju-nadlezne-institucije/": {
     "source": "masina",
     "title": "Pomoć iz EU zatražena na vreme jer krizom upravljaju nadležne institucije",
@@ -1411,5 +1397,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/05/2026-05-09-20.33.24-1024x768.webp",
     "summary": "U zahtevu upućenom Nadzornom odboru i direktoru SMATSA, zaposleni traže da se na posao bez odlaganja vrate Ranko Radovanović, predsednik Sindikata kontrole letenja i oblasni kontrolor letenja, Igor Hajderpašić, sekretar sindikata i oblasni kontrolor letenja – supervizor, kao i Đorđe Rapajić, poverenik Skupštine Sindikata kontrole letenja i toranjski kontrolor letenja AKL Beograd."
+  },
+  "https://www.masina.rs/strucnjaci-u-novom-sadu-o-obnovi-deliblatske-pescare-nakon-velikog-pozara/": {
+    "source": "masina",
+    "title": "Stručnjaci u Novom Sadu o obnovi Deliblatske peščare nakon velikog požara",
+    "url": "https://www.masina.rs/strucnjaci-u-novom-sadu-o-obnovi-deliblatske-pescare-nakon-velikog-pozara/",
+    "author": "Mašina",
+    "published": "2026-12-22T13:57:10+01:00",
+    "categories": [
+      "Prirodna dobra",
+      "Vesti",
+      "Životna sredina"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/08/Pozar-1-scaled-1024x768.webp",
+    "summary": "Nakon velikog požara koji je zahvatio Specijalni rezervat prirode „Deliblatska peščara“, stručnjaci sa Biološkog fakulteta Univerziteta u Beogradu pokrenuli su inicijativu za izradu Plana revitalizacije ovog zaštićenog područja od izuzetnog značaja. Inicijativi se pridružio i Departman za biologiju i ekologiju Prirodno-matematičkog fakulteta Univerziteta u Novom Sadu, uz podršku Veća Departmana i Nastavno-naučnog veća fakulteta."
   }
 }
