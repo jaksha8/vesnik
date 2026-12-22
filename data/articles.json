@@ -1,32 +1,4 @@
 {
-  "https://www.masina.rs/ambasada-indonezije-jos-uvek-se-traga-za-tri-indonezenska-drzavljanina/": {
-    "source": "masina",
-    "title": "Ambasada Indonezije: Još uvek se traga za tri indoneženska državljanina",
-    "url": "https://www.masina.rs/ambasada-indonezije-jos-uvek-se-traga-za-tri-indonezenska-drzavljanina/",
-    "author": "Mašina",
-    "published": "2026-12-15T12:11:10+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Ambasada Indonezije"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-13.24.27-1024x768.webp",
-    "summary": "Kako je pisala ambasada, 34 indonežanska državljanina završila su bolničko lečenje i premeštena su u privremeni smeštaj koji su obezbedili lokalni organi vlasti, kompanije i njihovi sunarodnici. Od tog broja, navodi se da je 16 indonežanskih državljana i dalje je na ambulantnom lečenju uz pratnju i podršku Ambasade Indonezije u Beogradu."
-  },
-  "https://www.masina.rs/ursula-fon-der-lajen-dolazi-u-srbiju/": {
-    "source": "masina",
-    "title": "Ursula fon der Lajen dolazi u Srbiju",
-    "url": "https://www.masina.rs/ursula-fon-der-lajen-dolazi-u-srbiju/",
-    "author": "Mašina",
-    "published": "2026-12-15T12:08:57+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/10/P-067701_00-17_02-HIGH-671649-1024x683.webp",
-    "summary": "Ona je podsetila da je Srbija aktivirala Mehanizam Evropske unije za civilnu zaštitu i da će sada države članice moći da pruže stručnu i logističku pomoć Srbiji u sanaciji posledica eksplozije u Bariču. „Ovo je evropska solidarnost na delu. A solidarnost znači i biti prisutan na licu mesta."
-  },
   "https://www.masina.rs/istorijat-nesreca-u-namenskoj-industriji-u-srbiji/": {
     "source": "masina",
     "title": "Istorijat nesreća u namenskoj industriji u Srbiji",
@@ -1425,5 +1397,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/5848339439938115584-1024x768.webp",
     "summary": "Broj potvrđenih žrtava eksplozije u fabrici namenske industrije „Prva iskra“ u Bariču porastao je na 20, izjavio je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić. Prema njegovim rečima, prethodno je bilo potvrđeno 16 žrtava, dok se za još četiri čekala potvrda Instituta za sudsku medicinu. U međuvremenu je još jedna osoba preminula u zemunskoj bolnici, a za tri osobe dobijena je potvrda da su stradale u eksploziji, piše RTS ."
+  },
+  "https://www.masina.rs/radar-uhapsen-aleksandar-sapic/": {
+    "source": "masina",
+    "title": "Radar: Uhapšen Aleksandar Šapić",
+    "url": "https://www.masina.rs/radar-uhapsen-aleksandar-sapic/",
+    "author": "Mašina",
+    "published": "2026-12-22T11:59:31+01:00",
+    "categories": [
+      "Društvo",
+      "Pravosuđe",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/Sapic-e1790678653325-1024x478.webp",
+    "summary": "Aleksandar Šapić saslušan je danas u policijskoj stanici Novi Beograd, nakon čega mu je određeno zadržavanje, saznaje Radar . Kako navodi ovaj portal, Šapić je pozvan na razgovor u vezi sa slučajem nelegalne gradnje, a zbog toga što prostorije policijske stanice Novi Beograd trenutno nisu u funkciji, trebalo bi da bude prebačen na drugu lokaciju. Za sada nije poznato zbog kog je konkretnog slučaja nelegalne gradnje gradonačelnik priveden."
   }
 }
