@@ -1,32 +1,4 @@
 {
-  "https://www.masina.rs/grupa-484-poziva-na-odgovornost-pri-iznosenju-informacija-o-stranim-drzavljanima-pogodenim-nesrecom/": {
-    "source": "masina",
-    "title": "Grupa 484 poziva na odgovornost pri iznošenju informacija o stranim državljanima pogođenim nesrećom",
-    "url": "https://www.masina.rs/grupa-484-poziva-na-odgovornost-pri-iznosenju-informacija-o-stranim-drzavljanima-pogodenim-nesrecom/",
-    "author": "Mašina",
-    "published": "2026-12-16T12:43:34+01:00",
-    "categories": [
-      "Ljudska prava",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/baric-1024x768.webp",
-    "summary": "Grupa 484 izrazila je duboko saosećanje sa porodicama nastradalih i svima čiji su životi pogođeni nesrećom u Bariču i prepoznaju da je solidarnost kojoj svedočimo ovih dana još jednom potvrdila vrednosti koje je naše društvo iskazivalo u brojnim kriznim situacijama tokom prethodnih decenija."
-  },
-  "https://www.masina.rs/pitanje-je-kako-je-fabrika-sa-tolikom-kolicinom-eksploziva-mogla-da-ugrozi-citavo-naselje/": {
-    "source": "masina",
-    "title": "Pitanje je kako je fabrika sa tolikom količinom eksploziva mogla da ugrozi čitavo naselje",
-    "url": "https://www.masina.rs/pitanje-je-kako-je-fabrika-sa-tolikom-kolicinom-eksploziva-mogla-da-ugrozi-citavo-naselje/",
-    "author": "Mašina",
-    "published": "2026-12-16T12:41:25+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-12-12.42.48-1024x768.webp",
-    "summary": "Tragedije koje se u Srbiji ponavljaju, od Ribnikara i pada nadstrešnice do događaja u Bariču, ukazuju na različite nedostatke sistema, ocenjuje pravnik Beogradskog centra za ljudska prava (BCLJP) Vladica Ilić. Kako ističe, pored utvrđivanja neposrednog uzroka poslednje nesreće, neophodno je ispitati i okolnosti koje su omogućile da njene posledice budu toliko velike. „Ovde su dva glavna pitanja."
-  },
   "https://www.masina.rs/poseta-fon-der-lajen-srbiji-bice-u-znaku-solidarnosti-nakon-tragedije-u-baricu/": {
     "source": "masina",
     "title": "Poseta Fon der Lajen Srbiji biće u znaku solidarnosti nakon tragedije u Bariču",
@@ -1447,5 +1419,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/IMG_20191222_153633-scaled-1024x768.webp",
     "summary": "Nedavno sam bio na predavanju o stambenim zadrugama oglašenom na portalu Mašina. Došao sam jer pripadam pokretu koji se bavi problemom nepristupačnih nekretnina, pa me zanimalo da li one mogu biti rešenje. Čuli smo primere iz sveta i nešto o preprekama u srpskom zakonodavstvu."
+  },
+  "https://www.masina.rs/izbori-bez-predizborne-kampanje-sa-poznatim-ishodom/": {
+    "source": "masina",
+    "title": "Izbori bez predizborne kampanje sa poznatim ishodom",
+    "url": "https://www.masina.rs/izbori-bez-predizborne-kampanje-sa-poznatim-ishodom/",
+    "author": "Mašina",
+    "published": "2026-12-23T12:40:31+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-26-17.14.30-1024x768.webp",
+    "summary": "Na vanrednim parlamentarnim izborima održanim 25. oktobra, pobedu je odnela „Studentska lista-Studenti pobeđuju“, a prema podacima Republičke izborne komisije ( RIK ) glasalo je 68.89 odsto upisanih birača, što predstavlja rekordni rezultat od izbora 2000. godine kada je pao režim Slobodana Miloševića."
   }
 }
