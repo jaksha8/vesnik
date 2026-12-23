@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/napadi-na-poslanicu-petrovic-jilih-pokazatelj-da-je-ravnopravnost-lgbt-osoba-i-dalje-nepozeljna-tema-u-javnom-prostoru/": {
-    "source": "masina",
-    "title": "Napadi na poslanicu Petrović Jilih, pokazatelj da je ravnopravnost LGBT+ osoba i dalje nepoželjna tema u javnom prostoru",
-    "url": "https://www.masina.rs/napadi-na-poslanicu-petrovic-jilih-pokazatelj-da-je-ravnopravnost-lgbt-osoba-i-dalje-nepozeljna-tema-u-javnom-prostoru/",
-    "author": "Mašina",
-    "published": "2026-12-16T16:33:38+01:00",
-    "categories": [
-      "Društvo",
-      "Ljudska prava",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-11-12.41.22-1024x768.webp",
-    "summary": "Tokom sednice Odbora, Marina Petrović Jilih otvorila je pitanja diskriminacije LGBT+ osoba u Srbiji, pravnog položaja istopolnih parova i načina na koji se u obrazovanju govori o seksualnim različitostima. Na njen predlog, dnevni red proširen je raspravom o primeni Zakona o zabrani diskriminacije u odnosu na kvir populaciju, uz predloge mera za suzbijanje verbalnog i fizičkog nasilja nad LGBT+ osobama."
-  },
   "https://www.masina.rs/solidarnost-kao-temelj-novog-drustva/": {
     "source": "masina",
     "title": "Solidarnost kao temelj novog društva",
@@ -1419,5 +1405,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/09/suma-peva.webp",
     "summary": "Protekla godina bila je obeležena istrajnošću i nepokolebljivošću ekoloških aktivista, kaže Brunčević i navodi da ljudi koji se već godinama bore za očuvanje životne sredine i ne odustaju od borbe za zdravu sredinu, a samim tim i zdraviju državu. „Uprkos pritiscima, brojnim kaznama i pokušajima da se njihova borba obesmisli, aktivisti su pokazali da ne namjeravaju odustati."
+  },
+  "https://www.masina.rs/sest-kandidata-za-novog-direktora-rem-a-jedan-kandidat-odustao/": {
+    "source": "masina",
+    "title": "Šest kandidata za novog direktora REM-a, jedan kandidat odustao",
+    "url": "https://www.masina.rs/sest-kandidata-za-novog-direktora-rem-a-jedan-kandidat-odustao/",
+    "author": "Mašina",
+    "published": "2026-12-23T16:39:25+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/07/REM-scaled-1024x768.webp",
+    "summary": "Kako piše FoNet , na konkurs su se javili Brankica Janković, Mario Brudar, Milan Todorović, Milica Filipović Rakić, Svetlana Trajković i Rastko Stefanović, koji je u međuvremenu povukao kandidaturu. Ranije danas oglasio se i studentski pokret koji je demantovao navode prema kojima, kako kažu, određeni kandidati imaju njihovu podršku. „Te informacije nisu tačne."
+  },
+  "https://www.masina.rs/zasto-je-funkacija-predsednika-u-praksi-mnogo-mocnija-nego-sto-ustav-predvida/": {
+    "source": "masina",
+    "title": "Zašto je funkacija predsednika u praksi mnogo moćnija, nego što Ustav predviđa?",
+    "url": "https://www.masina.rs/zasto-je-funkacija-predsednika-u-praksi-mnogo-mocnija-nego-sto-ustav-predvida/",
+    "author": "Mašina",
+    "published": "2026-12-23T16:38:39+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/07/photo_2026-07-24_11-41-08-1024x768.webp",
+    "summary": "Biljana Stojković iz Demokratske stranke, koja je 2017. bila kandidatkinja za predsednicu na izborima, kaže da smo svedoci da je do sada svaki izabrani predsednik imao sklonost da prigrabi sebi nadležnosti koje mu po Ustavu ne pripadaju. „To je, zapravo, značilo da su predsednici dramatično uticali na rad Vlade i praktično su odlučivali o svemu i vodili poslove izvršne vlasti”, navodi ona."
   }
 }
