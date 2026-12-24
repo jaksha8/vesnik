@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/cls-gradska-vlast-duguje-beogradskim-elektranama-55-milijardi-dinara/": {
-    "source": "masina",
-    "title": "CLS: Gradska vlast duguje Beogradskim elektranama 5,5 milijardi dinara",
-    "url": "https://www.masina.rs/cls-gradska-vlast-duguje-beogradskim-elektranama-55-milijardi-dinara/",
-    "author": "Mašina",
-    "published": "2026-12-17T10:14:26+01:00",
-    "categories": [
-      "Društvo",
-      "Energetika",
-      "beograd"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/06/photo_2025-06-18_11-11-04-1024x683.webp",
-    "summary": "Račun JKP „Beogradske elektrane“ blokirao je Srbijagas zbog dugovanja za isporučeni gas, a prema tvrdnjama Nikole Jovanovića, direktora Centra za lokalnu samoupravu i nekadašnjeg odbornika Skupštine grada Beograda, uzrok finansijskih problema preduzeća nije njegovo poslovanje, već neizmirene obaveze Grada Beograda."
-  },
   "https://www.masina.rs/odrzan-10-forum-omladinske-politike-mladi-zele-aktivno-da-ucestvuju-u-oblikovanju-drustva/": {
     "source": "masina",
     "title": "Održan 10. Forum omladinske politike: Mladi žele aktivno da učestvuju u oblikovanju društva",
@@ -1377,5 +1363,19 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/szm.B_fzbeng.webp",
     "summary": ""
+  },
+  "https://www.masina.rs/sitab-30-dana-cutanja-gradske-vlasti-na-bezakonje-u-taksi-prevozu/": {
+    "source": "masina",
+    "title": "SITAB: 30 dana ćutanja gradske vlasti na bezakonje u taksi prevozu",
+    "url": "https://www.masina.rs/sitab-30-dana-cutanja-gradske-vlasti-na-bezakonje-u-taksi-prevozu/",
+    "author": "Mašina",
+    "published": "2026-12-24T10:04:26+01:00",
+    "categories": [
+      "Društvo",
+      "Saobraćaj",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/11/Protest-udruzenja-SITAB-1024x768.webp",
+    "summary": "Prema njihovim rečima, ukoliko gradska vlast nastavi da ignoriše zakone Republike Srbije i zahteve legalnih taksi preduzetnika, SITAB će biti prinuđen da pozove kolege na nove, znatno radikalnije korake. Iz SITAB-a ističu da ćutanje institucija shvataju kao direktnu zaštitu nelegalnog poslovanja, tajkuna i tajkunskih taksi asocijacija bliskih bivšoj vlasti koje imaju punu podršku sadašnje gradske vlasti."
   }
 }
