@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/fon-der-lajen-pomoc-iz-evropske-unije-za-baric-60-miliona-evra-narod-srbije-izabrao-promene/": {
-    "source": "masina",
-    "title": "Fon der Lajen: Pomoć iz Evropske unije za Barič 60 miliona evra, narod Srbije izabrao promene",
-    "url": "https://www.masina.rs/fon-der-lajen-pomoc-iz-evropske-unije-za-baric-60-miliona-evra-narod-srbije-izabrao-promene/",
-    "author": "Mašina",
-    "published": "2026-12-17T17:33:47+01:00",
-    "categories": [
-      "Društvo",
-      "Politika",
-      "Spoljna"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-17-17.29.35-1024x768.webp",
-    "summary": "Predsednica Evropske komisije Ursula fon der Lajen i komesarka za proširenje Marta Kos stigle su danas oko 14 časova u Srbiju, a ova poseta je najavljena kao znak solidarnosti nakon tragedije u Bariču. Fon der Lajen i Kos je na aerodromu u Beogradu dočekao predsednik Vlade u tehničkom mandatu Đuro Macut, nakon čega su obišle Operativni kamp Mehanizma EU za civilnu zaštitu."
-  },
   "https://www.masina.rs/medunarodni-dan-migranata-dostojanstven-rad-i-zastita-prava-stranih-radnika/": {
     "source": "masina",
     "title": "Međunarodni dan migranata – dostojanstven rad i zaštita prava stranih radnika",
@@ -1322,5 +1308,29 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-22-11.27.45-1024x768.webp",
     "summary": "Momčilović objašnjava za Mašinu da se red voženje železnice Srbije obično objavljuje drugog vikenda u decembru, a da je ove godine novi red vožnje krenuo od 13. decembra. Na prvi pogled, kaže on, putnicima koji ne koriste često voz deluje da je sve ostalo manje više isto, da još uvek nema voza za Budimpeštu i nekih drugih destinacija."
+  },
+  "https://www.masina.rs/35-godina-dah-teatra-teatar-otpora-i-promene/": {
+    "source": "masina",
+    "title": "35 godina DAH Teatra – teatar otpora i promene",
+    "url": "https://www.masina.rs/35-godina-dah-teatra-teatar-otpora-i-promene/",
+    "author": "Mašina",
+    "published": "2026-12-24T17:38:32+01:00",
+    "categories": [
+      "Kultura",
+      "Pozorište",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/DAH-teatar-1024x682.webp",
+    "summary": "Kako navode, od samog nastanka DAH Teatra, njegovo osnovno načelo počivalo je na uverenju da se nasilju može suprotstaviti i da ga, u izvesnom smislu, može neutralisati svesno stvaranje smisla."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/pritisci-podele/": {
+    "source": "studenti",
+    "title": "Saopštenje za javnost: pritisci i podele",
+    "url": "https://studenti.org.rs/sr-lat/vesti/pritisci-podele/",
+    "author": "",
+    "published": "2026-12-24T17:36:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/IMG_5798.Cuq2TQnj.png",
+    "summary": ""
   }
 }
