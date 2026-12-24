@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/izmenjene-linije-prevoza-do-barica-gradanima-savetovano-da-ne-koriste-voce-i-povrce-iz-basta/": {
-    "source": "masina",
-    "title": "Izmenjene linije prevoza do Bariča, građanima savetovano da ne koriste voće i povrće iz bašta",
-    "url": "https://www.masina.rs/izmenjene-linije-prevoza-do-barica-gradanima-savetovano-da-ne-koriste-voce-i-povrce-iz-basta/",
-    "author": "Mašina",
-    "published": "2026-12-17T12:25:53+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-16-17.12.41-1024x768.webp",
-    "summary": "Na teritoriji opštine Obrenovac i dalje je na snazi privremeni režim javnog prevoza zbog posledica eksplozije u fabrici „Prva Iskra“ u Bariču. Kako je saopštila Gradska opština Obrenovac, u toku je pregled trasa kako bi se utvrdilo kada i pod kojim uslovima može da bude uspostavljen redovan saobraćaj na svim linijama."
-  },
   "https://www.masina.rs/stanovnici-naselja-stepa-stepanovic-ponovo-protiv-izgradnje-benzinske-stanice-rok-za-primedbe-23-decembar/": {
     "source": "masina",
     "title": "Stanovnici naselja Stepa Stepanović ponovo protiv izgradnje benzinske stanice, rok za primedbe 23. decembar",
@@ -1349,5 +1335,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2018/05/plastika-1024x683.webp",
     "summary": "Kako su saopštili iz asocijacije, umesto pokušaja da se odgovornost za kolaps sektora prebaci na operatere, ministarka javnosti duguje odgovor na pitanje „gde je završilo više od 30.000 tona opasnog električnog i elektronskog otpada generisanog u Srbiji tokom 2026. godine?“\n„Tvrdnja da je nova uredba o podsticajnim sredstvima za period 2026–2028."
+  },
+  "https://www.masina.rs/glavas-oko-50-odsto-objekata-tesko-ili-potpuno-osteceno-organizuje-se-povratak-stranih-drzavljana-u-njihove-zemlje/": {
+    "source": "masina",
+    "title": "Glavaš: Oko 50 odsto objekata teško ili potpuno oštećeno, organizuje se povratak stranih državljana u njihove zemlje",
+    "url": "https://www.masina.rs/glavas-oko-50-odsto-objekata-tesko-ili-potpuno-osteceno-organizuje-se-povratak-stranih-drzavljana-u-njihove-zemlje/",
+    "author": "Mašina",
+    "published": "2026-12-24T12:28:41+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Baric-1-1024x768.webp",
+    "summary": "Kako piše RTS , Glavaš je saopštio da kada tužilaštvo dozvoli, tada će i stanovnici moći da pristupe domovima koji su u toj zoni potpuno devastirani. Istakao je da je 1.200 građana do sada prijavilo štetu na svojim objektima nastalu zbog nesreće u Bariču, a da je Komisija za procenu štete popisala 506 objekata."
   }
 }
