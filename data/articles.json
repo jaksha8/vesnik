@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/sindikat-muzeja-jugoslavije-ponovo-stupa-u-strajk-od-17-decembra/": {
-    "source": "masina",
-    "title": "Sindikat Muzeja Jugoslavije ponovo stupa u štrajk od 17. decembra",
-    "url": "https://www.masina.rs/sindikat-muzeja-jugoslavije-ponovo-stupa-u-strajk-od-17-decembra/",
-    "author": "Mašina",
-    "published": "2026-12-17T11:02:29+01:00",
-    "categories": [
-      "Kultura",
-      "Vesti",
-      "Muzej Jugoslavije"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-01-16.51.28-1024x768.webp",
-    "summary": "Iz sindikata navode da uprava Muzeja nije adekvatno odgovorila na zahteve zaposlenih zbog kojih su prethodno organizovani štrajkovi 3. novembra i 1. decembra."
-  },
   "https://www.masina.rs/krik-telekom-sklopio-osam-ugovora-sa-jelenom-karleusom-vrednih-236-miliona-evra/": {
     "source": "masina",
     "title": "KRIK: Telekom sklopio osam ugovora sa Jelenom Karleušom vrednih 2,36 miliona evra",
@@ -1377,5 +1363,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-50-09-1024x576.webp",
     "summary": "Sastanak bi, kako je najavljeno, trebalo da bude održan u 18 časova u Sava centru, prenosi N1 . Šef poslaničke grupe Studentske liste Jovo Bakić sinoć je izrazio nadu da bi nova Vlada Srbije mogla biti formirana polovinom januara i da će imati desetak ministarstava manje od prethodne."
+  },
+  "https://www.masina.rs/nacionalna-asocijacija-operatera-ministarki-pavkov-gde-je-zavrsilo-vise-od-30-000-tona-opasnog-otpada/": {
+    "source": "masina",
+    "title": "Nacionalna asocijacija operatera ministarki Pavkov: Gde je završilo više od 30.000 tona opasnog otpada?",
+    "url": "https://www.masina.rs/nacionalna-asocijacija-operatera-ministarki-pavkov-gde-je-zavrsilo-vise-od-30-000-tona-opasnog-otpada/",
+    "author": "Mašina",
+    "published": "2026-12-24T11:12:22+01:00",
+    "categories": [
+      "Vesti",
+      "Zagađenje",
+      "Životna sredina"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2018/05/plastika-1024x683.webp",
+    "summary": "Kako su saopštili iz asocijacije, umesto pokušaja da se odgovornost za kolaps sektora prebaci na operatere, ministarka javnosti duguje odgovor na pitanje „gde je završilo više od 30.000 tona opasnog električnog i elektronskog otpada generisanog u Srbiji tokom 2026. godine?“\n„Tvrdnja da je nova uredba o podsticajnim sredstvima za period 2026–2028."
   }
 }
