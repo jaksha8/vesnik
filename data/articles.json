@@ -13,20 +13,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-55-23.webp",
     "summary": "Među 25 zemalja kojima će biti omogućeno da uvoze neopasan otpad iz Evropske unije nalaze se Srbija, Crna Gora, Makedonija kao i Bosna i Hercegovina. Prema Uredbi o pošiljkama otpada predviđena je zabrana uvoza neopasnog otpada za zemlje koje nisu članice OECD-a, a one koje nisu njene članice morale su da dokažu kako imaju uslove za upravljanje otpadom koji obezbeđuju nivo zaštite zdravlja ljudi i životne sredine uporediv sa onim koji zahteva EU."
   },
-  "https://www.masina.rs/spasojevic-brkic-za-masinu-ne-kadrira-se-nego-se-gradi-sistem-buduca-vlada-bice-manja-i-efikasnija/": {
-    "source": "masina",
-    "title": "Spasojević Brkić za Mašinu: Ne kadrira se, nego se gradi sistem – buduća vlada biće manja i efikasnija",
-    "url": "https://www.masina.rs/spasojevic-brkic-za-masinu-ne-kadrira-se-nego-se-gradi-sistem-buduca-vlada-bice-manja-i-efikasnija/",
-    "author": "Mašina",
-    "published": "2026-12-18T17:16:17+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_13-50-09-1024x576.webp",
-    "summary": "Spasojević Brkić smatra da je novi model izbora mandatara dobar upravo zato što uključuje različite aktere u proces odlučivanja, a predviđen je i rok za objavljivanje imena kandidata. „Model je dobar jer uključuje sve. Predlažu i odlučuju i studenti i poslanici, a jasan je i rok."
-  },
   "https://www.masina.rs/sta-nam-je-pokazala-nedelja-nakon-eksplozije-u-baricu/": {
     "source": "masina",
     "title": "Šta nam je pokazala nedelja nakon eksplozije u Bariču",
@@ -1286,5 +1272,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2025/05/2023_0103_21173800-1024x768.webp",
     "summary": "Kako kaže Nikola Jovanović, plan Aleksandra Šapića i SNS-a je da ostanu na vlasti do 2028. godine. „Iluzija je da će oni međusobno zaći u sukobe zbog legitimiteta ili bilo kog drugog političkog razloga, zbog čega će se sami povući."
+  },
+  "https://www.masina.rs/sta-raditi-u-slucaju-kontakta-sa-azbestom-preporuke-batuta-za-situaciju-u-baricu/": {
+    "source": "masina",
+    "title": "Šta raditi u slučaju kontakta sa azbestom? Preporuke Batuta za situaciju u Bariču",
+    "url": "https://www.masina.rs/sta-raditi-u-slucaju-kontakta-sa-azbestom-preporuke-batuta-za-situaciju-u-baricu/",
+    "author": "Mašina",
+    "published": "2026-12-25T17:07:26+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Zdravstvo"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-16-17.12.43-1024x768.webp",
+    "summary": "Kako navode iz instituta, lоmljеnjе, bušеnjе, sеčеnjе, brušеnjе i prеlаzаk vоzilа prеkо оstаtаkа materijala sa azbestom mоgu оslоbоditi vlаknа nеvidljivа gоlim оkоm. Udisаnjе аzbеstnih vlаkаnа mоžе izаzvаti оzbiljnе bоlеsti plućа, uključuјući rаk, dok rizik rаstе sа kоličinоm udаhnutih vlаkаnа i trајаnjеm izlоžеnоsti. „Nеkе sаlоnitnе plоčе sаdržе аzbеst, а drugе su izrаđеnе bеz njеgа."
   }
 }
