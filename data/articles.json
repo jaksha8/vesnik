@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/reporter-masine-u-baricu-na-terenu-volonteri-i-ekipe-iz-rumunije-italije-i-slovenije/": {
-    "source": "masina",
-    "title": "Reporter Mašine u Bariču: Na terenu volonteri i ekipe iz Rumunije, Italije i Slovenije",
-    "url": "https://www.masina.rs/reporter-masine-u-baricu-na-terenu-volonteri-i-ekipe-iz-rumunije-italije-i-slovenije/",
-    "author": "Mašina",
-    "published": "2026-12-18T12:06:20+01:00",
-    "categories": [
-      "Društvo",
-      "Komunalne teme",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Baric-1-1024x768.webp",
-    "summary": "Potpukovnik i rukovodilac Rumunskog tima za hemijsku, biološku, radiološku i nuklearnu detekciju Adrian Tiku za Mašinu kaže da je na terenu u Bariču radi pružanja podrške Srbiji. „Siguran sam da su naše kolege iz ovdašnjih službi za vanredne situacije učinile sve što je bilo u njihovoj moći da reše ovaj problem, i zaista cenimo ono što su ovde uradile. Bila je to užasna i ogromna katastrofa“, govori Tiku."
-  },
   "https://www.masina.rs/info-park-solidarnost-se-marginalizuje-eksploatacija-normalizuje-a-represija-institucionalizuje/": {
     "source": "masina",
     "title": "Info Park: Solidarnost se marginalizuje, eksploatacija normalizuje, a represija institucionalizuje",
@@ -1342,5 +1328,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Zbor-radnika-Zastava-oruzje-1-1024x683.webp",
     "summary": "Sindikalna organizacija Zastava oružje pokrenula je niz akcija kako bi se utvrdila odgovornost poslodavaca za lošu finansijsku situaciju i neisplaćenje zarada. Iz sindikata poručuju da će nastaviti sa aktivnostima kako bi se ispunili i ostali zahtevi, zbog čega su za ponedeljak, 28. decembar u 11.30 časova najavili protest na Trgu Radomira Putnika."
+  },
+  "https://www.masina.rs/od-sutra-jednosmerni-saobracaj-na-obrenovackom-putu-583-objekta-potpuno-neupotrebljiva/": {
+    "source": "masina",
+    "title": "Od sutra jednosmerni saobraćaj na Obrenovačkom putu, 583 objekta potpuno neupotrebljiva",
+    "url": "https://www.masina.rs/od-sutra-jednosmerni-saobracaj-na-obrenovackom-putu-583-objekta-potpuno-neupotrebljiva/",
+    "author": "Mašina",
+    "published": "2026-12-25T12:03:33+01:00",
+    "categories": [
+      "Društvo",
+      "Komunalne teme",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/5848339439938115584-1024x768.webp",
+    "summary": "Aleksandar Šapić gradonačelnik Beograda rekao je da posle eksplozije u fabrici „Prva iskra“ u Bariču, Komisija za procenu štete od 18. decembra procenjuje štetu i sačinjva zapisnike, koji će pomoći Vladi Srbije da obezbedi novčanu pomoć i obnovu. Šapić je naveo da su 984 objekta bezbedna, dok je 859 objekata privremeno neupotrebljiva, a 583 potpuno neupotrebljiva."
   }
 }
