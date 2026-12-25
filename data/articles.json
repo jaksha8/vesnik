@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/nuns-podrska-novinarima-n1-slovenije-u-protestu-protiv-masovnih-otpustanja/": {
-    "source": "masina",
-    "title": "NUNS: Podrška novinarima N1 Slovenije u protestu protiv masovnih otpuštanja",
-    "url": "https://www.masina.rs/nuns-podrska-novinarima-n1-slovenije-u-protestu-protiv-masovnih-otpustanja/",
-    "author": "Mašina",
-    "published": "2026-12-18T14:54:24+01:00",
-    "categories": [
-      "Društvo",
-      "Mediji",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/Press-TV-kamere-1024x768.webp",
-    "summary": "Najavljeno smanjenje broja novinara/ki i urednika/ca sa 18 na šest, a snimatelja/ki sa pet na dva, nije samo pitanje poslovne reorganizacije, već ozbiljna pretnja opstanku redakcije, kvalitetu novinarskog rada i pravu građana na nezavisno i profesionalno informisanje, ocenjuje NUNS."
-  },
   "https://www.masina.rs/formiran-strucno-operativni-tim-za-procenu-upotrebljivosti-objekata-ostecenih-usled-eksplozije/": {
     "source": "masina",
     "title": "Formiran Stručno-operativni tim za procenu upotrebljivosti objekata oštećenih usled eksplozije",
@@ -1342,5 +1328,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Zastava-oruzje-1024x682.webp",
     "summary": "Iz Asocijacije slobodnih i nezavisnih sindikata (ASNS) Zastava oružje poručuju da isplata jedne plate ne rešava duboku krizu u kojoj se nalazi fabrika Zastava oružje. Podsećaju da su početkom decembra upozoravali javnost i skupštinske odbore na urušavanje fabrike, višegodišnje neuplaćivanje radnog staža i štetnu sistematizaciju radnih mesta."
+  },
+  "https://www.masina.rs/sindikat-nezavisnost-organizuje-strajk-upozorenja-u-rudarskim-kompanijama-u-boru/": {
+    "source": "masina",
+    "title": "Sindikat „Nezavisnost“ organizuje štrajk upozorenja u rudarskim kompanijama u Boru",
+    "url": "https://www.masina.rs/sindikat-nezavisnost-organizuje-strajk-upozorenja-u-rudarskim-kompanijama-u-boru/",
+    "author": "Mašina",
+    "published": "2026-12-25T14:49:13+01:00",
+    "categories": [
+      "Ekonomija",
+      "Radna prava",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-20-20.18.21-1024x768.webp",
+    "summary": "Zahtevi sindikata u oba preduzeća su povećanje zarada za najmanje 20 odsto, obezbeđivanje boljih uslova rada, izmena kriterijuma za određivanje trajanja godišnjeg odmora, kao i zaključenje sporazuma o uslovima za rad sindikata. Sindikati poručuju da će štrajk biti organizovan na mestima gde zaposleni u kompanijama „Đijudžou internešenel konstrakšen” i „Đinšan konstrakšen” obavljaju rudarsko-građevinske radove, transportne i druge usluge."
   }
 }
