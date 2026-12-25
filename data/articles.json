@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/ris-gradani-odbranili-gornjacke-planine-od-spornih-planskih-resenja/": {
-    "source": "masina",
-    "title": "RIS: Građani odbranili Gornjačke planine od spornih planskih rešenja",
-    "url": "https://www.masina.rs/ris-gradani-odbranili-gornjacke-planine-od-spornih-planskih-resenja/",
-    "author": "Mašina",
-    "published": "2026-12-18T11:30:27+01:00",
-    "categories": [
-      "Prirodna dobra",
-      "Vesti",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/photo_2026-04-23-13.06.01-1024x768.webp",
-    "summary": "Kako navode iz ovog udruženja, tome je prethodilo višenedeljno angažovanje ekoloških organizacija, stručnjaka, predstavnika javnosti, koji su od lokalne samouprave više puta zahtevali da se sporne tačke uklone sa dnevnog reda."
-  },
   "https://www.masina.rs/reporter-masine-u-baricu-na-terenu-volonteri-i-ekipe-iz-rumunije-italije-i-slovenije/": {
     "source": "masina",
     "title": "Reporter Mašine u Bariču: Na terenu volonteri i ekipe iz Rumunije, Italije i Slovenije",
@@ -1342,5 +1328,19 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/IMG_5802.mzI9bjso.png",
     "summary": ""
+  },
+  "https://www.masina.rs/oruzarima-isplacena-zaostala-zarada-protesti-se-nastavljaju-do-ispunjenja-svih-zahteva/": {
+    "source": "masina",
+    "title": "Oružarima isplaćena zaostala zarada, protesti se nastavljaju do ispunjenja svih zahteva",
+    "url": "https://www.masina.rs/oruzarima-isplacena-zaostala-zarada-protesti-se-nastavljaju-do-ispunjenja-svih-zahteva/",
+    "author": "Mašina",
+    "published": "2026-12-25T11:16:13+01:00",
+    "categories": [
+      "Ekonomija",
+      "Radna prava",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Zbor-radnika-Zastava-oruzje-1-1024x683.webp",
+    "summary": "Sindikalna organizacija Zastava oružje pokrenula je niz akcija kako bi se utvrdila odgovornost poslodavaca za lošu finansijsku situaciju i neisplaćenje zarada. Iz sindikata poručuju da će nastaviti sa aktivnostima kako bi se ispunili i ostali zahtevi, zbog čega su za ponedeljak, 28. decembar u 11.30 časova najavili protest na Trgu Radomira Putnika."
   }
 }
