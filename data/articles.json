@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/bcbp-pokrenuli-smo-dijalog-o-buducnosti-bezbednosno-obavestajnog-sistema-u-srbiji/": {
-    "source": "masina",
-    "title": "BCBP: Pokrenuli smo dijalog o budućnosti bezbednosno-obaveštajnog sistema u Srbiji",
-    "url": "https://www.masina.rs/bcbp-pokrenuli-smo-dijalog-o-buducnosti-bezbednosno-obavestajnog-sistema-u-srbiji/",
-    "author": "Mašina",
-    "published": "2026-12-18T16:49:25+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "BCBP"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-16.18.16-1024x629.webp",
-    "summary": "Iz BCBP govore da su službe bezbednosti tokom vladavine Srpske napredne stranke korišćene za zaštitu političke vlasti i njenih interesa, a da su time narušeni njihova profesionalna samostalnost i poverenje javnosti, ali i ugrožena nacionalna bezbednost. „Tokom okruglog stola razgovaralo se o dva moguća reformska pravca – temeljnoj reformi postojećih službi i njihovom rasformiranju uz uspostavljanje novih institucija."
-  },
   "https://www.masina.rs/srbija-ce-moci-da-nastavi-uvoz-neopasnog-otpada-iz-eu-a-da-li-bi-trebalo/": {
     "source": "masina",
     "title": "Srbija će moći da nastavi uvoz neopasnog otpada iz EU, a da li bi trebalo?",
@@ -1272,5 +1258,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-16-11.43.50-1024x768.webp",
     "summary": "Nema informacija za koliko je produžen pritvor. Podsećamo , Vučićević je priveden krajem novembra, a na teret mu se stavljaju dva krivična dela – izazivanje panike i ometanje pravde. Pritvor mu je određen jer, kako je sud objasnio, postoji opasnost da Vučićević ponovi delo."
+  },
+  "https://www.masina.rs/za-hiljade-radnika-u-javnom-sektoru-neizvestan-radni-angazman-od-sledece-godine/": {
+    "source": "masina",
+    "title": "Za hiljade radnika u javnom sektoru neizvestan radni angažman od sledeće godine",
+    "url": "https://www.masina.rs/za-hiljade-radnika-u-javnom-sektoru-neizvestan-radni-angazman-od-sledece-godine/",
+    "author": "Mašina",
+    "published": "2026-12-25T17:00:28+01:00",
+    "categories": [
+      "Ekonomija",
+      "Radna prava",
+      "javni sektor"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2025/05/photo_2025-05-25_11-42-19-1-1024x705.webp",
+    "summary": "Predsednik Odbora za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva i narodni poslanik Studentske liste Mario Reljanović pozvao je juče Komisiju za davanje saglasnosti za novo zapošljavanje i dodatno radno angažovanje da hitno produži ugovor zaposlenima na određeno vreme u javnom sektoru. On je juče na konferenciji za medije izjavio da su im se brojni radnici iz javnog sektora poslednjih dana obraćali sa ovim problemom."
+  },
+  "https://www.masina.rs/beogradski-izbori-i-pitanje-direktnog-biranja-gradonacelnika/": {
+    "source": "masina",
+    "title": "Beogradski izbori i pitanje direktnog biranja gradonačelnika",
+    "url": "https://www.masina.rs/beogradski-izbori-i-pitanje-direktnog-biranja-gradonacelnika/",
+    "author": "Mašina",
+    "published": "2026-12-25T16:49:09+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Grad Beograd"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2025/05/2023_0103_21173800-1024x768.webp",
+    "summary": "Kako kaže Nikola Jovanović, plan Aleksandra Šapića i SNS-a je da ostanu na vlasti do 2028. godine. „Iluzija je da će oni međusobno zaći u sukobe zbog legitimiteta ili bilo kog drugog političkog razloga, zbog čega će se sami povući."
   }
 }
