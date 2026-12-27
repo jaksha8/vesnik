@@ -1336,5 +1336,19 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/20261227-4f608d443c3d.gN2ncQhe.webp",
     "summary": ""
+  },
+  "https://www.masina.rs/blog-uzivo-predsednicki-izbori/": {
+    "source": "masina",
+    "title": "BLOG Uživo: Predsednički izbori",
+    "url": "https://www.masina.rs/blog-uzivo-predsednicki-izbori/",
+    "author": "Mašina",
+    "published": "2026-12-27T07:22:40+01:00",
+    "categories": [
+      "Aktuelno",
+      "Blog uživo",
+      "Politika"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/07/photo_2026-07-24_11-41-08-1024x768.webp",
+    "summary": "07:00\nNema zabeleženih većih nepravnilnosti, biračka mesta se otvaraju."
   }
 }
