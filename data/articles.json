@@ -1316,5 +1316,25 @@
     "categories": [],
     "image": "https://studenti.org.rs/_astro/20261226-e2887998d81f.CzyiJTcQ.webp",
     "summary": "Prema reprezentativnom uzorku Grupe građana „Studenti ponovo pobeđuju!”, izlaznost do 12 časova je:\nIrska - 26.6%\nUjedinjeno Kraljevstvo - 39.03%\nPortugalija - 21.3%"
+  },
+  "https://studenti.org.rs/sr-lat/vesti/predsednicki-izbori": {
+    "source": "studenti",
+    "title": "Predsednički izbori 2026.",
+    "url": "https://studenti.org.rs/sr-lat/vesti/predsednicki-izbori",
+    "author": "",
+    "published": "2026-12-27T06:23:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/20261227-4f608d443c3d.gN2ncQhe.webp",
+    "summary": ""
+  },
+  "https://studenti.org.rs/sr-lat/vesti/predsednicki-izbori/": {
+    "source": "studenti",
+    "title": "Predsednički izbori 2026.",
+    "url": "https://studenti.org.rs/sr-lat/vesti/predsednicki-izbori/",
+    "author": "",
+    "published": "2026-12-27T06:23:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/20261227-4f608d443c3d.gN2ncQhe.webp",
+    "summary": ""
   }
 }
