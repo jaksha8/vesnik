@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/odlozeno-sedmo-rociste-u-slucaju-generalstab-zbog-hapsenja-milosa-vucevica/": {
-    "source": "masina",
-    "title": "Odloženo sedmo ročište u slučaju „Generalštab“ zbog hapšenja Miloša Vučevića",
-    "url": "https://www.masina.rs/odlozeno-sedmo-rociste-u-slucaju-generalstab-zbog-hapsenja-milosa-vucevica/",
-    "author": "Mašina",
-    "published": "2026-12-21T12:35:16+01:00",
-    "categories": [
-      "Društvo",
-      "Pravosuđe",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/generalstab-1024x768.webp",
-    "summary": "Građani su se na poziv inicijative Ansambl Generalštab okupili ispred Specijalnog suda u Ustaničkoj ulici kako bi ispratili učesnike ovog sudskog postupka. Suđenje je na zahtev advokata odloženo za 14. januar 2027."
-  },
   "https://www.masina.rs/reakcije-posle-hapsenja-milosa-vucevica/": {
     "source": "masina",
     "title": "Reakcije posle hapšenja Miloša Vučevića",
@@ -1438,5 +1424,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/IMG_2364-1-1024x768.webp",
     "summary": "Članovi biračkog odbora su privedeni radi davanja izjava, a kako piše portal Takt , o slučaju je obavešteno i nadležno tužilaštvo, koje će nakon prikupljanja izjava proceniti da li postoje elementi krivičnog dela ili prekršaja. U pitanju su biračka mesta u naselju Žunjeviće, Krće, Vitoš, Vidovo i Doljani. Pravo glasa na predsedničkim izborima u Novom Pazaru imalo je 95.320 birača."
+  },
+  "https://www.masina.rs/predsednicki-izbori-protekli-bez-napada-na-novinarke-i-novinare/": {
+    "source": "masina",
+    "title": "Predsednički izbori protekli bez napada na novinarke i novinare",
+    "url": "https://www.masina.rs/predsednicki-izbori-protekli-bez-napada-na-novinarke-i-novinare/",
+    "author": "Mašina",
+    "published": "2026-12-28T12:32:22+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/novinari-1024x768.webp",
+    "summary": "Asocijacija nezavisnih elektronskih medija (ANEM) obaveštava da u poređenju sa parlamentarnim izborima, koje su obeležili vidljiv porast nasilja i ugrožavanja bezbednosti novinara, aktivista i građana, tokom jučerašnjih izbora nije prijavljen nijedan slučaj ugrožavanja bezbednosti. Nezavisno udruženje novinara Srbije (NUNS) je tokom jučerašnjeg dana zabeležilo ometanje novinara u Vranju i Pančevu."
   }
 }
