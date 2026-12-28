@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/cls-gsp-opterecen-dugovima-zbog-kojih-ce-gradani-otplacivati-tramvaje-do-2041-godine/": {
-    "source": "masina",
-    "title": "CLS: GSP opterećen dugovima zbog kojih će građani otplaćivati tramvaje do 2041. godine",
-    "url": "https://www.masina.rs/cls-gsp-opterecen-dugovima-zbog-kojih-ce-gradani-otplacivati-tramvaje-do-2041-godine/",
-    "author": "Mašina",
-    "published": "2026-12-21T11:15:47+01:00",
-    "categories": [
-      "Ekonomija",
-      "Finansije",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2022/10/javni-prevoz-tramvaj-beograd-1-scaled-1-1024x768.webp",
-    "summary": "Direktor centra za lokalnu samoupravu (CLS) Nikola Jovanović saopštio je da jednu od najvećih pojedinačnih stavki čini kredit za nabavku turskih tramvaja „Bozankaya“, koje je grad Beograd platio 3,23 miliona evra po vozilu, oko milion evra više po jednom tramvaju, nego što je za isti tip tramvaja platio rumunski grad Temišvar. Jovanović dodaje da će GSP kredit za nabavku 25 tramvaja „Bozankaya“ otplaćivati sve do 2041. godine."
-  },
   "https://www.masina.rs/slomimo-kaveze-poziva-na-ukidanje-kaveznog-uzgoja-po-uzoru-na-eu/": {
     "source": "masina",
     "title": "„Slomimo kaveze“ poziva na ukidanje kaveznog uzgoja po uzoru na EU",
@@ -1452,5 +1438,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-28-10.36.09-1024x768.webp",
     "summary": "Prema istraživanju koje je Biro za društvena istraživanja (BIRODI) sproveo, od ukupnog broja odgovora o mogućim uzrocima nesreće, približno 56 odsto odnosi se na institucionalne, upravljačke i bezbednosne propuste."
+  },
+  "https://www.masina.rs/sjedinjene-americke-drzave-napale-kubu/": {
+    "source": "masina",
+    "title": "Sjedinjene Američke Države napale Kubu",
+    "url": "https://www.masina.rs/sjedinjene-americke-drzave-napale-kubu/",
+    "author": "Mašina",
+    "published": "2026-12-28T11:27:51+01:00",
+    "categories": [
+      "Politika",
+      "Svet",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2025/05/tramp-1024x683.webp",
+    "summary": "Predsednik Sjedinjenih Američkih Država (SAD) Donald Tramp izjavio je da su uništeni vojni objekat i brodogradilište ratne mornarice u luci Havana. „Američki napad na Kubu bio je potpuno uspešan, a ofanzivno naoružanje, kojeg je bilo u velikim količinama, eliminisano i uništeno“, objavio je Tramp na društvenoj mreži Truth Social."
   }
 }
