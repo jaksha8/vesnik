@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/sindikat-centar-gsp-troskovi-javnog-prevoza-ce-dostici-520-miliona-evra/": {
-    "source": "masina",
-    "title": "Sindikat „Centar“ GSP: Troškovi javnog prevoza će dostići 520 miliona evra",
-    "url": "https://www.masina.rs/sindikat-centar-gsp-troskovi-javnog-prevoza-ce-dostici-520-miliona-evra/",
-    "author": "Mašina",
-    "published": "2026-12-21T09:38:04+01:00",
-    "categories": [
-      "Društvo",
-      "Saobraćaj",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/01/photo_2026-01-12_14-50-09-1024x771.webp",
-    "summary": "Građani Beograda neće dobiti bolji i pouzadniji prevoz usvajanjem budžeta grada Beograda, ocenjuju članovi Sindikata „Centar“ – GSP „Beograd“, već dugove i nastavak prelivanja novca privatnim prevoznicima i spoljnim firmama. Iz sindikata GSP-a su upozorili da u narednoj godini nije planirana kupovina novih vozila za GSP, ni da su izdvojena sredstva za realizaciju aktuelnih tendera za nabavku novih trolejbusa i tramvaja."
-  },
   "https://www.masina.rs/radnici-zastava-oruzja-danas-odrzavaju-zbor-zbog-teske-situacije-u-fabrici/": {
     "source": "masina",
     "title": "Radnici Zastava oružja danas održavaju zbor zbog teške situacije u fabrici",
@@ -1466,5 +1452,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Saicic-sa-poslanicima-i-studentima-1024x768.webp",
     "summary": "Zahvaljujući svima koji su doprineli njegovoj pobedi na vanrednim predsedničkim izborima, novoizabrani predsednik Srbije Radomir Saičić izjavio je da veruje da su svi građani koji su izašli na glasanje želeli bolju Srbiju, bez obzira na to kome su dali svoj glas."
+  },
+  "https://www.masina.rs/uhapsen-direktor-jgsp-novi-sad-zaposlene-slao-na-politicke-mitinge-a-placao-zamenske-vozace/": {
+    "source": "masina",
+    "title": "Uhapšen direktor JGSP Novi Sad: Zaposlene slao na političke mitinge, a plaćao zamenske vozače",
+    "url": "https://www.masina.rs/uhapsen-direktor-jgsp-novi-sad-zaposlene-slao-na-politicke-mitinge-a-placao-zamenske-vozace/",
+    "author": "Mašina",
+    "published": "2026-12-28T09:32:07+01:00",
+    "categories": [
+      "Društvo",
+      "javni prevoz",
+      "JGSP Novi Sad"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/IMG_6449-1024x768.webp",
+    "summary": "Time je, kako se navodi u saopštenju tužilaštva, omogućio da, po njegovom nalogu, na nezakonit način veći broj zaposlenih vozača izostaje sa posla radi odlaska na političke skupove. Zaposlenima su tim danima isplaćivane zarade kao da su bili prisutni na poslu."
   }
 }
