@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/bcbp-vlada-u-tehnickom-mandatu-duguje-odgovore-o-sastanku-sa-ruskom-federacijom/": {
-    "source": "masina",
-    "title": "BCBP: Vlada u tehničkom mandatu duguje odgovore o sastanku sa Ruskom Federacijom",
-    "url": "https://www.masina.rs/bcbp-vlada-u-tehnickom-mandatu-duguje-odgovore-o-sastanku-sa-ruskom-federacijom/",
-    "author": "Mašina",
-    "published": "2026-12-21T15:41:19+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Ostecena-kuca-u-Baricu-1024x768.webp",
-    "summary": "Iz BCBP-a ističu da posebno zabrinjava činjenica da rusku delegaciju predvodi Maksim Rešetnjikov, koji nije samo ministar ekonomsakog razvoja, već i član posebnog državnog tela formiranog radi koordinacije obezbeđivanja potreba ruske vojske tokom rata u Ukrajini, uključujući snabdevanje naoružanjem, vojnom opremom i drugim resursima. Navode da se Rešetnjikov nalazi i pod sankcijama Evropske unije."
-  },
   "https://www.masina.rs/nova-vlast-nasleduje-niz-neresenih-problema-ali-sporo-formiranje-vlade-produzava-neizvesnost/": {
     "source": "masina",
     "title": "Nova vlast nasleđuje niz nerešenih problema, ali sporo formiranje vlade produžava neizvesnost",
@@ -1442,5 +1428,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Clanovi-DS-a-podnose-krivicnu-prijavu-1024x768.webp",
     "summary": "Iz Demokratske stranke (DS) navode da dokazi o potčinjavanju Komunalne policije interesima Srpske napredne stranke (SNS) otvaraju pitanje odgovornosti ljudi koji rukovode ovom službom već i samog opstanka te organizacione jedinice gradske vlasti."
+  },
+  "https://www.masina.rs/koms-predsednicki-kandidati-se-mladima-obratili-11-puta-tokom-kampanje/": {
+    "source": "masina",
+    "title": "KOMS: Predsednički kandidati se mladima obratili 11 puta tokom kampanje",
+    "url": "https://www.masina.rs/koms-predsednicki-kandidati-se-mladima-obratili-11-puta-tokom-kampanje/",
+    "author": "Mašina",
+    "published": "2026-12-28T15:32:07+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2024/12/photo_2024-12-03_21-23-04-1024x682.webp",
+    "summary": "U poređenju sa prethodnim parlamentarnim izborima, politički subjekti su se mladima obraćali ukupno 199 puta, navode iz Krovne organizacije mladih (KOMS), i dodaju da se sada uočava znatno manji broj obraćanja u predsedničkoj kampanji. Prema njihovom izveštaju Bogoljub Karić se mladima obraćao sedam puta, Radomir Saičić tri, a Ivica Dačić jednom."
   }
 }
