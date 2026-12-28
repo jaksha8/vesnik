@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/krizmanic-sl-organi-odlazece-vlasti-odbijaju-da-dostave-podatke-o-tome-sta-je-gorelo-u-baricu/": {
-    "source": "masina",
-    "title": "Krizmanić (SL): Organi odlazeće vlasti odbijaju da dostave podatke o tome šta je gorelo u Bariču",
-    "url": "https://www.masina.rs/krizmanic-sl-organi-odlazece-vlasti-odbijaju-da-dostave-podatke-o-tome-sta-je-gorelo-u-baricu/",
-    "author": "Mašina",
-    "published": "2026-12-21T15:27:32+01:00",
-    "categories": [
-      "Vesti",
-      "Zagađenje",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
-    "summary": "Predsednik Odbora za zaštitu životne sredine prof. dr Imre Krizmanić kaže da deveti dan nakon eksplozije u Bariču ostaje nepoznato šta je i u kolikim količinama fabrika „Prva iskra“ proizvodila. „U krugu fabrike su bila i druga preduzeća za koja se osnovano sumnja da su skladištila izuzetno opasne hemikalije u nepoznatim količinama, što je sve izgorelo“."
-  },
   "https://www.masina.rs/bcbp-vlada-u-tehnickom-mandatu-duguje-odgovore-o-sastanku-sa-ruskom-federacijom/": {
     "source": "masina",
     "title": "BCBP: Vlada u tehničkom mandatu duguje odgovore o sastanku sa Ruskom Federacijom",
@@ -1442,5 +1428,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/oruzari-1024x683.webp",
     "summary": "Na protestu je ukazano da predstavnik kapitala grada Kragujevca u Skupštini, Radomir Erić, redovno podržava usvajanje poslovnih i finansijskih izveštaja preduzeća, uprkos njihovim negativnim rezultatima i činjenici da preduzeće godinama ne izmiruje obaveze po osnovu poreza i doprinosa za zaposlene. Oružari smatraju da takvim glasanjem grad Kragujevac direktno daje legitimitet nedomaćinskom upravljanju i pogoršanju položaja radnika."
+  },
+  "https://www.masina.rs/ds-komunalna-policija-stiti-interese-sns-a-umesto-da-reaguje-na-prijave-gradana/": {
+    "source": "masina",
+    "title": "DS: Komunalna policija štiti interese SNS-a umesto da reaguje na prijave građana",
+    "url": "https://www.masina.rs/ds-komunalna-policija-stiti-interese-sns-a-umesto-da-reaguje-na-prijave-gradana/",
+    "author": "Mašina",
+    "published": "2026-12-28T15:23:04+01:00",
+    "categories": [
+      "Društvo",
+      "Komunalne teme",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Clanovi-DS-a-podnose-krivicnu-prijavu-1024x768.webp",
+    "summary": "Iz Demokratske stranke (DS) navode da dokazi o potčinjavanju Komunalne policije interesima Srpske napredne stranke (SNS) otvaraju pitanje odgovornosti ljudi koji rukovode ovom službom već i samog opstanka te organizacione jedinice gradske vlasti."
   }
 }
