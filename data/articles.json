@@ -27,20 +27,6 @@
     "image": "https://www.masina.rs/wp-content/uploads/2026/04/2026-04-04-19.38.17-1024x768.webp",
     "summary": "U analizi koju je sprovela Asocijacija nezavisnih elektronskih medija (ANEM) pokazalo se da je na prvih 156 završenih medijskih konkursa najviše sredstava dobio Dnevnik Vojvodina Press koji je dobio 46,1 milion, pa Zona plus iz Niša: 41,4 miliona dinara. ANEM je tom prilikom istakao da je, posmatrajući vlasništvo, najviše sredstava otišlo izdavačima tabloida Alo i Informer."
   },
-  "https://www.masina.rs/sistematsko-ukljucivanje-studenata-u-politicki-zivot/": {
-    "source": "masina",
-    "title": "Sistematsko uključivanje studenata u politički život",
-    "url": "https://www.masina.rs/sistematsko-ukljucivanje-studenata-u-politicki-zivot/",
-    "author": "Marko Petrušev",
-    "published": "2026-12-22T16:29:20+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/04/2026-04-04-19.38.09-1024x768.webp",
-    "summary": "Usred polemike oko načina odlučivanja između plenuma, tj. studentskog pokreta, i Studentske liste – grupe građana koju je formirala ova neformalna grupa kako bi se potom predložili ljudi koji će se kandidovati na listi te grupe građana na parlamentarnim izborima – bilo je važno pojasniti ovo, jer mi nije baš najjasnije gde se mimoilaze stvarnost i mišljenja ljudi."
-  },
   "https://www.masina.rs/proaktivno-ili-reaktivno-delovanje-tuzilastva-nakon-promene-vlasti/": {
     "source": "masina",
     "title": "Proaktivno ili reaktivno? – Delovanje tužilaštva nakon promene vlasti",
@@ -1424,5 +1410,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/12/Mediji-1024x768.webp",
     "summary": "Potpisnici dopisa smatraju da je neophodno sačekati formiranje nove Vlade Republike Srbije i imenovanje novog ministra ili ministarke informisanja, koji će imati puni mandat i institucionalni kapacitet da sprovede neophodne promene."
+  },
+  "https://www.masina.rs/zborapp-platforma-za-organizaciju-gradanskog-aktivizma/": {
+    "source": "masina",
+    "title": "ZborApp: Platforma za organizaciju građanskog aktivizma",
+    "url": "https://www.masina.rs/zborapp-platforma-za-organizaciju-gradanskog-aktivizma/",
+    "author": "Mašina",
+    "published": "2026-12-29T16:27:18+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "aktivizam"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-29-16.29.36-1024x541.webp",
+    "summary": "Platforma se razvijala, kako opisuje ona, od toga da prikaže kontakte i akcije građanskih zborova, preko podrške studentskim akcijama, do blokada poljoprivrednika, kao i ekoloških i humanitarnih akcija koje podržavaju zborovi ili studenti."
+  },
+  "https://www.masina.rs/sindikat-zaposlenih-u-socijalnoj-zastiti-korisnicima-preti-da-ostanu-bez-primanja-neophodna-hitna-rekacija-nadleznih/": {
+    "source": "masina",
+    "title": "Sindikat zaposlenih u socijalnoj zaštiti: Korisnicima preti da ostanu bez primanja, neophodna hitna rekacija nadležnih",
+    "url": "https://www.masina.rs/sindikat-zaposlenih-u-socijalnoj-zastiti-korisnicima-preti-da-ostanu-bez-primanja-neophodna-hitna-rekacija-nadleznih/",
+    "author": "Mašina",
+    "published": "2026-12-29T16:21:54+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Centar za socijalni rad"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/sozis.webp",
+    "summary": "Iz sindikata navode da zaposleni u centrima za socijalni rad (CSR) i dalje se suočavaju sa konfuznim procedurama i naknadnim tehničkim zahtevima u vezi sa isplatnim listinzima, iako su svoj stručni i administrativni deo posla izvršili profesionalno, tačno i u roku."
   }
 }
