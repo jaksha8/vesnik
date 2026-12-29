@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/zaposleni-u-kontroli-letenja-zahtevaju-vracanje-troje-kolega-otpustenih-nakon-strajka/": {
-    "source": "masina",
-    "title": "Zaposleni u kontroli letenja zahtevaju vraćanje troje kolega otpuštenih nakon štrajka",
-    "url": "https://www.masina.rs/zaposleni-u-kontroli-letenja-zahtevaju-vracanje-troje-kolega-otpustenih-nakon-strajka/",
-    "author": "Mašina",
-    "published": "2026-12-22T13:22:13+01:00",
-    "categories": [
-      "Društvo",
-      "Saobraćaj",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/05/2026-05-09-20.33.24-1024x768.webp",
-    "summary": "U zahtevu upućenom Nadzornom odboru i direktoru SMATSA, zaposleni traže da se na posao bez odlaganja vrate Ranko Radovanović, predsednik Sindikata kontrole letenja i oblasni kontrolor letenja, Igor Hajderpašić, sekretar sindikata i oblasni kontrolor letenja – supervizor, kao i Đorđe Rapajić, poverenik Skupštine Sindikata kontrole letenja i toranjski kontrolor letenja AKL Beograd."
-  },
   "https://www.masina.rs/strucnjaci-u-novom-sadu-o-obnovi-deliblatske-pescare-nakon-velikog-pozara/": {
     "source": "masina",
     "title": "Stručnjaci u Novom Sadu o obnovi Deliblatske peščare nakon velikog požara",
@@ -1368,5 +1354,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-01-16.18.01-1024x768.webp",
     "summary": "Stranka Srbija centar (SRCE) ističe da posebnu istragu treba izvršiti povodom cene građevinskog zemljišta zbog izgradnje 1.500 stanova za nepoznate korisnike. „Dok je odlukom Aleksandra Vučića zemljište PKB prodato firmi Al Dahra po prosečnoj ceni od 4.700 evra po hektaru, za potrebe projekta Ekspo država je to isto zemljište otkupljivala po ceni i do 500.000 evra po hektaru, što je sto puta skuplje“."
+  },
+  "https://www.masina.rs/javno-slusanje-o-cacilendu-ko-je-organizovao-i-finansirao-kamp-zasto-policija-nije-reagovala-i-ko-je-njime-upravljao/": {
+    "source": "masina",
+    "title": "Javno slušanje o „Ćacilendu“: Ko je organizovao i finansirao kamp, zašto policija nije reagovala i ko je njime upravljao?",
+    "url": "https://www.masina.rs/javno-slusanje-o-cacilendu-ko-je-organizovao-i-finansirao-kamp-zasto-policija-nije-reagovala-i-ko-je-njime-upravljao/",
+    "author": "Mašina",
+    "published": "2026-12-29T13:26:17+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-14-19.25.33-1024x768.webp",
+    "summary": "Javno slušanje o primeni propisa, bezbednosnim i drugim rizicima u vezi sa postavljanjem kampa u Pionirskom parku, poznatog kao „Ćacilend“, održano je u juče, 28. decembra, u Narodnoj skupštini. Rasprava je obuhvatila period od 6."
   }
 }
