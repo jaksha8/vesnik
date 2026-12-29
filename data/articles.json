@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/u-strahu-za-decu-su-velike-oci/": {
-    "source": "masina",
-    "title": "U strahu za decu su velike oči",
-    "url": "https://www.masina.rs/u-strahu-za-decu-su-velike-oci/",
-    "author": "Ivana Jakšić",
-    "published": "2026-12-22T14:52:14+01:00",
-    "categories": [
-      "Društvo",
-      "Ljudska prava",
-      "LGBT+"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-11-12.41.23-1024x768.webp",
-    "summary": "Zašto je govor narodne poslanice Marine Petrović Jilih naišao na tako širok otpor srpske javnosti? Na sednici skupštinskog Odbora za ljudska i manjinska prava i ravnopravnost polova, 14. decembra 2026."
-  },
   "https://www.masina.rs/opozicija-trazi-izbore-u-beogradu-i-siru-istragu-nakon-privodenja-sapica/": {
     "source": "masina",
     "title": "Opozicija traži izbore u Beogradu i širu istragu nakon privođenja Šapića",
@@ -1382,5 +1368,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/5796197750985658434-1024x768.webp",
     "summary": "Filmofili u Srbiji često se susreću s tim da mnogi filmovi koje žele da pogledaju ne nalaze na repertoarima velikih bioskopskih lanaca. Zato se oslanjaju na festivale da im omoguće prikaz nekomercijalnih filmova, ali, kako primećuje naš sagovornik programski direktor Beldocs-a Igor Stanojević, brojni festivali u Srbiji održani su pod upitnim okolnostima. Stanojević je izdvojio film koji je prema njegovoj oceni pokazao sav potencijal filmske forme."
+  },
+  "https://www.masina.rs/sns-zahteva-smenu-svih-clanova-saveta-rem-a/": {
+    "source": "masina",
+    "title": "SNS zahteva smenu svih članova Saveta REM-a",
+    "url": "https://www.masina.rs/sns-zahteva-smenu-svih-clanova-saveta-rem-a/",
+    "author": "Mašina",
+    "published": "2026-12-29T14:46:22+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/11/6032577916140458477-1024x768.webp",
+    "summary": "Brnabić je kazala da su razlozi za njihovu smenu evidentni. „Naša poslanička grupa zahteva hitnu raspravu o razrešenju pojedinačno članova Saveta REM-a, Stevice Smederevca, Milana Petkovića, Miloša Garića, Mileve Malešić, Ire Prodanov Krajišnik, Rodoljuba Šabića, Dubravke Valić Nedeljković i Snežane Miljković. Nekoliko je sasvim očiglednih razloga za to“, navela je."
   }
 }
