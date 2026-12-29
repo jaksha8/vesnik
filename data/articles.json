@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/sud-u-negotinu-izdvojio-kao-nezakonite-iskaze-u-slucaju-ubistva-danke-ilic/": {
-    "source": "masina",
-    "title": "Sud u Negotinu izdvojio kao nezakonite iskaze u slučaju ubistva Danke Ilić",
-    "url": "https://www.masina.rs/sud-u-negotinu-izdvojio-kao-nezakonite-iskaze-u-slucaju-ubistva-danke-ilic/",
-    "author": "Mašina",
-    "published": "2026-12-22T16:11:56+01:00",
-    "categories": [
-      "Društvo",
-      "Pravosuđe",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-20-20.15.41-1024x768.webp",
-    "summary": "Sudsko veće Višeg suda u Negotinu donelo je odluku da se iz spisa predmeta izdvoje iskazi koje su Dejan Dragijević i Srđan Janković dali tokom istrage ubistva Danke Ilić, potvrdila je za N1 advokatica Vojina Živkovića, branioca Dragijevića. Prema njenim rečima, odluka se odnosi na izjavu koju je Dejan Dragijević dao policiji 5. aprila 2024."
-  },
   "https://www.masina.rs/krivicna-prijava-protiv-ministarke-sare-pavkov-zbog-uskracivanja-informacija-o-opasnom-otpadu-u-baricu/": {
     "source": "masina",
     "title": "Krivična prijava protiv ministarke Sare Pavkov zbog uskraćivanja informacija o opasnom otpadu u Bariču",
@@ -1424,5 +1410,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2025/05/tramp-1024x683.webp",
     "summary": "Američki napad na Kubu nije nužno deo šire, unapred osmišljene strategije Vašingtona prema Latinskoj Americi, već pre odraz pokušaja predsednika Donalda Trampa da ostvari bilo kakav spoljnopolitički uspeh, ocenjuje stručnjak za međunarodne odnose Mirko Dautović."
+  },
+  "https://www.masina.rs/novinarska-i-medijska-udruzenja-pozivaju-lokalne-samouprave-da-odloze-raspisivanje-medijskih-konkursa-za-2027-godinu/": {
+    "source": "masina",
+    "title": "Novinarska i medijska udruženja pozivaju lokalne samouprave da odlože raspisivanje medijskih konkursa za 2027. godinu",
+    "url": "https://www.masina.rs/novinarska-i-medijska-udruzenja-pozivaju-lokalne-samouprave-da-odloze-raspisivanje-medijskih-konkursa-za-2027-godinu/",
+    "author": "Mašina",
+    "published": "2026-12-29T16:06:07+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Mediji-1024x768.webp",
+    "summary": "Potpisnici dopisa smatraju da je neophodno sačekati formiranje nove Vlade Republike Srbije i imenovanje novog ministra ili ministarke informisanja, koji će imati puni mandat i institucionalni kapacitet da sprovede neophodne promene."
   }
 }
