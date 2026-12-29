@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/strucnjaci-u-novom-sadu-o-obnovi-deliblatske-pescare-nakon-velikog-pozara/": {
-    "source": "masina",
-    "title": "Stručnjaci u Novom Sadu o obnovi Deliblatske peščare nakon velikog požara",
-    "url": "https://www.masina.rs/strucnjaci-u-novom-sadu-o-obnovi-deliblatske-pescare-nakon-velikog-pozara/",
-    "author": "Mašina",
-    "published": "2026-12-22T13:57:10+01:00",
-    "categories": [
-      "Prirodna dobra",
-      "Vesti",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/08/Pozar-1-scaled-1024x768.webp",
-    "summary": "Nakon velikog požara koji je zahvatio Specijalni rezervat prirode „Deliblatska peščara“, stručnjaci sa Biološkog fakulteta Univerziteta u Beogradu pokrenuli su inicijativu za izradu Plana revitalizacije ovog zaštićenog područja od izuzetnog značaja. Inicijativi se pridružio i Departman za biologiju i ekologiju Prirodno-matematičkog fakulteta Univerziteta u Novom Sadu, uz podršku Veća Departmana i Nastavno-naučnog veća fakulteta."
-  },
   "https://www.masina.rs/radnici-zastave-oruzja-odrzali-strajk-upozorenja-zbog-kasnjenja-novembarskih-zarada/": {
     "source": "masina",
     "title": "Radnici „Zastave oružja“ održali štrajk upozorenja zbog kašnjenja novembarskih zarada",
@@ -1368,5 +1354,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-14-19.25.33-1024x768.webp",
     "summary": "Javno slušanje o primeni propisa, bezbednosnim i drugim rizicima u vezi sa postavljanjem kampa u Pionirskom parku, poznatog kao „Ćacilend“, održano je u juče, 28. decembra, u Narodnoj skupštini. Rasprava je obuhvatila period od 6."
+  },
+  "https://www.masina.rs/rts-najlosije-a-rtcg-najbolje-rangiran-istrazivanje-narativai-o-upotrebi-vestacke-inteligencije-u-javnim-servisima/": {
+    "source": "masina",
+    "title": "RTS najlošije, a RTCG najbolje rangiran: Istraživanje NarativAI o upotrebi veštačke inteligencije u javnim servisima",
+    "url": "https://www.masina.rs/rts-najlosije-a-rtcg-najbolje-rangiran-istrazivanje-narativai-o-upotrebi-vestacke-inteligencije-u-javnim-servisima/",
+    "author": "Mašina",
+    "published": "2026-12-29T14:01:07+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2023/10/kamera_mediji-1024x683.webp",
+    "summary": "Crnogorski RTCG najbolje je rangiran javni servis u regionu po transparentnosti i spremnosti za veštačku inteligenciju (AI), sa 85 od mogućih 100 poena. Slede RTK sa 75, BHRT sa 65, RTSH sa 60 i HRT sa 55 poena, a poslednje mesto dele RTS i MRT sa po 50 poena, navodi se u  regionalnom izveštaju NarativAI – Centra za medijske inovacije na Balkanu."
+  },
+  "https://www.masina.rs/zlf-srbija-da-osudi-napad-sad-na-kubu/": {
+    "source": "masina",
+    "title": "ZLF: Srbija da osudi napad SAD na Kubu",
+    "url": "https://www.masina.rs/zlf-srbija-da-osudi-napad-sad-na-kubu/",
+    "author": "Mašina",
+    "published": "2026-12-29T13:55:15+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/photo_2026-09-03_11-35-06-1024x768.webp",
+    "summary": "Kako navode iz ZLF, ovim činom prekršeno je međunarodno pravo i povređeni su teritorijalni integritet i politička nezavisnost Kube. „Reč je o nastavku agresivne spoljne politike predsednika Trampa, kojoj smo već svedočili tokom 2026. godine u napadu SAD na Venecuelu."
   }
 }
