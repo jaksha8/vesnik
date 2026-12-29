@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/opozicija-trazi-izbore-u-beogradu-i-siru-istragu-nakon-privodenja-sapica/": {
-    "source": "masina",
-    "title": "Opozicija traži izbore u Beogradu i širu istragu nakon privođenja Šapića",
-    "url": "https://www.masina.rs/opozicija-trazi-izbore-u-beogradu-i-siru-istragu-nakon-privodenja-sapica/",
-    "author": "Mašina",
-    "published": "2026-12-22T15:07:15+01:00",
-    "categories": [
-      "Politika",
-      "Vesti",
-      "Aleksandar Šapić"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/09/sapic-2-1024x576.webp",
-    "summary": "Šefica odborničke grupe Zeleno-levog fronta (ZLF) i Pokreta slobodnih građana (PSG) u Skupštini grada Beograda Natalija Stojmenović ocenila je da privođenje Aleksandra Šapića dodatno ogoljava duboku krizu gradske vlasti i da Beograd nema funkcionalnu ni politički legitimnu gradsku upravu."
-  },
   "https://www.masina.rs/sud-u-negotinu-izdvojio-kao-nezakonite-iskaze-u-slucaju-ubistva-danke-ilic/": {
     "source": "masina",
     "title": "Sud u Negotinu izdvojio kao nezakonite iskaze u slučaju ubistva Danke Ilić",
@@ -1382,5 +1368,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/6032577916140458477-1024x768.webp",
     "summary": "Brnabić je kazala da su razlozi za njihovu smenu evidentni. „Naša poslanička grupa zahteva hitnu raspravu o razrešenju pojedinačno članova Saveta REM-a, Stevice Smederevca, Milana Petkovića, Miloša Garića, Mileve Malešić, Ire Prodanov Krajišnik, Rodoljuba Šabića, Dubravke Valić Nedeljković i Snežane Miljković. Nekoliko je sasvim očiglednih razloga za to“, navela je."
+  },
+  "https://www.masina.rs/sedamnaest-dana-nakon-eksplozije-u-baricu-sta-je-do-sada-poznato/": {
+    "source": "masina",
+    "title": "Sedamnaest dana nakon eksplozije u Bariču: Šta je do sada poznato?",
+    "url": "https://www.masina.rs/sedamnaest-dana-nakon-eksplozije-u-baricu-sta-je-do-sada-poznato/",
+    "author": "Mašina",
+    "published": "2026-12-29T15:07:26+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-29-15.03.14-1024x768.webp",
+    "summary": "Bliži smo istini o uzroku eksplozije u fabrici Prva iskra u Bariču, ali ne javnost, nego tužilaštvo, izjavio je za FoNet Aleksandar Čupić, predsednik Narodne skupštine i vršilac dužnosti predsednika Republike. Kako je preneo N1 Čupić je naveo da zbog svoje pozicije ima neke informacije koje ljudima širom Srbije nisu toliko poznate, ali da nema nikakvu ambiciju da „sklapa širu sliku“ i da kaže da zna šta se desilo."
   }
 }
