@@ -1,32 +1,4 @@
 {
-  "https://www.masina.rs/sindikat-nezavisnost-daje-podrsku-strajku-wolt-dostavljaca-u-pancevu/": {
-    "source": "masina",
-    "title": "Sindikat „Nezavisnost“ daje podršku štrajku Wolt dostavljača u Pančevu",
-    "url": "https://www.masina.rs/sindikat-nezavisnost-daje-podrsku-strajku-wolt-dostavljaca-u-pancevu/",
-    "author": "Mašina",
-    "published": "2026-12-23T11:14:42+01:00",
-    "categories": [
-      "Ekonomija",
-      "Radna prava",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2023/04/wolt-1024x768.webp",
-    "summary": "„Nezavisnost” je pozvao poslodavca u kompaniji Wolt da hitno pristupi pregovorima sa predstavnicima dostavljača kako bi se spor rešio u obostranom interesu. Kako Sindikat saznaje, svi dostavljači kompanije Wolt u Pančevu stupili su 16. decembra u potpunu obustavu rada."
-  },
-  "https://www.masina.rs/tok-upozorava-da-se-ne-ulazi-u-crvenu-zonu-moguce-krivicno-gonjenje-onih-koji-krse-zabranu/": {
-    "source": "masina",
-    "title": "TOK upozorava da se ne ulazi u crvenu zonu: Moguće krivično gonjenje onih koji krše zabranu",
-    "url": "https://www.masina.rs/tok-upozorava-da-se-ne-ulazi-u-crvenu-zonu-moguce-krivicno-gonjenje-onih-koji-krse-zabranu/",
-    "author": "Mašina",
-    "published": "2026-12-23T11:12:34+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/2026-12-12-05.29.58-1024x768.webp",
-    "summary": "Tužilaštvo za organizovani kriminal (TOK) zaduženo je za sprovođenje istrage povodom eksplozije u fabrici „Prva iskra“ u Bariču koja se dogodila 12. decembra. Za današnje izdanje lista Nova iz tužilaštva naveli su da preduzimaju mere i radnje kako bi se utvrdile sve okolnosti u vezi sa ulaženjem u nebezbedne zone."
-  },
   "https://www.masina.rs/polekol-podneo-inicijativu-za-zastitu-donjeg-toka-reke-studenice/": {
     "source": "masina",
     "title": "Polekol podneo inicijativu za zaštitu donjeg toka reke Studenice",
@@ -1364,5 +1336,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-16.18.16-1024x629.webp",
     "summary": "Naš stav je jasan, objavili su, Bezbednosno-informativnu agenciju treba rasformirati, osnovati novu bezbednosnu službu i otvoriti dosijee od javnog interesa. Kako se navodi u objavi na zvaničnom nalogu Studenata u blokadi, “služba čija je svrha da štiti državu i građane decenijama je opstajala zahvaljujući sprezi sa različitim centrima političke moći."
+  },
+  "https://www.masina.rs/kreni-promeni-treba-rasformirati-bia/": {
+    "source": "masina",
+    "title": "Kreni-Promeni: Treba rasformirati BIA",
+    "url": "https://www.masina.rs/kreni-promeni-treba-rasformirati-bia/",
+    "author": "Mašina",
+    "published": "2026-12-30T11:15:25+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/1788352929590517-1024x768.webp",
+    "summary": "Iz pokreta navode da BIA treba rasformirati iz tri razloga. „Prvo, reč je o partijskoj policiji koja se bavila zaštitom ličnog režima umesto zaštitom države. Progonila je političke neistomišljenike, zastrašivala studente i protivpravno nadzirala ekološke aktiviste i novinare."
+  },
+  "https://www.masina.rs/ds-da-li-od-1-januara-ostajemo-bez-bg-voza/": {
+    "source": "masina",
+    "title": "DS: Da li od 1. januara ostajemo bez BG voza?",
+    "url": "https://www.masina.rs/ds-da-li-od-1-januara-ostajemo-bez-bg-voza/",
+    "author": "Mašina",
+    "published": "2026-12-30T11:10:09+01:00",
+    "categories": [
+      "Društvo",
+      "Saobraćaj",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2022/01/16424991021641-1024x683.webp",
+    "summary": "Iz gradskog odbora Demokratske stranke skreću pažnju na to da su dugovanja Grada Beograda prema „Srbijavozu“ sa 1,2 milijarde dinara iz dopisa od 3. decembra narasli na oko 1,4 milijarde dinara. Kako navode iz DS-a, ovime su ugroženi održavanje, remont i nabavka delova, pa rukovodstvo ovog državnog preduzeća koje otvoreno upozorava na obustavu saobraćaja ukoliko do kraja godine ne bude isplaćena bar polovina duga."
   }
 }
