@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/stambene-zadruge-samo-za-drugove/": {
-    "source": "masina",
-    "title": "Stambene zadruge samo za drugove?",
-    "url": "https://www.masina.rs/stambene-zadruge-samo-za-drugove/",
-    "author": "Stefan Živković",
-    "published": "2026-12-23T11:40:25+01:00",
-    "categories": [
-      "Društvo",
-      "Stanovanje",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/03/IMG_20191222_153633-scaled-1024x768.webp",
-    "summary": "Nedavno sam bio na predavanju o stambenim zadrugama oglašenom na portalu Mašina. Došao sam jer pripadam pokretu koji se bavi problemom nepristupačnih nekretnina, pa me zanimalo da li one mogu biti rešenje. Čuli smo primere iz sveta i nešto o preprekama u srpskom zakonodavstvu."
-  },
   "https://www.masina.rs/izbori-bez-predizborne-kampanje-sa-poznatim-ishodom/": {
     "source": "masina",
     "title": "Izbori bez predizborne kampanje sa poznatim ishodom",
@@ -1364,5 +1350,18 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-11-12.41.23-1024x768.webp",
     "summary": "Neformalne grupe građana iz dijaspore koje podržavaju demokratske promene u Srbiji i studentski pokret uputile su otvoreno pismo studentima, studentskoj listi i javnosti, u kojem pozivaju na veći pluralizam mišljenja, poštovanje različitosti i doslednu zaštitu prava na slobodno izražavanje unutar pokreta."
+  },
+  "https://www.masina.rs/sirimo-tim-masina-trazi-menadzera_ku-digitalnih-kanala/": {
+    "source": "masina",
+    "title": "Širimo tim: Mašina traži menadžera_ku digitalnih kanala",
+    "url": "https://www.masina.rs/sirimo-tim-masina-trazi-menadzera_ku-digitalnih-kanala/",
+    "author": "Mašina RS",
+    "published": "2026-12-30T11:40:02+01:00",
+    "categories": [
+      "Mediji",
+      "Mašina"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/09/photo_2026-09-23-10.51.58-1024x768.webp",
+    "summary": "Angažman: puno radno vreme Mesto rada: Beograd / hibridno Rok za prijavu: 9. 1. 2027."
   }
 }
