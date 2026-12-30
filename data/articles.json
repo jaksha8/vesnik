@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/polekol-podneo-inicijativu-za-zastitu-donjeg-toka-reke-studenice/": {
-    "source": "masina",
-    "title": "Polekol podneo inicijativu za zaštitu donjeg toka reke Studenice",
-    "url": "https://www.masina.rs/polekol-podneo-inicijativu-za-zastitu-donjeg-toka-reke-studenice/",
-    "author": "Mašina",
-    "published": "2026-12-23T11:18:41+01:00",
-    "categories": [
-      "Prirodni resursi",
-      "Vesti",
-      "Životna sredina"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/05/2026-05-03-21.04.19-1024x768.webp",
-    "summary": "Iz Polekola su naveli da od Zavoda za zaštitu prirode Srbije traže zaštitu slivnog područja reke Studenice od granice Parka prirode Golija do njenog ušća u Ibar, na administrativnom području grada Kraljeva."
-  },
   "https://www.masina.rs/stambene-zadruge-samo-za-drugove/": {
     "source": "masina",
     "title": "Stambene zadruge samo za drugove?",
@@ -1364,5 +1350,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2022/01/16424991021641-1024x683.webp",
     "summary": "Iz gradskog odbora Demokratske stranke skreću pažnju na to da su dugovanja Grada Beograda prema „Srbijavozu“ sa 1,2 milijarde dinara iz dopisa od 3. decembra narasli na oko 1,4 milijarde dinara. Kako navode iz DS-a, ovime su ugroženi održavanje, remont i nabavka delova, pa rukovodstvo ovog državnog preduzeća koje otvoreno upozorava na obustavu saobraćaja ukoliko do kraja godine ne bude isplaćena bar polovina duga."
+  },
+  "https://www.masina.rs/dijaspora-u-otvorenom-pismu-studentskom-pokretu-pluralizam-i-zastita-razlicitosti-moraju-vaziti-za-sve/": {
+    "source": "masina",
+    "title": "Dijaspora u otvorenom pismu studentskom pokretu: Pluralizam i zaštita različitosti moraju važiti za sve",
+    "url": "https://www.masina.rs/dijaspora-u-otvorenom-pismu-studentskom-pokretu-pluralizam-i-zastita-razlicitosti-moraju-vaziti-za-sve/",
+    "author": "Mašina",
+    "published": "2026-12-30T11:23:07+01:00",
+    "categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/05/photo_2026-05-11-12.41.23-1024x768.webp",
+    "summary": "Neformalne grupe građana iz dijaspore koje podržavaju demokratske promene u Srbiji i studentski pokret uputile su otvoreno pismo studentima, studentskoj listi i javnosti, u kojem pozivaju na veći pluralizam mišljenja, poštovanje različitosti i doslednu zaštitu prava na slobodno izražavanje unutar pokreta."
   }
 }
