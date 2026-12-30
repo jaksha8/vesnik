@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/izbori-bez-predizborne-kampanje-sa-poznatim-ishodom/": {
-    "source": "masina",
-    "title": "Izbori bez predizborne kampanje sa poznatim ishodom",
-    "url": "https://www.masina.rs/izbori-bez-predizborne-kampanje-sa-poznatim-ishodom/",
-    "author": "Mašina",
-    "published": "2026-12-23T12:40:31+01:00",
-    "categories": [
-      "Aktuelno",
-      "Politika",
-      "Vesti"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/11/photo_2026-11-26-17.14.30-1024x768.webp",
-    "summary": "Na vanrednim parlamentarnim izborima održanim 25. oktobra, pobedu je odnela „Studentska lista-Studenti pobeđuju“, a prema podacima Republičke izborne komisije ( RIK ) glasalo je 68.89 odsto upisanih birača, što predstavlja rekordni rezultat od izbora 2000. godine kada je pao režim Slobodana Miloševića."
-  },
   "https://www.masina.rs/istinomerova-laz-godine-ne-gori-tvrdava-to-je-vestacka-inteligencija/": {
     "source": "masina",
     "title": "Istinomerova Laž godine: Ne gori Tvrđava, to je veštačka inteligencija",
@@ -1391,5 +1377,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/07/Fakultet-srpskih-studija-u-Nisu-1024x768.webp",
     "summary": "Vlada Srbije predložila je da se Fakultet srpskih studija Univerziteta u Nišu statusno promeni u samostalnu visokoškolsku ustanovu – Visoku školu kulturoloških studija. Predlog odluke, koji je Ministarstvo prosvete uputilo Univerzitetu u Nišu 14. decembra 2026."
+  },
+  "https://www.masina.rs/kako-je-pozoriste-u-2026-godini-pokazalo-u-cemu-lezi-sustina-umetnosti/": {
+    "source": "masina",
+    "title": "Kako je pozorište u 2026. godini pokazalo u čemu leži suština umetnosti?",
+    "url": "https://www.masina.rs/kako-je-pozoriste-u-2026-godini-pokazalo-u-cemu-lezi-sustina-umetnosti/",
+    "author": "Mašina",
+    "published": "2026-12-30T12:45:20+01:00",
+    "categories": [
+      "Kultura",
+      "Pozorište",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/10/5949518557215397051-1024x768.webp",
+    "summary": "Na Mašini ste prethodnih dana imali prilike da čitate o knjigama, albumima i filmovima koji su obeležili 2026. godinu, ali pisanje teksta o predstavama koje su značajno obeležile ovu godinu sa sobom je otvorilo pitanje institucionalnog delovanja pozorišta i njegovog položaju u našem društvu. U godini u kojoj smo, kao i prethodnih, svedočili mnogobrojnim pritiscima na radnike i radnice u pozorištu, pregled sezone u 2026."
   }
 }
