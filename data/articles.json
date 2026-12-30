@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/nereseni-ekoloski-problemi-nastavak-gradanske-borbe-i-odgovori-institucija/": {
-    "source": "masina",
-    "title": "Nerešeni ekološki problemi: Nastavak građanske borbe i odgovori institucija",
-    "url": "https://www.masina.rs/nereseni-ekoloski-problemi-nastavak-gradanske-borbe-i-odgovori-institucija/",
-    "author": "Mašina RS",
-    "published": "2026-12-23T14:46:41+01:00",
-    "categories": [
-      "Prirodna dobra",
-      "Životna sredina",
-      "ekologija"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/09/suma-peva.webp",
-    "summary": "Protekla godina bila je obeležena istrajnošću i nepokolebljivošću ekoloških aktivista, kaže Brunčević i navodi da ljudi koji se već godinama bore za očuvanje životne sredine i ne odustaju od borbe za zdravu sredinu, a samim tim i zdraviju državu. „Uprkos pritiscima, brojnim kaznama i pokušajima da se njihova borba obesmisli, aktivisti su pokazali da ne namjeravaju odustati."
-  },
   "https://www.masina.rs/sest-kandidata-za-novog-direktora-rem-a-jedan-kandidat-odustao/": {
     "source": "masina",
     "title": "Šest kandidata za novog direktora REM-a, jedan kandidat odustao",
@@ -1349,5 +1335,19 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/03/2026-03-01-16.59.35-1024x768.webp",
     "summary": "Od 11 raspisanih konkursa za direktore javnih zdravstvenih ustanova, tri se odnose na izuzetno važne ustanove u Novom Sadu, saopštio je narodni poslanik Ilija Srdanović, i dodao da su u pitanju Dom zdravlja Novi Sad, Institut za zdravstvenu zaštitu dece i omladine Vojvodine i Institut za kardiovaskularne bolesti Vojvodine."
+  },
+  "https://www.masina.rs/nuns-novinarska-istrazivanja-konacno-dobijaju-institucionalni-znacaj-institucije-moraju-da-utvrde-odgovornost/": {
+    "source": "masina",
+    "title": "NUNS: Novinarska istraživanja konačno dobijaju institucionalni značaj, institucije moraju da utvrde odgovornost",
+    "url": "https://www.masina.rs/nuns-novinarska-istrazivanja-konacno-dobijaju-institucionalni-znacaj-institucije-moraju-da-utvrde-odgovornost/",
+    "author": "Mašina",
+    "published": "2026-12-30T14:56:17+01:00",
+    "categories": [
+      "Društvo",
+      "Mediji",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Mediji-1024x768.webp",
+    "summary": "Nezavisno udruženje novinara Srbije (NUNS) pozdravilo je uključivanje istraživačkih novinara i novinarki u javna slušanja u Narodnoj skupštini Srbije, na kojima su predstavljena njihova otkrića o temama od javnog značaja, ocenjujući da činjenica da se o rezultatima novinarskih istraživanja raspravlja u najvišem predstavničkom telu potvrđuje važnost nezavisnog i profesionalnog novinarstva."
   }
 }
