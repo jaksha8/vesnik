@@ -1,14 +1,4 @@
 {
-  "https://studenti.org.rs/sr-lat/vesti/soskara/": {
-    "source": "studenti",
-    "title": "Šoškić za mandatara",
-    "url": "https://studenti.org.rs/sr-lat/vesti/soskara/",
-    "author": "",
-    "published": "2026-12-23T19:57:00+01:00",
-    "categories": [],
-    "image": "https://studenti.org.rs/_astro/szm.B_fzbeng.webp",
-    "summary": ""
-  },
   "https://www.masina.rs/sitab-30-dana-cutanja-gradske-vlasti-na-bezakonje-u-taksi-prevozu/": {
     "source": "masina",
     "title": "SITAB: 30 dana ćutanja gradske vlasti na bezakonje u taksi prevozu",
@@ -1353,5 +1343,15 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2024/03/photo_2024-03-08_11-30-00-1024x768.webp",
     "summary": "Početkom naredne godine u Srbiji će zvanično tri dana biti neradna 1. i 2. januar i 7."
+  },
+  "https://studenti.org.rs/sr-lat/vesti/nis-rektor-interesi/": {
+    "source": "studenti",
+    "title": "Niš: Protiv političkog uticaja na izbor rektora Univerziteta",
+    "url": "https://studenti.org.rs/sr-lat/vesti/nis-rektor-interesi/",
+    "author": "",
+    "published": "2026-12-30T19:54:00+01:00",
+    "categories": [],
+    "image": "https://studenti.org.rs/_astro/20261230-1c34a7e01206.B73HA83I.webp",
+    "summary": ""
   }
 }
