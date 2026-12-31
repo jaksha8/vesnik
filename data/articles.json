@@ -1,18 +1,4 @@
 {
-  "https://www.masina.rs/glavas-oko-50-odsto-objekata-tesko-ili-potpuno-osteceno-organizuje-se-povratak-stranih-drzavljana-u-njihove-zemlje/": {
-    "source": "masina",
-    "title": "Glavaš: Oko 50 odsto objekata teško ili potpuno oštećeno, organizuje se povratak stranih državljana u njihove zemlje",
-    "url": "https://www.masina.rs/glavas-oko-50-odsto-objekata-tesko-ili-potpuno-osteceno-organizuje-se-povratak-stranih-drzavljana-u-njihove-zemlje/",
-    "author": "Mašina",
-    "published": "2026-12-24T12:28:41+01:00",
-    "categories": [
-      "Društvo",
-      "Vesti",
-      "Barič"
-    ],
-    "image": "https://www.masina.rs/wp-content/uploads/2026/12/Baric-1-1024x768.webp",
-    "summary": "Kako piše RTS , Glavaš je saopštio da kada tužilaštvo dozvoli, tada će i stanovnici moći da pristupe domovima koji su u toj zoni potpuno devastirani. Istakao je da je 1.200 građana do sada prijavilo štetu na svojim objektima nastalu zbog nesreće u Bariču, a da je Komisija za procenu štete popisala 506 objekata."
-  },
   "https://www.masina.rs/za-kraj-godine/": {
     "source": "masina",
     "title": "Za kraj godine",
@@ -1353,5 +1339,33 @@
     ],
     "image": "https://www.masina.rs/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-16.18.16-1024x629.webp",
     "summary": "Prema njihovim rečima, studenti su pokrenuli promenu, a građani su je 25. oktobra 2026. godine potvrdili na izborima."
+  },
+  "https://www.masina.rs/produzen-pritvor-igoru-zmiricu/": {
+    "source": "masina",
+    "title": "Produžen pritvor Igoru Žmiriću",
+    "url": "https://www.masina.rs/produzen-pritvor-igoru-zmiricu/",
+    "author": "Mašina",
+    "published": "2026-12-31T12:21:38+01:00",
+    "categories": [
+      "Društvo",
+      "Pravosuđe",
+      "Vesti"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/07/photo_2026-07-05-16.43.37-1024x893.webp",
+    "summary": "Igoru Žmiriću, komandantu Specijalne antiterorističke jedinice (SAJ) koji se sumnjiči da je izvršio krivično delo sa elementima nasilja, produžen je pritvor do 30 dana, saopštio je Prvi osnovni sud u Beogradu. Podsećamo, Žmirić se sumnjiči da je, uz još osam okrivljenih, u noći između 14. i 15."
+  },
+  "https://www.masina.rs/dacic-potvrdena-21-zrtva-tragedije-u-baricu/": {
+    "source": "masina",
+    "title": "Dačić: Potvrđena 21. žrtva tragedije u Bariču",
+    "url": "https://www.masina.rs/dacic-potvrdena-21-zrtva-tragedije-u-baricu/",
+    "author": "Mašina",
+    "published": "2026-12-31T12:18:07+01:00",
+    "categories": [
+      "Društvo",
+      "Vesti",
+      "Barič"
+    ],
+    "image": "https://www.masina.rs/wp-content/uploads/2026/12/photo_2026-12-18-15.30.30-1024x768.webp",
+    "summary": "Posle izvršene obdukcije potvrđena je još jedna žrtva ove tragedije, a reč je o licu koje je preminulo u bolnici, istakao je Dačić."
   }
 }
